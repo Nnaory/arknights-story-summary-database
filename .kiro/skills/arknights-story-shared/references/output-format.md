@@ -1,0 +1,125 @@
+# Format dan Lokasi File
+
+Satu unit (satu chapter main story, atau satu event side story) melewati tiga agent dan menghasilkan file berikut.
+
+## 1. Lokasi file dan siapa yang menulisnya
+
+`<kat>` = `main-story` atau `side-stories`. `<id>` = `chapter-NN` atau slug event.
+
+| File | Isi | Ditulis oleh | Di-commit |
+|---|---|---|---|
+| `archive/<kat>/<id>/NN-*.txt` | Dialog resmi per stage (English) | koordinator (skrip) | tidak |
+| `archive/<kat>/<id>/story-raw.md` | Cerita mentah, lengkap, kronologis | `dialog-to-story` | tidak |
+| `archive/<kat>/<id>/bible.md` | Cast, kata ganti, glosarium, catatan | `dialog-to-story` | tidak |
+| `en/<kat>/<id>/story.md` | Story final English (Story + Discussion) | `story-summarizer` | ya |
+| `en/<kat>/<id>/fast-summary.md` | Fast Summary English | `story-summarizer` | ya |
+| `id/<kat>/<id>/story.md` | Story final Indonesia (Cerita + Pembahasan) | `story-translator` | ya |
+| `id/<kat>/<id>/fast-summary.md` | Fast Summary Indonesia | `story-translator` | ya |
+| `work/<kat>/<id>/...` | Catatan kerja dan progres tiap agent | agent masing-masing | tidak |
+
+Aturan:
+- Id unit berasal dari `sources.yaml`. Jangan menciptakan id sendiri.
+- Jangan menimpa file output yang sudah ada kecuali tugas eksplisit meminta revisi.
+- Jangan menulis ke `archive/**/*.txt`, `sources.yaml`, dan `sources.md`.
+- Hanya agent yang tercantum sebagai penulis yang boleh menulis file itu.
+
+## 2. Status unit di `sources.yaml` (hanya koordinator yang mengubah)
+
+`pending` -> `dialog-ready` -> `raw-writing` -> `raw-ready` -> `summarizing` -> `summary-ready` -> `translating` -> `written` -> `reviewed`. Status khusus: `failed`.
+
+## 3. Metadata (front matter YAML) untuk file final
+
+Isi hanya nilai yang diketahui. Jika tidak diketahui, isi `unknown`.
+
+```yaml
+---
+type: story                        # story | fast-summary
+category: main-story               # main-story | side-stories
+id: chapter-00
+title: "Evil Time Part 1"          # dari sources.yaml, tidak diterjemahkan
+language: en                       # en | id
+source_dialog: archive/main-story/chapter-00/
+source_stages: 14
+source_server: en_US
+status: draft                      # draft | reviewed (reviewed hanya diubah manusia)
+uncertain_items: 9                 # jumlah butir Source Notes / Catatan Sumber (hanya Story)
+---
+```
+
+Tambahan:
+- Story `id`: `translation_of: en/main-story/chapter-00/story.md`.
+- Fast Summary: tanpa `uncertain_items`, ditambah `story: {lang}/main-story/chapter-00/story.md`.
+
+## 4. Judul bagian per bahasa
+
+| | `en` | `id` |
+|---|---|---|
+| Bagian 1 Story | `## Story` | `## Cerita` |
+| Bagian 2 Story | `## Discussion` | `## Pembahasan` |
+| Sub-bagian | `### Key Events`, `### Characters`, `### Terms and Lore`, `### Motivations, Conflicts and Consequences`, `### Source Notes` | `### Ringkasan Kejadian Kunci`, `### Karakter`, `### Istilah dan Lore`, `### Motivasi, Konflik, dan Konsekuensi`, `### Catatan Sumber` |
+| Judul Fast Summary | `# {Title}: Fast Summary` | `# {Judul}: Fast Summary` |
+
+## 5. Template Story final
+
+````markdown
+---
+(metadata Story)
+---
+
+# {Judul}
+
+## Story            (id: Cerita)
+
+### {Subjudul babak 1}
+
+{Narasi per adegan. Lihat story-summarizer/references/narrative-style.md.}
+
+### {Subjudul babak 2}
+
+{Paragraf...}
+
+## Discussion       (id: Pembahasan)
+
+### Key Events
+{Daftar bernomor, satu baris per butir, berurutan.}
+
+### Characters
+{Nama, peran/afiliasi yang dinyatakan, apa yang dilakukan di chapter ini.}
+
+### Terms and Lore
+{Istilah, organisasi, tempat, konsep seperti dinyatakan dialog.}
+
+### Motivations, Conflicts and Consequences
+{Mengapa kejadian terjadi dan dampaknya. Interpretasi diberi label "Interpretation:" / "Interpretasi:".}
+
+### Source Notes
+{Butir bernomor: hal tidak jelas, `???`, ucapan tanpa pembicara, cabang pilihan pemain, stage yang tidak punya teks. Jika tidak ada: "No notes." / "Tidak ada catatan."}
+````
+
+Aturan isi:
+- Bagian 1 adalah satu-satunya tempat narasi: tanpa daftar poin, tabel, atau meta-komentar.
+- Subjudul bagian 1 netral. Jangan memakai nama atau kode stage (mis. "0-1", "Collapse") dan jangan membocorkan hal yang belum terjadi.
+- Bagian 2 ringkas. Boleh daftar dan tabel. Sub-bagian tanpa isi boleh dihilangkan, kecuali Source Notes / Catatan Sumber.
+- `uncertain_items` sama dengan jumlah butir Source Notes.
+
+## 6. Batas panjang (diukur oleh `scripts/check_output.py`)
+
+- **Bagian 1 (Story/Cerita) di `en` maksimal 35% dari jumlah kata dialog sumber.** Batas bawah sekitar 20%. Di bawah itu hampir pasti ada hal penting yang hilang.
+- Yang dihitung hanya kata ucapan di dialog (tanpa nama pembicara dan header) dan hanya bagian 1 Story final. Pembahasan tidak dihitung.
+- Versi `id` mengikuti `en` (selisih kecil karena bahasa wajar). Jangan ditambah atau dikurangi isinya.
+- Cerita mentah (`story-raw.md`) tidak dibatasi panjangnya.
+- Fast Summary: 1-2 paragraf, sekitar 100-250 kata (en) atau setara (id). Tanpa dialog, kutipan, atau daftar. Diturunkan dari Story bahasa yang sama.
+
+## 7. Template Fast Summary
+
+````markdown
+---
+(metadata Fast Summary)
+---
+
+# {Judul}: Fast Summary
+
+{Paragraf 1: situasi awal dan konflik utama.}
+
+{Paragraf 2 (opsional): perkembangan penting, hasil, dan konsekuensi.}
+````

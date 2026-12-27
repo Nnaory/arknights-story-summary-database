@@ -1,1 +1,5 @@
 sources.md
+archive/
+work/
+__pycache__/
+*.pyc

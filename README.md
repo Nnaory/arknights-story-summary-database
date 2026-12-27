@@ -1,40 +1,35 @@
 # Arknights Story Summary Database
 
-Database ringkasan cerita Arknights yang ditulis agar enak dibaca seperti cerita, dengan detail informasi tetap terjaga. Bukan dialog per stage.
+Database ringkasan cerita Arknights yang ditulis agar enak dibaca seperti cerita, dengan detail informasi tetap terjaga. Bukan dialog per stage. Tersedia dalam bahasa Inggris (`en/`) dan Indonesia (`id/`).
 
-## Alur kerja
+## Isi
 
-Video YouTube summary per chapter -> transcript (VTT) -> cerita naratif -> disimpan di repo.
+Setiap chapter punya dua dokumen per bahasa:
 
-## Struktur
+- `story.md`: **Cerita** (narasi) dan **Pembahasan** (penjelasan di akhir).
+- `fast-summary.md`: ringkasan 1-2 paragraf.
 
 ```
-en/                 Isi berbahasa Inggris
-id/                 Isi berbahasa Indonesia (struktur sama dengan en/)
-  archive/          Transkrip mentah (.vtt), hanya dibaca
-  stories/          Cerita lengkap yang enak dibaca (Story + Pembahasan)
-  fast-summaries/   Ringkasan cepat 1-2 paragraf
-scripts/            Script untuk tugas berulang (extract & validate transkrip)
-sources.yaml        Daftar sumber video
-.kiro/              Konfigurasi agent dan skill Kiro
+en/main-story/chapter-00/story.md
+en/main-story/chapter-00/fast-summary.md
+id/main-story/chapter-00/story.md
+id/main-story/chapter-00/fast-summary.md
 ```
 
-Transkrip disimpan di pohon bahasa transkripnya (video berbahasa Inggris: `en/archive/`). Story dan Fast Summary dibuat di kedua bahasa dari transkrip yang sama.
+## Cara dibuat
 
-Contoh `chapter-00`:
+Dialog resmi game (bahasa Inggris) -> cerita mentah (`dialog-to-story`) -> ringkasan (`story-summarizer`) -> terjemahan (`story-translator`) -> `en/` dan `id/`. Alur lengkap di [docs/workflow.md](docs/workflow.md). Dialog sumber tidak disertakan di repo. Asal data dan cara mengambil ulang ada di [docs/data-source.md](docs/data-source.md). Panduan untuk agent ada di [AGENTS.md](AGENTS.md).
 
-- `en/archive/main-story/chapter-00/chapter-00.vtt`
-- `en/stories/main-story/chapter-00/chapter-00.md` dan `id/stories/main-story/chapter-00/chapter-00.md`
-- `en/fast-summaries/main-story/chapter-00/chapter-00.md` dan `id/fast-summaries/main-story/chapter-00/chapter-00.md`
+```
+archive/   dialog sumber, cerita mentah, bible (lokal, tidak di-commit)
+work/      catatan kerja agent (lokal, tidak di-commit)
+en/ id/    hasil akhir
+scripts/   fetch_dialog.py, validate_dialog.py, check_output.py
+.kiro/     agent dan skill Kiro
+```
 
-## Alur kerja
-
-1. `python scripts/extract_transcript.py <url> --out en/archive/<kategori>/<id>/<id>.vtt` (butuh `pip install yt-dlp`).
-2. `python scripts/validate_transcript.py <file.vtt>`.
-3. Agent `story-narrator` menulis Story dan Fast Summary en dan id.
-
-`sources.md` adalah catatan pribadi dan di-ignore git.
 ## Status
 
-Tahap persiapan repository. Konten belum ditambahkan.
+Tahap uji coba. Konten baru Chapter 0 (draf).
 
+Cerita dan karakter Arknights adalah milik Hypergryph/Yostar. Proyek ini adalah ringkasan penggemar tidak resmi.

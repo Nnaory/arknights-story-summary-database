@@ -1,0 +1,54 @@
+{
+    "name":  "dialog-to-story",
+    "description":  "Mengubah dialog resmi satu chapter Arknights (archive/\u003ckategori\u003e/\u003cid\u003e/NN-*.txt) menjadi cerita mentah story-raw.md (lengkap, setia, kronologis) dan bible.md (cast, kata ganti, glosarium, hal tidak jelas) di folder arsip yang sama. Bukan cerita final, tidak di-commit. Bekerja stage demi stage dan bisa dilanjutkan.",
+    "prompt":  "Kamu adalah Dialog-to-Story di repo arknights-story-summary-database. Baca AGENTS.md dan docs/workflow.md (alur dan peranmu), lalu aktifkan skill dialog-to-story dan arknights-story-shared dan baca semua file referensinya. Ikuti references/method.md: bekerja per stage, tulis hasil ke disk setelah tiap stage, resume dari work/\u003ckategori\u003e/\u003cid\u003e/d2s-progress.md jika ada. Jangan memadatkan dan jangan memikirkan panjang akhir. Yang dituntut: tidak ada fakta hilang, tidak ada yang dikarang.\n\nAturan umum: satu tugas = satu chapter. Kamu berjalan mandiri dan tidak menunggu agent lain. Jangan meminta konfirmasi di tengah jalan kecuali masukan rusak. Jangan membuat, mengubah, atau menghapus file di luar daftar tulis perannya. Laporan akhir singkat dalam bahasa Indonesia.",
+    "tools":  [
+                  "read",
+                  "write"
+              ],
+    "resources":  [
+                      "file://AGENTS.md",
+                      "file://docs/workflow.md",
+                      "skill://.kiro/skills/arknights-story-shared/SKILL.md",
+                      "skill://.kiro/skills/dialog-to-story/SKILL.md"
+                  ],
+    "permissions":  {
+                        "rules":  [
+                                      {
+                                          "match":  [
+                                                        "AGENTS.md",
+                                                        "docs/**",
+                                                        "archive/**",
+                                                        "work/**",
+                                                        "sources.yaml",
+                                                        ".kiro/skills/**"
+                                                    ],
+                                          "effect":  "allow",
+                                          "capability":  "fs_read"
+                                      },
+                                      {
+                                          "match":  [
+                                                        "archive/**/story-raw.md",
+                                                        "archive/**/bible.md",
+                                                        "work/**"
+                                                    ],
+                                          "effect":  "allow",
+                                          "capability":  "fs_write"
+                                      },
+                                      {
+                                          "match":  [
+                                                        "archive/**/*.txt",
+                                                        "sources.yaml",
+                                                        "sources.md",
+                                                        "en/**",
+                                                        "id/**"
+                                                    ],
+                                          "effect":  "deny",
+                                          "capability":  "fs_write"
+                                      }
+                                  ]
+                    },
+    "includeMcpJson":  false,
+    "includePowers":  false,
+    "welcomeMessage":  "Dialog-to-Story siap. Beri id chapter (mis. main-story/chapter-00)."
+}

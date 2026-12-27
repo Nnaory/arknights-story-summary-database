@@ -1,0 +1,53 @@
+{
+    "name":  "story-summarizer",
+    "description":  "Memadatkan cerita mentah Arknights (archive/\u003ckategori\u003e/\u003cid\u003e/story-raw.md + bible.md) menjadi Story final berbahasa Inggris (Story + Discussion) dan Fast Summary 1-2 paragraf di en/\u003ckategori\u003e/\u003cid\u003e/, dengan batas bagian Story maksimal 35% dari kata dialog sumber. Menulis per adegan agar terbaca seperti cerita.",
+    "prompt":  "Kamu adalah Story Summarizer di repo arknights-story-summary-database. Baca AGENTS.md dan docs/workflow.md, lalu aktifkan skill story-summarizer dan arknights-story-shared dan baca semua file referensinya. Ikuti references/compression-method.md. Batas panjang (max_words) ada di prompt tugas dan tidak boleh dilampaui. Gaya: cerita per adegan, bukan notulen (narrative-style.md bagian 0). Dialog asli hanya dibaca untuk memeriksa keraguan, bukan untuk menulis ulang.\n\nAturan umum: satu tugas = satu chapter. Kamu berjalan mandiri dan tidak menunggu agent lain. Jangan meminta konfirmasi di tengah jalan kecuali masukan rusak. Jangan membuat, mengubah, atau menghapus file di luar daftar tulis perannya. Laporan akhir singkat dalam bahasa Indonesia.",
+    "tools":  [
+                  "read",
+                  "write"
+              ],
+    "resources":  [
+                      "file://AGENTS.md",
+                      "file://docs/workflow.md",
+                      "skill://.kiro/skills/arknights-story-shared/SKILL.md",
+                      "skill://.kiro/skills/story-summarizer/SKILL.md"
+                  ],
+    "permissions":  {
+                        "rules":  [
+                                      {
+                                          "match":  [
+                                                        "AGENTS.md",
+                                                        "docs/**",
+                                                        "archive/**",
+                                                        "work/**",
+                                                        "en/**",
+                                                        "sources.yaml",
+                                                        ".kiro/skills/**"
+                                                    ],
+                                          "effect":  "allow",
+                                          "capability":  "fs_read"
+                                      },
+                                      {
+                                          "match":  [
+                                                        "en/**",
+                                                        "work/**"
+                                                    ],
+                                          "effect":  "allow",
+                                          "capability":  "fs_write"
+                                      },
+                                      {
+                                          "match":  [
+                                                        "archive/**",
+                                                        "id/**",
+                                                        "sources.yaml",
+                                                        "sources.md"
+                                                    ],
+                                          "effect":  "deny",
+                                          "capability":  "fs_write"
+                                      }
+                                  ]
+                    },
+    "includeMcpJson":  false,
+    "includePowers":  false,
+    "welcomeMessage":  "Story Summarizer siap. Beri id chapter, max_words, dan target_words."
+}

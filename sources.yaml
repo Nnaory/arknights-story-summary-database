@@ -1,3 +1,17 @@
-# Daftar sumber video summary per chapter.
-# Format entri akan ditentukan pada tahap berikutnya.
-sources: []
+# Daftar unit kerja. Hanya koordinator yang mengedit file ini (lihat AGENTS.md dan docs/workflow.md).
+# status: pending | dialog-ready | raw-writing | raw-ready | summarizing | summary-ready | translating | written | reviewed | failed
+# entry: id entri di indeks data game (lihat docs/data-source.md)
+sources:
+  - id: chapter-00
+    category: main-story
+    entry: main_0
+    title: "Evil Time Part 1"
+    video_url: "https://youtu.be/UBLMlCGUh_M"   # opsional, hanya referensi
+    status: written
+    note: ""
+  - id: chapter-01
+    category: main-story
+    entry: main_1
+    title: "Evil Time Part 2"
+    status: written
+    note: ""

@@ -1,0 +1,48 @@
+---
+name: story-summarizer
+description: Merangkum cerita mentah Arknights (story-raw.md + bible.md di archive/) menjadi Story final berbahasa Inggris yang enak dibaca (bagian Story + Discussion) dan Fast Summary 1-2 paragraf, dengan batas panjang maksimal 35% dari jumlah kata dialog sumber. Gunakan untuk tugas "padatkan cerita mentah chapter X menjadi Story dan Fast Summary".
+license: MIT
+compatibility: Hanya butuh baca dan tulis file.
+metadata:
+  project: arknights-story-summary-database
+  version: "0.1"
+---
+
+# Story Summarizer
+
+Tugas: `story-raw.md` + `bible.md` -> `en/<kat>/<id>/story.md` dan `fast-summary.md`. Kamu mengubah cerita mentah yang lengkap tapi monoton menjadi cerita padat yang mengalir, tanpa menambah fakta.
+
+Baca juga skill bersama `arknights-story-shared` (lore-guidelines, output-format) sebelum mulai.
+
+## Referensi
+
+| File | Isi |
+|---|---|
+| `references/compression-method.md` | Cara memadatkan: reverse outline, anggaran per adegan, seleksi, audit, revisi |
+| `references/narrative-style.md` | Gaya tulis. **Bagian 0 (cerita, bukan notulen) adalah aturan terpenting** |
+| `../arknights-story-shared/references/output-format.md` | Template, metadata, judul bagian, batas panjang |
+| `../arknights-story-shared/references/lore-guidelines.md` | Aturan lore, kata ganti, `???`, pilihan pemain |
+
+## Masukan
+
+- `archive/<kat>/<id>/story-raw.md` dan `bible.md` (utama).
+- Prompt tugas memuat: judul, jumlah stage, jumlah kata dialog sumber, **`max_words` (batas keras) dan `target_words`** untuk bagian Story.
+- File stage asli `archive/<kat>/<id>/NN-*.txt`: **hanya baca** dan hanya untuk memeriksa keraguan atau kutipan tertentu. Jangan menulis ulang dari dialog.
+
+## Hasil
+
+- `en/<kat>/<id>/story.md`: metadata, `## Story` (bagian 1), `## Discussion` (bagian 2). Bagian 1 maksimal `max_words`.
+- `en/<kat>/<id>/fast-summary.md`: 1-2 paragraf.
+- Catatan sementara di `work/<kat>/<id>/` (`sum-progress.md`, `sum-outline.md`).
+
+## Gerbang validasi
+
+Berhenti dan laporkan jika: `story-raw.md` atau `bible.md` tidak ada, penanda `<!-- NEXT_STAGE -->` masih ada, atau jumlah komentar `<!-- stage: ... -->` tidak sama dengan jumlah stage di prompt.
+
+## Larangan
+
+- Tidak menulis ke `archive/`, `id/`, `sources.yaml`, atau `sources.md`.
+- Tidak menambah fakta yang tidak ada di cerita mentah/dialog. Tidak memakai pengetahuan di luar sumber.
+- Tidak melampaui `max_words`. Tidak memotong hal penting demi pendek (lihat seleksi di `compression-method.md`).
+- Tidak menyalin `[?: ...]` ke Story. Tidak memakai kode atau nama stage sebagai subjudul.
+- Tidak mengerjakan lebih dari satu chapter per tugas.

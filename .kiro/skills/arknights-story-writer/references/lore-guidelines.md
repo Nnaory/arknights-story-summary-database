@@ -5,7 +5,7 @@ Tujuan: hasil tulisan bisa dipercaya sebagai rujukan cerita. Satu kesalahan lore
 ## 1. Hierarki sumber
 
 1. **Transkrip `.vtt` chapter yang sedang ditulis.** Sumber utama dan satu-satunya dasar fakta.
-2. Dokumen Story lain di `stories/`: hanya untuk menyamakan ejaan nama dan istilah. Bukan untuk mengambil fakta yang tidak ada di transkrip saat ini.
+2. Dokumen Story lain di `en/stories/` atau `id/stories/`: hanya untuk menyamakan ejaan nama dan istilah. Bukan untuk mengambil fakta yang tidak ada di transkrip saat ini.
 3. Pengetahuan umum model tentang Arknights: **bukan sumber fakta**. Lihat bagian 4.
 
 Jika transkrip dan Story lain berbeda, ikuti transkrip saat ini dan catat perbedaannya di Catatan sumber.
@@ -48,9 +48,9 @@ Jika tidak yakin, pakai ejaan transkrip apa adanya dan tandai. Jangan menebak.
 
 ## 5. Nama, istilah, dan ejaan
 
-- Satu entitas, satu ejaan, di seluruh dokumen (Cerita, Pembahasan, Fast Summary, metadata).
+- Satu entitas, satu ejaan, di seluruh dokumen (Cerita, Pembahasan, Fast Summary, metadata) dan identik antara versi `en` dan `id`.
 - Pakai ejaan resmi bila sudah dipastikan lewat bagian 4. Jika belum pasti, pakai ejaan transkrip yang paling sering muncul dan konsisten.
-- Nama karakter, organisasi, tempat, dan istilah game tidak diterjemahkan. Kata umum diterjemahkan ke bahasa Indonesia.
+- Nama karakter, organisasi, tempat, dan istilah game tidak diterjemahkan. Kata umum mengikuti bahasa dokumen.
 - Saat istilah khusus pertama kali muncul di Cerita, beri penjelasan satu klausa hanya jika sumber menjelaskannya. Penjelasan lebih panjang masuk Pembahasan, tetap dari sumber.
 - Gelar dan panggilan (Doctor, Chief, dsb.) ikut sumber. Jangan mengganti dengan nama bila sumber memakai gelar, dan sebaliknya.
 - Jika dua nama tampak merujuk entitas yang sama tetapi sumber tidak menyatakannya, jangan menyatukan. Tandai sebagai tidak jelas.
@@ -109,3 +109,4 @@ Jika terlalu banyak bagian tidak jelas sehingga cerita tidak bisa ditulis setia,
 - [ ] Komentar pembuat video tidak bocor ke Cerita sebagai fakta.
 - [ ] Semua yang tidak jelas ada di Catatan sumber.
 - [ ] Interpretasi di Pembahasan diberi label.
+

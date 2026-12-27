@@ -1,6 +1,8 @@
 # Gaya Penulisan Narasi
 
-Gaya: hybrid antara narasi bergaya novel dan penceritaan informatif. Detail, mengalir, tidak bertele-tele. Bahasa penulisan: Indonesia. Nama, istilah, dan judul resmi game dipertahankan dalam ejaan aslinya.
+Gaya: hybrid antara narasi bergaya novel dan penceritaan informatif. Detail, mengalir, tidak bertele-tele. Bahasa penulisan: English (`en`) dan Indonesia (`id`). Nama, istilah, dan judul resmi game dipertahankan dalam ejaan aslinya di kedua bahasa.
+
+Berlaku untuk kedua bahasa: aturan gaya sama, tetapi tulis dengan idiom bahasa itu. Versi `id` bukan terjemahan harfiah. Versi `en` memakai tense lampau (simple past), dan versi `id` memakai bentuk lampau natural bahasa Indonesia (tanpa penanda waktu yang tidak ada di sumber). Contoh kutipan dalam dokumen ini memakai bahasa Indonesia sebagai ilustrasi.
 
 ## 1. Sudut pandang dan tense
 
@@ -93,3 +95,4 @@ Buat catatan singkat internal untuk karakter yang sering muncul dari apa yang te
 - [ ] Tense dan sudut pandang konsisten.
 - [ ] Suara tiap karakter konsisten dan tidak ditambah sendiri.
 - [ ] Ejaan nama dan istilah seragam.
+

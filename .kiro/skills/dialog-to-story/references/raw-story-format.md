@@ -23,7 +23,7 @@ Tiap stage punya satu komentar `<!-- stage: NN-nama | judul stage -->` (nama = n
 ### Aturan menulis cerita mentah
 
 - Bahasa Inggris, orang ketiga, past tense, prosa (bukan format dialog).
-- **Lengkap**: semua kejadian, keputusan, pengungkapan, perubahan hubungan, informasi dunia, dan konsekuensi di stage itu. Jangan meringkas agresif. Kamu tidak dibatasi panjang. Panjang kira-kira 55-80% dari kata dialog stage itu.
+- **Lengkap**: semua kejadian, keputusan, pengungkapan, perubahan hubungan, informasi dunia, dan konsekuensi di stage itu. Jangan meringkas agresif. Tidak ada target panjang, tetapi tulis sebagai parafrase padat, bukan salinan dialog. Cerita mentah yang melebihi sekitar 100% dari kata dialog stage itu berarti dialog hampir disalin: padatkan kalimatnya tanpa menghilangkan fakta.
 - **Kutipan**: ucapan penting (titik balik, pengungkapan, ancaman, janji, prinsip, ciri khas karakter) boleh dikutip verbatim, pendek. Sisanya diparafrasekan.
 - Pertahankan urutan baris dialog. Jangan menyusun ulang kronologi atau pengetahuan karakter.
 - Tidak ada deskripsi adegan, aksi, ekspresi, atau suasana yang tidak ada di dialog. Transisi netral diperbolehkan.

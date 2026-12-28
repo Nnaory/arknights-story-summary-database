@@ -104,10 +104,11 @@ Aturan isi:
 
 ## 6. Batas panjang (diukur oleh `scripts/check_output.py`)
 
-- **Bagian 1 (Story/Cerita) di `en` maksimal 35% dari jumlah kata dialog sumber.** Batas bawah sekitar 20%. Di bawah itu hampir pasti ada hal penting yang hilang.
+- **Bagian 1 (Story/Cerita) di `en`: target 30-35% dari jumlah kata dialog sumber, maksimal 35% (batas keras), minimal 28%.** Di bawah 28% teks menjadi sinopsis dan hampir pasti ada hal penting yang hilang.
 - Yang dihitung hanya kata ucapan di dialog (tanpa nama pembicara dan header) dan hanya bagian 1 Story final. Pembahasan tidak dihitung.
 - Versi `id` mengikuti `en` (selisih kecil karena bahasa wajar). Jangan ditambah atau dikurangi isinya.
-- Cerita mentah (`story-raw.md`) tidak dibatasi panjangnya.
+- Cerita mentah (`story-raw.md`) tidak dibatasi panjangnya, tetapi harus parafrase, bukan salinan dialog (kira-kira tidak melebihi 100% dari kata dialog).
+- Kata kerja pelaporan di Story `en`: di bawah 15 per 1.000 kata (diukur oleh skrip).
 - Fast Summary: 1-2 paragraf, sekitar 100-250 kata (en) atau setara (id). Tanpa dialog, kutipan, atau daftar. Diturunkan dari Story bahasa yang sama.
 
 ## 7. Template Fast Summary

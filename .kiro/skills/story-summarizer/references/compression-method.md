@@ -6,7 +6,7 @@ Teknik diadaptasi dari `danjdewhurst/story-skills` (MIT): `revision-continuity` 
 
 ## 1. Anggaran
 
-Dari prompt: `max_words` (batas keras, bagian Story saja) dan `target_words` (sekitar 90% dari batas). Kamu tidak punya alat menghitung kata, jadi pakai ukuran kasar:
+Dari prompt: `max_words` (batas keras, 35% dari kata dialog, bagian Story saja), `target_words` (sekitar 32% dari kata dialog) dan batas bawah (28%). Tujuannya berada antara 30% dan 35%. Terlalu pendek (di bawah 28%) membuat teks menjadi sinopsis dan menghilangkan detail adegan inti, jadi pakai seluruh anggaran untuk adegan inti. Kamu tidak punya alat menghitung kata, jadi pakai ukuran kasar:
 
 - 1 kalimat ≈ 18-22 kata. 1 paragraf (4-5 kalimat) ≈ 90 kata.
 - `target_words` / 90 = jumlah paragraf bagian Story. Contoh: target 2.200 kata ≈ 24 paragraf.
@@ -51,8 +51,11 @@ Susun dari `bible.md` dan outline: Key Events (satu baris per butir, berurutan),
 3. **Kelengkapan inti**: semua adegan berbobot inti di outline ada.
 4. **Kata ganti**: telusuri tiap he/she/his/her/him terhadap tabel di `bible.md`.
 5. **Gaya**: daftar periksa `narrative-style.md` bagian 9. Tidak ada rantai kata kerja pelaporan. Tidak ada subjudul bernama stage.
-6. **Panjang**: perkiraan jumlah paragraf bagian Story terhadap anggaran.
-7. **Penanda**: tidak ada `[?: ...]` atau komentar stage tersisa di file final.
+6. **Panjang**: perkiraan jumlah paragraf bagian Story terhadap anggaran (di antara batas bawah dan `max_words`).
+7. **Kata kerja pelaporan** (`narrative-style.md` bagian 0b): telusuri tiap paragraf. Paragraf dengan lebih dari dua kalimat berpola "X said that..." ditulis ulang dengan pernyataan langsung, sebab-akibat, atau hasil. Target di bawah 15 per 1.000 kata.
+8. **Detail tanpa dasar**: cari kata inderawi (bedside, frantic, smiled, grinned, trembled, sighed, nodded, glared, coldly, warmly, sharply) dan setiap deskripsi lokasi/aksi fisik. Pastikan ada di cerita mentah/dialog atau hapus.
+9. **Sudut pandang pemain**: pastikan kata "player", "dialogue option", "pilihan pemain" tidak ada di bagian Story.
+10. **Penanda**: tidak ada `[?: ...]` atau komentar stage tersisa di file final.
 
 Catat temuan dan perbaikan di `work/<kat>/<id>/sum-progress.md`.
 

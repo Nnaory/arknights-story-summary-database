@@ -7,7 +7,7 @@ Teknik diadaptasi dari `danjdewhurst/story-skills` (MIT): `adaptation` (edisi te
 1. **Identik dalam fakta.** Jumlah babak, jumlah butir Key Events, jumlah butir Source Notes, angka, dan urutan sama dengan `en`. Tidak ada kalimat yang ditambah atau dibuang kecuali karena struktur bahasa.
 2. **Natural dalam bahasa.** Pecah atau gabung kalimat bila perlu agar terbaca seperti prosa Indonesia. Hindari struktur pasif berlebihan dan kata ganti berlebihan. Pakai bentuk lampau yang natural (tanpa penanda waktu yang tidak ada di sumber).
 3. **Nada sama.** Tegas tetap tegas, dingin tetap dingin. Jangan memperhalus atau mendramatisasi.
-4. **Nama dan istilah resmi tidak diterjemahkan**, ejaan identik dengan `en` dan `bible.md` (Amiya, Dobermann, Rhodes Island, Reunion Movement, Catastrophe, Originium, Oripathy, Infected, Ursus, Chernobog, PRTS, dst.). Istilah yang tidak ada di `bible.md` dan ragu: pertahankan bahasa Inggris dan catat di laporan.
+4. **Nama dan istilah resmi tidak diterjemahkan**, ejaan identik dengan `en` dan `bible.md` (Amiya, Dobermann, Rhodes Island, Reunion Movement, Catastrophe, Originium, Oripathy, Infected, Ursus, Chernobog, PRTS, dst.). Gelar dan sebutan khas karakter yang diucapkan sebagai nama (mis. "Radiant Knight" untuk Nearl, "Boss" bila dipakai sebagai sapaan khusus) tidak diterjemahkan, agar identik antar chapter. Istilah yang tidak ada di `bible.md` dan ragu: pertahankan bahasa Inggris dan catat di laporan.
 5. **Kata ganti**: ikuti `en`. Jika `en` memakai nama atau peran, pakai nama atau peran. Jangan menambah "dia/ia/beliau" untuk karakter yang tanpa bukti kata ganti. Bahasa Indonesia tidak membedakan gender pada "ia/dia", jadi aman, tetapi jangan sering mengulang kata ganti hingga kaku.
 
 ## 2. Kutipan

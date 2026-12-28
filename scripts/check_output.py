@@ -23,9 +23,16 @@ import sys
 from pathlib import Path
 
 MAX_RATIO = 0.35
-MIN_RATIO = 0.20
+MIN_RATIO = 0.28
+MAX_REPORT_PER_1K = 15.0
 REPORT = re.compile(
-    r"\b(said|says|asked|explained|told|answered|replied|added|noted|called|ordered|stated|whispered|admitted)\b", re.I
+    r"\b(said|says|asked|told|explained|answered|replied|added|noted|stated|whispered|admitted|argued|insisted|mentioned|reminded|warned|pleaded|claimed)\b",
+    re.I,
+)
+META_PLAYER = re.compile(r"\b(players?|pilihan pemain|dialogue options?|dialog options?)\b", re.I)
+SENSORY = re.compile(
+    r"\b(bedside|frantic|smiled|grinned|trembl\w*|sighed|nodded|glared|shrugged|coldly|warmly|sharply|tears|blushed|chuckled|smirked|gazed|stared)\b",
+    re.I,
 )
 GENDER = re.compile(r"\b(he|she|his|her|him|himself|herself)\b", re.I)
 EN_STOP = re.compile(r"\b(the|and|which|with|that|was|were|have|will|his|her|they|their|said)\b")
@@ -91,11 +98,13 @@ def pronoun_flags(story: str, prn: dict[str, str]) -> list[str]:
     none_names = [n for n, v in prn.items() if v == "none" and n != "Doctor"]
     named = [n for n, v in prn.items() if v != "none"]
     flags = []
-    for s in sentences(story):
+    sents = sentences(story)
+    for i, s in enumerate(sents):
         if not GENDER.search(s):
             continue
         has_none = [n for n in none_names if re.search(rf"\b{re.escape(n)}\b", s)]
-        has_named = [n for n in named if re.search(rf"\b{re.escape(n)}\b", s)]
+        ctx = s + " " + (sents[i - 1] if i > 0 else "")
+        has_named = [n for n in named if re.search(rf"\b{re.escape(n)}\b", ctx)]
         if has_none and not has_named:
             flags.append(f"[{'/'.join(has_none)}] {s[:140]}")
     return flags
@@ -185,8 +194,17 @@ def check_lang(lang: str, unit: str) -> int:
         print(f"   kata kerja pelaporan {m['report_verbs_per_1k']}/1000 kata, he/she/his/her {m['gender_pronouns']}")
     if ratio > MAX_RATIO:
         bad.append(f"Story {m['words']} kata melebihi batas {int(src * MAX_RATIO)} ({100 * ratio:.0f}% > 35%)")
-    if ratio < MIN_RATIO:
-        bad.append(f"Story {100 * ratio:.0f}% < 20%: kemungkinan ada hal penting yang hilang")
+    if lang == "en" and ratio < MIN_RATIO:
+        bad.append(f"Story {100 * ratio:.0f}% < {int(MIN_RATIO * 100)}%: terlalu pendek, kemungkinan menjadi sinopsis / hal penting hilang")
+    if lang == "en" and m["report_verbs_per_1k"] > MAX_REPORT_PER_1K:
+        bad.append(f"kata kerja pelaporan {m['report_verbs_per_1k']}/1000 kata > {MAX_REPORT_PER_1K:.0f} (tulis ulang paragraf berpola X said that)")
+    mp = sorted(set(w.lower() for w in META_PLAYER.findall(story)))
+    if mp:
+        bad.append(f"kata sudut pandang pemain di Story: {mp}")
+    if lang == "en":
+        sn = sorted(set(w.lower() for w in SENSORY.findall(story)))
+        if sn:
+            bad.append(f"kata inderawi untuk dicek terhadap sumber: {sn}")
     # metadata
     need = ["type", "category", "id", "title", "language", "source_dialog", "source_stages", "source_server", "status", "uncertain_items"]
     for k in need:

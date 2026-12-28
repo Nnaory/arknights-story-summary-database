@@ -1,6 +1,6 @@
 ---
 name: story-summarizer
-description: Merangkum cerita mentah Arknights (story-raw.md + bible.md di archive/) menjadi Story final berbahasa Inggris yang enak dibaca (bagian Story + Discussion) dan Fast Summary 1-2 paragraf, dengan batas panjang maksimal 35% dari jumlah kata dialog sumber. Gunakan untuk tugas "padatkan cerita mentah chapter X menjadi Story dan Fast Summary".
+description: Merangkum cerita mentah Arknights (story-raw.md + bible.md di archive/) menjadi Story final berbahasa Inggris yang enak dibaca (bagian Story + Discussion) dan Fast Summary 1-2 paragraf, dengan panjang bagian Story 28-35% dari jumlah kata dialog sumber (target 30-35%). Gunakan untuk tugas "padatkan cerita mentah chapter X menjadi Story dan Fast Summary".
 license: MIT
 compatibility: Hanya butuh baca dan tulis file.
 metadata:
@@ -26,7 +26,7 @@ Baca juga skill bersama `arknights-story-shared` (lore-guidelines, output-format
 ## Masukan
 
 - `archive/<kat>/<id>/story-raw.md` dan `bible.md` (utama).
-- Prompt tugas memuat: judul, jumlah stage, jumlah kata dialog sumber, **`max_words` (batas keras) dan `target_words`** untuk bagian Story.
+- Prompt tugas memuat: judul, jumlah stage, jumlah kata dialog sumber, **`max_words` (batas keras, 35%), `target_words` (sekitar 32%) dan `min_words` (28%)** untuk bagian Story.
 - File stage asli `archive/<kat>/<id>/NN-*.txt`: **hanya baca** dan hanya untuk memeriksa keraguan atau kutipan tertentu. Jangan menulis ulang dari dialog.
 
 ## Hasil
@@ -43,6 +43,7 @@ Berhenti dan laporkan jika: `story-raw.md` atau `bible.md` tidak ada, penanda `<
 
 - Tidak menulis ke `archive/`, `id/`, `sources.yaml`, atau `sources.md`.
 - Tidak menambah fakta yang tidak ada di cerita mentah/dialog. Tidak memakai pengetahuan di luar sumber.
-- Tidak melampaui `max_words`. Tidak memotong hal penting demi pendek (lihat seleksi di `compression-method.md`).
+- Tidak melampaui `max_words` dan tidak di bawah `min_words`. Tidak memotong hal penting demi pendek (lihat seleksi di `compression-method.md`).
+- Tidak menulis kata "player", "dialogue option", atau "pilihan pemain" di bagian Story (pilihan pemain hanya di Source Notes). Kata kerja pelaporan di bawah 15 per 1.000 kata. Past tense.
 - Tidak menyalin `[?: ...]` ke Story. Tidak memakai kode atau nama stage sebagai subjudul.
 - Tidak mengerjakan lebih dari satu chapter per tugas.

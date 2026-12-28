@@ -30,6 +30,36 @@ Baik (cerita):
 Perhatikan: fakta sama, tetapi urutan berdasarkan situasi, kata kerja pelaporan nyaris tidak ada, dan satu kutipan dilepas.
 
 Uji paragraf: bacakan tanpa tahu sumbernya. Jika terdengar seperti daftar siapa-berkata-apa, tulis ulang.
+### 0b. Aturan kata kerja pelaporan dan penulisan (terukur)
+
+`scripts/check_output.py` menghitung kata kerja pelaporan inti (said, asked, told, explained, answered, replied, added, noted, stated, whispered, admitted, argued, insisted, mentioned, reminded, warned, pleaded, claimed) per 1.000 kata. Target: **di bawah 15 per 1.000 kata**. Di atas 15 ditandai dan harus ditulis ulang.
+
+Aturan praktis:
+
+1. **Maksimal dua kalimat berpola "subjek + kata kerja pelaporan + bahwa/klausa" dalam satu paragraf**, dan jangan dua kalimat berturut-turut.
+2. **Nyatakan isinya, bukan siapa yang mengucapkannya.** "Reunion had cut every escape route" lebih baik daripada "Mephisto said his troops had cut every escape route", kecuali identitas pembicara itu sendiri penting (pengungkapan, ancaman, keputusan).
+3. **Pakai penggantian ini:** pernyataan fakta langsung; sebab-akibat ("Because X, Y decided Z"); keterangan penilaian ("In Dobermann's view, ..."); kutipan pendek yang berdiri sendiri; hasil dari tukar-ucapan ("After a brief argument, Amiya won").
+4. **Satu adegan = satu kalimat hasil** untuk tukar-ucapan panjang. Jangan menceritakan setiap giliran bicara.
+5. **Variasikan subjek kalimat.** Jangan lebih dari dua kalimat berturut-turut yang diawali nama karakter yang sama.
+6. **Kutipan:** maksimal sekitar satu per adegan, pendek, dan berdiri sebagai bagian kalimat narasi.
+7. **Past tense konsisten** (bukan present tense).
+8. **Tidak ada penulisan dari sudut pandang pemain.** Kata "player", "dialogue option", "pilihan pemain" tidak muncul di bagian Story/Cerita. Pilihan pemain dijelaskan hanya di Source Notes. Respons Doctor ditulis sebagai kejadian netral ("Doctor weighed in") atau dihilangkan, tanpa ucapan Doctor.
+9. **Detail fisik atau inderawi harus ada di cerita mentah/dialog.** Kata seperti bedside, frantic, smiled, grinned, trembled, sighed, nodded, glared, coldly, warmly, sharply tidak boleh muncul kecuali tertulis di sumber. Skrip menandai kata-kata ini untuk diperiksa.
+10. **Panjang:** target 30-35% dari kata dialog, minimal 28%. Terlalu pendek (di bawah 28%) membuat teks menjadi sinopsis. Gunakan sisa anggaran untuk adegan inti, bukan untuk eksposisi.
+
+Contoh penulisan ulang (isi dari Chapter 1, isi fakta tetap).
+
+Sebelum (3 kalimat, 2 kata kerja pelaporan, satu subjek berulang):
+> Dobermann warned her that trust was not built in a single battle, and that nobody in this world could be fully relied upon. Dobermann had still acknowledged Doctor as a commander and, on the battlefield at least, entrusted life to Doctor. Nearl quoted a Kazimierz saying, "Death catches up to you when you stop to take a break," and led the charge.
+
+Sesudah (0 kata kerja pelaporan):
+> Trust, in Dobermann's view, was not built in a single battle, and nobody in this world could be fully relied upon. Even so, on the battlefield at least, Dobermann had already entrusted life to Doctor's command. Nearl did not wait for more. "Death catches up to you when you stop to take a break," went the Kazimierz saying, and she led the charge.
+
+Sebelum (Chapter 0, tukar-ucapan dijabarkan per giliran):
+> Mephisto introduced himself. The party had never been Reunion's target, he said, but he found their tactics intriguing. He wanted a ritual of competition. Amiya pleaded that the Catastrophe was coming, and he answered that this was the best time to celebrate. She called him sick.
+
+Sesudah:
+> Mephisto introduced himself and apologized for Crownslayer's rudeness. The party had never been Reunion's target, but their tactics had caught his interest, and he wanted a little competition, a ritual of sorts. His troops had already cut every escape route, and the party would win simply by staying alive. Amiya's plea that the Catastrophe was coming drew only a reply that it was the best time to celebrate, and she called him sick.
 ## 1. Sudut pandang dan tense
 
 - Sudut pandang orang ketiga, narator mengikuti urutan kejadian di sumber.
@@ -64,7 +94,7 @@ Ringkas atau buang:
 
 Uji tiap paragraf: jika dihapus, apakah pembaca kehilangan informasi cerita? Jika tidak, hapus.
 
-Panjang bagian Story maksimal 35% dari jumlah kata dialog sumber (kata ucapan saja; diukur dengan `scripts/check_output.py`), dengan batas bawah sekitar 20%. Melampaui batas berarti terlalu dekat dengan dialog. Bagian yang bobotnya "latar" cukup satu-dua kalimat.
+Panjang bagian Story: target 30-35% dari jumlah kata dialog sumber, maksimal 35% (batas keras), minimal 28% (kata ucapan saja; diukur dengan `scripts/check_output.py`). Melampaui batas berarti terlalu dekat dengan dialog. Di bawah minimal berarti terlalu menyerupai sinopsis. Bagian yang bobotnya "latar" cukup satu-dua kalimat.
 
 ## 4. Struktur dan alur
 
@@ -123,7 +153,9 @@ Buat catatan singkat internal untuk karakter yang sering muncul dari apa yang te
 - [ ] Cerita terbaca seperti narasi, bukan daftar baris dialog atau urutan stage (bagian 0).
 - [ ] Tidak ada paragraf dengan lebih dari dua kalimat berpola "X berkata/menjelaskan bahwa".
 - [ ] Kutipan langsung maksimal sekitar satu per adegan.
-- [ ] Panjang Story di bawah 35% dari jumlah kata dialog sumber.
+- [ ] Panjang Story 28-35% dari jumlah kata dialog sumber.
+- [ ] Kata kerja pelaporan di bawah 15 per 1.000 kata (bagian 0b).
+- [ ] Tidak ada kata "player/choice/chose" dan tidak ada detail inderawi tanpa dasar di Story.
 - [ ] Versi `id` tidak memuat bahasa Inggris selain nama dan istilah resmi.
 - [ ] Tidak ada paragraf yang bisa dihapus tanpa kehilangan informasi.
 - [ ] Dialog yang dikutip ada di sumber dan punya nilai naratif.

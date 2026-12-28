@@ -54,7 +54,7 @@ python scripts/check_output.py stats <story.md> [<story-id.md>] --source-words N
 
 `pending` -> `dialog-ready` -> `raw-writing` -> `raw-ready` -> `summarizing` -> `summary-ready` -> `translating` -> `written` -> `reviewed`. Status khusus `failed` (alasan di `note`). `reviewed` hanya diubah pemilik.
 
-Batas panjang: `max_words = floor(0.35 x kata dialog)`, `target_words = 0.9 x max_words`, perkiraan paragraf = `target_words / 90`. Kata dialog dari baris pertama keluaran `check_output.py en`.
+Batas panjang: `max_words = floor(0.35 x kata dialog)`, `target_words = round(0.32 x kata dialog)`, `min_words = ceil(0.28 x kata dialog)`, perkiraan paragraf = `target_words / 90`. Kata kerja pelaporan di Story `en` di bawah 15 per 1.000 kata. Kata dialog dari baris pertama keluaran `check_output.py en`.
 
 ## 6. Template tugas (isi prompt saat dispatch)
 
@@ -62,7 +62,7 @@ Batas panjang: `max_words = floor(0.35 x kata dialog)`, `target_words = 0.9 x ma
 > Kerjakan chapter `<kat>/<id>` (judul: `<title>`). Dialog di `archive/<kat>/<id>/` (`<N>` stage, `<W>` kata ucapan). Ikuti skill dialog-to-story dan arknights-story-shared. Hasil: `archive/<kat>/<id>/story-raw.md` dan `bible.md`. Resume dari `work/<kat>/<id>/d2s-progress.md` bila ada. Laporkan path, jumlah stage, jumlah hal tidak jelas, kata ganti tanpa bukti, dan kesulitan.
 
 **story-summarizer**
-> Kerjakan chapter `<kat>/<id>` (judul: `<title>`, `<N>` stage). Masukan: `archive/<kat>/<id>/story-raw.md` dan `bible.md`. Kata dialog sumber: `<W>`. **max_words: `<M>`** (bagian Story saja, batas keras), target_words: `<T>`, perkiraan `<P>` paragraf. Ikuti skill story-summarizer dan arknights-story-shared. Hasil: `en/<kat>/<id>/story.md` dan `fast-summary.md`. Laporkan path, perkiraan paragraf dan babak, jumlah butir Source Notes, bagian berisiko, kesulitan.
+> Kerjakan chapter `<kat>/<id>` (judul: `<title>`, `<N>` stage). Masukan: `archive/<kat>/<id>/story-raw.md` dan `bible.md`. Kata dialog sumber: `<W>`. **max_words: `<M>`** (bagian Story saja, batas keras), target_words: `<T>`, min_words: `<L>`, perkiraan `<P>` paragraf. Past tense. Kata kerja pelaporan di bawah 15 per 1.000 kata. Ikuti skill story-summarizer dan arknights-story-shared. Hasil: `en/<kat>/<id>/story.md` dan `fast-summary.md`. Laporkan path, perkiraan paragraf dan babak, jumlah butir Source Notes, bagian berisiko, kesulitan.
 
 **story-translator**
 > Kerjakan chapter `<kat>/<id>` (judul: `<title>`). Masukan: `en/<kat>/<id>/story.md` dan `fast-summary.md`, glosarium di `archive/<kat>/<id>/bible.md`. Ikuti skill story-translator dan arknights-story-shared. Hasil: `id/<kat>/<id>/story.md` dan `fast-summary.md`. Laporkan path, kecocokan jumlah babak/butir, label baru, kemungkinan kesalahan di en, kesulitan.

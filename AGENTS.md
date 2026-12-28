@@ -12,7 +12,7 @@ Database ringkasan cerita Arknights (bukan dialog per stage): setiap chapter men
 |---|---|---|
 | **Koordinator** (agent utama) | Ambil dialog, validasi, kirim tugas ke agent lain, periksa tiap hasil dengan skrip, perbaiki kebocoran bahasa dan salah ketik, perbarui status | `sources.yaml` -> `archive/.../NN-*.txt`, status |
 | **`dialog-to-story`** | Dialog menjadi cerita mentah lengkap + bible | `archive/.../NN-*.txt` -> `archive/.../story-raw.md`, `bible.md` |
-| **`story-summarizer`** | Memadatkan cerita mentah menjadi Story final en (maks 35% dari kata dialog) + Fast Summary en | `story-raw.md`, `bible.md` -> `en/.../story.md`, `fast-summary.md` |
+| **`story-summarizer`** | Memadatkan cerita mentah menjadi Story final en (28-35% dari kata dialog, kata kerja pelaporan di bawah 15/1000 kata) + Fast Summary en | `story-raw.md`, `bible.md` -> `en/.../story.md`, `fast-summary.md` |
 | **`story-translator`** | Menerjemahkan Story dan Fast Summary en ke id | `en/.../*.md`, `bible.md` -> `id/.../story.md`, `fast-summary.md` |
 
 Model kerja:

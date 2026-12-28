@@ -252,6 +252,13 @@ def main() -> int:
         target.write_text("\n".join(header) + body, encoding="utf-8", newline="\n")
         print(f"  ok  {fname:34} {stats['dialog_lines']:4} baris, {stats['choices']} pilihan")
         written += 1
+    try:
+        sys.path.insert(0, str(Path(__file__).parent))
+        from make_manifest import build  # noqa: E402
+
+        (outdir / "stages.md").write_text(build(outdir), encoding="utf-8", newline="\n")
+    except Exception as e:  # noqa: BLE001
+        print(f"peringatan: gagal menulis stages.md: {e}")
     print(f"selesai: {written} ditulis, {skipped} dilewati")
     return 0
 

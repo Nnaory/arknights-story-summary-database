@@ -34,7 +34,7 @@ docs/      data-source.md  workflow.md  tasks.md
 archive/   dialog + story-raw.md + bible.md   (lokal, di-ignore git)
 work/      catatan kerja dan progres agent     (lokal, di-ignore git)
 en/ id/    hasil akhir yang di-commit: <kategori>/<id>/story.md dan fast-summary.md
-scripts/   fetch_dialog.py  validate_dialog.py  check_output.py  plan_parts.py
+scripts/   fetch_dialog.py  validate_dialog.py  check_output.py  plan_parts.py  make_manifest.py
 .kiro/     agents/ dan skills/ (arknights-story-shared, dialog-to-story, story-summarizer, story-revisitor, story-translator)
 ```
 
@@ -42,6 +42,7 @@ Kategori: `main-story` atau `side-stories`. Id main story: `chapter-NN`.
 
 ## Aturan umum
 
+- Agent tidak punya alat daftar folder: nama file stage dibaca dari `archive/<kat>/<id>/stages.md` (dibuat `fetch_dialog.py` atau `make_manifest.py`), jangan ditebak.
 - Dialog di `archive/` adalah satu-satunya dasar fakta. Jangan menambah lore dari ingatan.
 - Hak cipta: dialog, cerita mentah, dan catatan tidak di-commit. Story hanya memuat kutipan pendek dan selektif.
 - Hanya koordinator yang mengubah `sources.yaml`. Tidak ada agent yang mengubah `sources.md`.

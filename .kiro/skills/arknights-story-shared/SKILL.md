@@ -29,3 +29,5 @@ Skill ini dibaca oleh ketiga agent penulis. Tiap agent juga punya skill perannya
 6. Yang tidak jelas dicatat, tidak ditebak. Catatan itu berakhir sebagai Catatan Sumber / Source Notes di Story final.
 7. Tidak menulis ke `archive/**/*.txt`, `sources.yaml`, atau `sources.md`.
 8. Kutipan pendek dan selektif. Tidak menyalin adegan panjang.
+
+- **Nama file stage**: baca `archive/<kat>/<id>/stages.md` untuk nama persis (nomor stage tidak berurutan, tidak ada alat daftar folder). Jangan menebak nama.

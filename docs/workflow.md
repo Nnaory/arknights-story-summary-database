@@ -34,6 +34,9 @@ Aturan dispatch saat notifikasi sub-agent masuk (koordinator):
 
 ## 3. Perintah koordinator
 
+Agent tidak punya alat daftar folder. Setiap folder chapter di `archive/` harus punya `stages.md` (manifest nama file stage). `fetch_dialog.py` menulisnya otomatis; untuk chapter yang sudah ada: `python scripts/make_manifest.py --all`. Semua template tugas `dialog-to-story` dan agent lain yang membuka stage harus menyebut manifest ini.
+
+
 ```
 python scripts/fetch_dialog.py --list                    # daftar chapter di indeks
 python scripts/fetch_dialog.py main_0                    # unduh -> archive/main-story/chapter-00/
@@ -72,7 +75,7 @@ Aturan toleransi: batas normal berlaku. Sampai `tolerance_max` hanya jika chapte
 ## 6. Template tugas (isi prompt saat dispatch)
 
 **dialog-to-story**
-> Kerjakan chapter `<kat>/<id>` (judul: `<title>`). Dialog di `archive/<kat>/<id>/` (`<N>` stage, `<W>` kata ucapan). Ikuti skill dialog-to-story dan arknights-story-shared. Hasil: `archive/<kat>/<id>/story-raw.md` dan `bible.md`. Resume dari `work/<kat>/<id>/d2s-progress.md` bila ada. Semua path relatif terhadap root repo. Laporkan path, jumlah stage, jumlah hal tidak jelas, kata ganti tanpa bukti, dan kesulitan.
+> Kerjakan chapter `<kat>/<id>` (judul: `<title>`). Dialog di `archive/<kat>/<id>/` (`<N>` stage, `<W>` kata ucapan; nama file stage persis ada di `archive/<kat>/<id>/stages.md`, jangan menebak). Ikuti skill dialog-to-story dan arknights-story-shared. Hasil: `archive/<kat>/<id>/story-raw.md` dan `bible.md`. Resume dari `work/<kat>/<id>/d2s-progress.md` bila ada. Semua path relatif terhadap root repo. Laporkan path, jumlah stage, jumlah hal tidak jelas, kata ganti tanpa bukti, dan kesulitan.
 
 **story-summarizer**
 > Kerjakan chapter `<kat>/<id>` (judul: `<title>`, `<N>` stage). Masukan: `archive/<kat>/<id>/story-raw.md` dan `bible.md`. Kata dialog sumber: `<W>`. normal_max `<M>` (batas normal bagian Story), target `<T>`, min `<L>`, perkiraan `<P>` paragraf. Past tense. Kata kerja pelaporan di bawah 15 per 1.000 kata. Ikuti skill story-summarizer dan arknights-story-shared. Hasil: `en/<kat>/<id>/story.md` dan `fast-summary.md`. (Polesan gaya dan pengulangan nama dikerjakan revisitor sesudahnya; fokus pada isi yang benar dan padat.)

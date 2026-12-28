@@ -8,6 +8,8 @@ Teknik diadaptasi dari `danjdewhurst/story-skills` (MIT): `chapter-writing` (tul
 
 ### 0. Intake dan resume
 
+0. Baca `archive/<kat>/<id>/stages.md` (manifest nama file stage yang persis). Jangan menebak nama file stage.
+
 1. Daftar file stage di `archive/<kategori>/<id>/`. Jalankan gerbang validasi (SKILL.md).
 2. Jika `work/<kategori>/<id>/d2s-progress.md` sudah ada, baca dan **lanjutkan** dari stage berikutnya yang belum selesai. Jangan mengulang stage yang sudah ditandai.
 3. Jika belum ada: buat

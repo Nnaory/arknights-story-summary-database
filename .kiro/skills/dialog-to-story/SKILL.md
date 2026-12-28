@@ -32,6 +32,10 @@ Folder `archive/<kategori>/<id>/` berisi file stage berurutan `NN-*.txt`, bahasa
 - Baris kosong memisahkan adegan. Nama pemain ditulis "Doctor".
 - Dialog tidak memuat deskripsi adegan, aksi, atau ekspresi.
 
+## Daftar file stage (WAJIB)
+
+Kamu tidak punya alat untuk melihat isi folder, dan nama file stage tidak berurutan (nomor stage di game melompat, mis. `09-5-6-beg` langsung setelah `08-5-4-end`). **Jangan menebak nama file.** Baca `archive/<kat>/<id>/stages.md` (manifest: nomor urut, nama file persis, jumlah kata, judul stage), lalu buka tiap stage dengan nama persis dari tabel itu. Jika manifest tidak ada, berhenti dan laporkan (koordinator membuatnya dengan `python scripts/make_manifest.py <kat>/<id>`). Jika sebuah pembacaan file gagal (file tidak ditemukan), periksa lagi nama di manifest, jangan mencoba nama lain secara acak.
+
 ## Hasil kerja
 
 - `archive/<kategori>/<id>/story-raw.md`: cerita mentah lengkap, satu bagian per stage, ditandai komentar `<!-- stage: ... -->`.

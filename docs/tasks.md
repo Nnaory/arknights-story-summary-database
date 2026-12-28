@@ -40,7 +40,7 @@ Chapter 0-4 kecil (5-9 ribu kata). Chapter 5 sampai 15 jauh lebih besar: total s
 |---|---|---|
 | 1 | 0, 1 | selesai, written (uji coba alur) |
 | 2 | 2, 3, 4 | selesai, written (draf, belum direview pemilik) |
-| 3 | 5 (14k kata), 6 (34k kata, 2 bagian), 7 (44k kata, 3 bagian) | berjalan |
+| 3 | 5 (14k kata), 6 (34k kata, 2 bagian), 7 (44k kata, 3 bagian) | selesai, written (draf, belum direview pemilik) |
 | 4 | 8 (78k), 9 (44k) | menunggu |
 | 5 | 10 (62k), 11 (47k), 12 (50k) | menunggu |
 | 6 | 13 (54k), 14 (93k), 15 (49k) | menunggu |
@@ -87,3 +87,4 @@ Perkiraan waktu `dialog-to-story` sekitar 1 menit per 1.000 kata dialog; total c
 - Batch 1: uji coba tiga alur (satu agent; tiga agent; empat agent dengan revisitor). Alur empat agent dipilih.
 - Batch 2: chapter 2-4 lewat alur empat agent. Semua `written`, Story 32-34% dari dialog, kata kerja pelaporan 3-14 per 1.000 kata. Waktu agent sekitar 15-17 menit per chapter (jam dinding batch sekitar 36 menit). Perbaikan selama batch: tiga kesalahan klaim kecil di `en`/`id`, dan salah deteksi "record player" di skrip.
 - Setelah batch 2: dialog chapter 5-15 diunduh, konverter ditambah penanganan `[delay]`, `[charslot]`, `[animtext]`, dan validator menerima stage tanpa dialog.
+- Batch 3: chapter 5-7 selesai (jam dinding sekitar 232 menit, termasuk sekitar 3 jam menunggu izin yang sudah diperbaiki, lihat workflow.md bagian 10). Story en 3.471 / 6.416 / 8.120 kata (24% / 19% / 18% dari dialog), kata kerja pelaporan 5-9 per 1.000 kata. Mode bagian bekerja. Temuan: rujukan internal `(bible Unclear N)` bocor ke Source Notes chapter 6-7 (dibersihkan; checker kini menandainya).

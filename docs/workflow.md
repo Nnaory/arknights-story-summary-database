@@ -115,3 +115,17 @@ Chapter di atas 20.000 kata dialog dipecah menjadi bagian (sekitar 15.000-19.000
 4. `story-revisitor` dan `story-translator`: satu tugas per chapter pada file gabungan, bekerja per babak dengan progres tersimpan.
 5. Anggaran bagian untuk summarizer: bagi `normal_max`/`target`/`min` chapter sebanding dengan kata dialog bagian itu (`part_max = normal_max x kata_bagian / kata_chapter`).
 6. Status di `sources.yaml` tetap level chapter. Progres bagian di `parts.json` (`d2s`, `summary`: `pending`/`done`), diperbarui koordinator.
+
+## 10. Izin tanpa prompt (agar sub-agent tidak berhenti menunggu persetujuan)
+
+Kiro memeriksa setiap pemanggilan alat sub-agent terhadap dua kebijakan: aturan agent itu sendiri **dan** kebijakan sesi induk (permissions.yaml user/workspace). Jika kebijakan sesi induk tidak punya aturan untuk suatu pemanggilan, Kiro bertanya ke pengguna walaupun aturan agent mengizinkannya. Akibatnya sub-agent berhenti menunggu klik "izinkan" jika pengguna tidak di depan layar (kasus nyata: summarizer chapter 5 memakan 1 jam 43 menit karena menunggu persetujuan).
+
+Solusi: aturan `allow` yang sama ditaruh di permissions.yaml scope workspace. Salinan template ada di `docs/permissions.workspace.yaml`. Lokasi file aktif (per mesin): `~/.kiro/workspace-roots/<hash>/permissions.yaml`, dengan `<hash>` adalah folder workspace ini (cari folder yang `permissions.yaml`-nya berisi `workspaceTrusted: true`, atau yang namanya sama dengan folder sesi di `~/.kiro/sessions/`). Isi aturan:
+
+- `subagent` allow untuk `dialog-to-story`, `story-summarizer`, `story-revisitor`, `story-translator`.
+- `skill` allow untuk lima skill proyek.
+- `fs_read` allow untuk `AGENTS.md`, `README.md`, `sources.yaml`, `docs/`, `archive/`, `work/`, `en/`, `id/`, `.kiro/`, `scripts/`.
+- `fs_write` allow hanya untuk `en/`, `id/`, `work/`, `archive/**/story-raw.md`, `archive/**/story-raw.part-*.md`, `archive/**/bible.md`.
+- `fs_write` **deny** untuk `archive/**/*.txt`, `archive/**/stages.md`, `archive/**/parts.json`, `sources.yaml`, `sources.md` (deny selalu menang).
+
+Pada mesin atau workspace baru: salin `docs/permissions.workspace.yaml` ke lokasi di atas (ganti isi `rules`; pertahankan `workspaceTrusted: true`). Jika sub-agent tampak diam lama tanpa kemajuan di `work/`, kemungkinan ia menunggu persetujuan: periksa terminal sesi.

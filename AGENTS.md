@@ -45,6 +45,7 @@ Kategori: `main-story` atau `side-stories`. Id main story: `chapter-NN`.
 - Agent tidak punya alat daftar folder: nama file stage dibaca dari `archive/<kat>/<id>/stages.md` (dibuat `fetch_dialog.py` atau `make_manifest.py`), jangan ditebak.
 - Dialog di `archive/` adalah satu-satunya dasar fakta. Jangan menambah lore dari ingatan.
 - Hak cipta: dialog, cerita mentah, dan catatan tidak di-commit. Story hanya memuat kutipan pendek dan selektif.
+- Sub-agent berjalan tanpa prompt izin berkat permissions.yaml workspace (template `docs/permissions.workspace.yaml`, penjelasan `docs/workflow.md` bagian 10). Jika sub-agent berhenti lama tanpa kemajuan, periksa apakah ia menunggu izin.
 - Hanya koordinator yang mengubah `sources.yaml`. Tidak ada agent yang mengubah `sources.md`.
 - Jangan commit atau push tanpa diminta pemilik.
 - Bila ragu pada keputusan yang berdampak, tanyakan ke pemilik dengan format: pertanyaan lalu rekomendasi.

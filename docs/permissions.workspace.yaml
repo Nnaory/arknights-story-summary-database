@@ -1,0 +1,46 @@
+rules:
+  # Pipeline sub-agents (dialog-to-story, story-summarizer, story-revisitor, story-translator) run unattended.
+  # Their own agent files already restrict paths; these allow rules stop approval prompts from the parent session.
+  - capability: subagent
+    match: ["dialog-to-story", "story-summarizer", "story-revisitor", "story-translator"]
+    effect: allow
+
+  - capability: skill
+    match: ["arknights-story-shared", "dialog-to-story", "story-summarizer", "story-revisitor", "story-translator"]
+    effect: allow
+
+  - capability: fs_read
+    match:
+      - "AGENTS.md"
+      - "README.md"
+      - "sources.yaml"
+      - "docs/**"
+      - "archive/**"
+      - "work/**"
+      - "en/**"
+      - "id/**"
+      - ".kiro/skills/**"
+      - ".kiro/agents/**"
+      - "scripts/**"
+    effect: allow
+
+  - capability: fs_write
+    match:
+      - "en/**"
+      - "id/**"
+      - "work/**"
+      - "archive/**/story-raw.md"
+      - "archive/**/story-raw.part-*.md"
+      - "archive/**/bible.md"
+    effect: allow
+
+  # Never let a sub-agent touch the source dialog, the status file, or the private notes.
+  - capability: fs_write
+    match:
+      - "archive/**/*.txt"
+      - "archive/**/stages.md"
+      - "archive/**/parts.json"
+      - "sources.yaml"
+      - "sources.md"
+    effect: deny
+workspaceTrusted: true

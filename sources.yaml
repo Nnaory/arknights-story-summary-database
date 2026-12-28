@@ -37,13 +37,13 @@ sources:
     category: main-story
     entry: main_5
     title: "Necessary Solutions"
-    status: raw-writing
+    status: translating
     note: ""
   - id: chapter-06
     category: main-story
     entry: main_6
     title: "Partial Necrosis"
-    status: dialog-ready
+    status: raw-writing
     note: ""
   - id: chapter-07
     category: main-story

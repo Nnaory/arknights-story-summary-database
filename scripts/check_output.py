@@ -240,6 +240,8 @@ def check_lang(lang: str, unit: str) -> int:
         print(f"   id: {m['words']} kata; acuan utama adalah en")
     if lang == "en" and m["report_verbs_per_1k"] > MAX_REPORT_PER_1K:
         bad.append(f"kata kerja pelaporan {m['report_verbs_per_1k']}/1000 kata > {MAX_REPORT_PER_1K:.0f} (tulis ulang paragraf berpola X said that)")
+    if re.search(r"\b[Bb]ible\b|story-raw|stage-notes", text):
+        bad.append("rujukan berkas internal (bible/story-raw/stage-notes) ada di teks publik; hapus")
     mp = sorted(set(w.lower() for w in META_PLAYER.findall(story)))
     if mp:
         bad.append(f"kata sudut pandang pemain di Story: {mp}")

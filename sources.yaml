@@ -37,19 +37,19 @@ sources:
     category: main-story
     entry: main_5
     title: "Necessary Solutions"
-    status: translating
+    status: written
     note: ""
   - id: chapter-06
     category: main-story
     entry: main_6
     title: "Partial Necrosis"
-    status: raw-writing
+    status: written
     note: ""
   - id: chapter-07
     category: main-story
     entry: main_7
     title: "The Birth of Tragedy"
-    status: dialog-ready
+    status: written
     note: ""
   - id: chapter-08
     category: main-story

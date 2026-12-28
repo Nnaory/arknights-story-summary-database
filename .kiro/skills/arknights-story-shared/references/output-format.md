@@ -102,6 +102,7 @@ Aturan isi:
 - Subjudul bagian 1 netral. Jangan memakai nama atau kode stage (mis. "0-1", "Collapse") dan jangan membocorkan hal yang belum terjadi.
 - Bagian 2 ringkas. Boleh daftar dan tabel. Sub-bagian tanpa isi boleh dihilangkan, kecuali Source Notes / Catatan Sumber.
 - `uncertain_items` sama dengan jumlah butir Source Notes.
+- Teks publik (Story, Discussion, Fast Summary) tidak boleh menyebut berkas internal: jangan menulis "bible", "Unclear N", "story-raw", "stage-notes", atau nama berkas arsip. Source Notes menjelaskan ketidakjelasan dengan kalimat biasa, tanpa rujukan nomor ke bible.
 
 ## 6. Batas panjang (diukur oleh `scripts/check_output.py`)
 

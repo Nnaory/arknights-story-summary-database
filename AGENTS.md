@@ -47,6 +47,7 @@ Kategori: `main-story` atau `side-stories`. Id main story: `chapter-NN`.
 - Hak cipta: dialog, cerita mentah, dan catatan tidak di-commit. Story hanya memuat kutipan pendek dan selektif.
 - Sub-agent berjalan tanpa prompt izin berkat permissions.yaml workspace (template `docs/permissions.workspace.yaml`, penjelasan `docs/workflow.md` bagian 10). Jika sub-agent berhenti lama tanpa kemajuan, periksa apakah ia menunggu izin.
 - Hanya koordinator yang mengubah `sources.yaml`. Tidak ada agent yang mengubah `sources.md`.
+- Laporan akhir tiap batch: singkat saja (hasil secara umum dan ada masalah atau tidak). Tanpa tabel statistik dan perbandingan, kecuali diminta pemilik. Statistik tetap dicatat di `work/runs/` untuk keperluan internal.
 - Jangan commit atau push tanpa diminta pemilik.
 - Bila ragu pada keputusan yang berdampak, tanyakan ke pemilik dengan format: pertanyaan lalu rekomendasi.
 - Jika sesi hilang: baca `docs/workflow.md` bagian "Pemulihan", lalu pulihkan keadaan dari disk.

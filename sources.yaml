@@ -55,13 +55,13 @@ sources:
     category: main-story
     entry: main_8
     title: "Roaring Flare"
-    status: dialog-ready
+    status: written
     note: ""
   - id: chapter-09
     category: main-story
     entry: main_9
     title: "Stormwatch"
-    status: dialog-ready
+    status: written
     note: ""
   - id: chapter-10
     category: main-story

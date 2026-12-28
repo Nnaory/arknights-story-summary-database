@@ -1,6 +1,6 @@
 # AGENTS.md: panduan untuk agent
 
-Dibaca otomatis oleh agent Kiro. Pemilik repo berbicara dalam bahasa Indonesia, jadi balas dalam bahasa Indonesia. Isi di `en/` dan `id/` mengikuti bahasa foldernya. Rincian alur kerja, antrian, template tugas, dan pemulihan sesi ada di **`docs/workflow.md`**. Asal data dialog ada di `docs/data-source.md`.
+Dibaca otomatis oleh agent Kiro. Pemilik repo berbicara dalam bahasa Indonesia, jadi balas dalam bahasa Indonesia. Isi di `en/` dan `id/` mengikuti bahasa foldernya. Rincian alur kerja, antrian, template tugas, dan pemulihan sesi ada di **`docs/workflow.md`**. Asal data dialog ada di `docs/data-source.md`. Urutan batch dan chapter yang akan dikerjakan ada di **`docs/tasks.md`**.
 
 ## Tujuan
 
@@ -30,7 +30,7 @@ Model kerja:
 
 ```
 AGENTS.md  README.md  sources.yaml (status; hanya koordinator yang menulis)  sources.md (pribadi, di-ignore)
-docs/      data-source.md  workflow.md
+docs/      data-source.md  workflow.md  tasks.md
 archive/   dialog + story-raw.md + bible.md   (lokal, di-ignore git)
 work/      catatan kerja dan progres agent     (lokal, di-ignore git)
 en/ id/    hasil akhir yang di-commit: <kategori>/<id>/story.md dan fast-summary.md

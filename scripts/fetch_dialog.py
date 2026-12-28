@@ -78,6 +78,7 @@ def resolve_sha(ref: str) -> str:
 # ---------------------------------------------------------------- konversi
 def clean_text(s: str) -> str:
     s = TAG_RE.sub("", s)
+    s = s.replace("</>", "").replace("<>", "")
     s = re.sub(r"Dr\.\s*\{@nickname\}", "Doctor", s, flags=re.I)
     s = re.sub(r"\{@nickname\}", "Doctor", s, flags=re.I)
     return re.sub(r"\s+", " ", s).strip()
@@ -137,7 +138,9 @@ def convert(raw: str) -> tuple[str, dict]:
         elif low == "predicate":
             refs = (attr(args, "references") or "").replace(";", ", ")
             emit(f">> If choice {refs}:")
-        elif low in ("subtitle", "sticker"):
+        elif low in ("delay", "charslot", "camerashake", "cameraeffect", "playsound", "playmusic", "stopmusic", "image", "imagetween", "blocker", "character", "dialog", "skiptothis", "gotopage", "tutorial"):
+            continue
+        elif low in ("subtitle", "sticker", "animtext"):
             body = clean_text(attr(args, "text") or text)
             if body:
                 emit(f"[On-screen text] {body}")

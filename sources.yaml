@@ -15,3 +15,87 @@ sources:
     title: "Evil Time Part 2"
     status: written
     note: ""
+  - id: chapter-02
+    category: main-story
+    entry: main_2
+    title: "Separated Hearts"
+    status: written
+    note: ""
+  - id: chapter-03
+    category: main-story
+    entry: main_3
+    title: "Stinging Shock"
+    status: written
+    note: ""
+  - id: chapter-04
+    category: main-story
+    entry: main_4
+    title: "Burning Run"
+    status: written
+    note: ""
+  - id: chapter-05
+    category: main-story
+    entry: main_5
+    title: "Necessary Solutions"
+    status: dialog-ready
+    note: ""
+  - id: chapter-06
+    category: main-story
+    entry: main_6
+    title: "Partial Necrosis"
+    status: dialog-ready
+    note: ""
+  - id: chapter-07
+    category: main-story
+    entry: main_7
+    title: "The Birth of Tragedy"
+    status: dialog-ready
+    note: ""
+  - id: chapter-08
+    category: main-story
+    entry: main_8
+    title: "Roaring Flare"
+    status: dialog-ready
+    note: ""
+  - id: chapter-09
+    category: main-story
+    entry: main_9
+    title: "Stormwatch"
+    status: dialog-ready
+    note: ""
+  - id: chapter-10
+    category: main-story
+    entry: main_10
+    title: "Shatterpoint"
+    status: dialog-ready
+    note: ""
+  - id: chapter-11
+    category: main-story
+    entry: main_11
+    title: "Return To Mist"
+    status: dialog-ready
+    note: ""
+  - id: chapter-12
+    category: main-story
+    entry: main_12
+    title: "All Quiet Under the Thunder"
+    status: dialog-ready
+    note: ""
+  - id: chapter-13
+    category: main-story
+    entry: main_13
+    title: "The Whirlpool that is Passion"
+    status: dialog-ready
+    note: ""
+  - id: chapter-14
+    category: main-story
+    entry: main_14
+    title: "Absolved Will Be the Seekers"
+    status: dialog-ready
+    note: ""
+  - id: chapter-15
+    category: main-story
+    entry: main_15
+    title: "Dissociative Recombination"
+    status: dialog-ready
+    note: ""

@@ -30,7 +30,7 @@ REPORT = re.compile(
     r"\b(said|says|asked|told|explained|answered|replied|added|noted|stated|whispered|admitted|argued|insisted|mentioned|reminded|warned|pleaded|claimed)\b",
     re.I,
 )
-META_PLAYER = re.compile(r"\b(players?|pilihan pemain|dialogue options?|dialog options?)\b", re.I)
+META_PLAYER = re.compile(r"(?<!record )\b(players?|pilihan pemain|dialogue options?|dialog options?)\b", re.I)
 SENSORY = re.compile(
     r"\b(bedside|frantic|smiled|grinned|trembl\w*|sighed|nodded|glared|shrugged|coldly|warmly|sharply|tears|blushed|chuckled|smirked|gazed|stared)\b",
     re.I,

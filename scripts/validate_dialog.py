@@ -50,12 +50,13 @@ def validate_file(path: Path) -> tuple[list[str], int, Counter]:
             speakers[m.group("who")] += 1
         else:
             errors.append(f"{path.name}:{n}: baris tidak dikenali: {line[:60]}")
-    if dialog == 0:
-        errors.append(f"{path.name}: tidak ada baris dialog")
     return errors, dialog, speakers
 
 
 def main() -> int:
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
     if len(sys.argv) != 2:
         print(__doc__)
         return 1
@@ -73,7 +74,7 @@ def main() -> int:
         errors += e
         total += d
         speakers.update(s)
-        print(f"  {f.name:34} {d:4} baris dialog" + ("  GAGAL" if e else ""))
+        print(f"  {f.name:34} {d:4} baris dialog" + ("  GAGAL" if e else ("  (stage tanpa dialog di data sumber)" if d == 0 else "")))
 
     if target.is_dir():
         nums = [int(m.group(1)) for f in files if (m := ORDER_RE.match(f.name))]
@@ -82,6 +83,8 @@ def main() -> int:
         elif nums != list(range(1, len(nums) + 1)):
             errors.append(f"awalan urutan tidak berurutan: {nums}")
 
+    if total == 0:
+        errors.append("tidak ada baris dialog sama sekali")
     print(f"file: {len(files)}, baris dialog: {total}, pembicara: {len(speakers)}")
     print("pembicara: " + ", ".join(f"{k} ({v})" for k, v in speakers.most_common()))
     if errors:

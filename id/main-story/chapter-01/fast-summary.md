@@ -4,15 +4,15 @@ category: main-story
 id: chapter-01
 title: "Evil Time Part 2"
 language: id
+story: id/main-story/chapter-01/story.md
 source_dialog: archive/main-story/chapter-01/
 source_stages: 12
 source_server: en_US
 status: draft
-story: id/main-story/chapter-01/story.md
 ---
 
 # Evil Time Part 2: Fast Summary
 
-Sebuah regu Rhodes Island yang dipimpin Dobermann, Nearl, dan Ace berjuang melintasi Chernobog yang dikuasai Reunion ketika Catastrophe berkumpul di atas kepala. Di tengah jalan mereka menemukan klinik Azazel yang terbengkalai, dan Amiya menjelaskan kepada Doctor bagaimana para Infected diperlakukan. Penilaian Doctor mengarah pada serbuan cepat menembus wilayah musuh. Warga sipil diserang, dan Catastrophe jatuh menimpa kota, menewaskan banyak pejuang Reunion.
+Dengan waktu kurang dari satu jam, pasukan Rhodes Island yang dipimpin Dobermann, Nearl, Ace, dan Amiya menerobos Chernobog yang dikuasai Reunion untuk menyelamatkan Doctor. Di tengah jalan mereka melewati klinik Azazel yang ditinggalkan, tempat Amiya menceritakan bagaimana dunia memperlakukan para Infected, lalu bertempur melintasi wilayah Reunion ketika Catastrophe berkumpul di atas kepala. Saat Catastrophe jatuh, pasukan selamat dari hantaman pertama, dengan Nearl melindungi Doctor, tetapi alun-alun di depan sudah penuh pejuang Reunion.
 
-Di alun-alun, Talulah, penguasa Reunion, muncul sendirian dan menekan regu dengan Arts panasnya. Amiya menahannya sampai kehilangan kesadaran, Nearl melawan Arts itu, dan Ace bertahan agar yang lain bisa lolos. Mereka yang bertahan tidak kembali. Di pintu keluar, W menguji regu, lalu pergi atas perintah Talulah setelah berkata bahwa lain kali ia menginginkan kebenaran dari Doctor. Regu mundur, dan Amiya merasakan duka yang tiba-tiba.
+Talulah, penguasa Reunion, berjalan keluar sendirian. Nearl dan Ace menawarkan diri menahannya, Amiya menahan Arts Talulah dengan pengorbanan besar, dan Ace menyuruh Amiya serta Doctor pergi. Pasukan berhasil menembus kepungan, tetapi mereka yang bertahan tidak kembali. Di pintu keluar, W menuntut bicara dengan Doctor dan memancing Amiya hingga bertarung, lalu mengenali Amiya, mundur atas perintah Talulah, dan berjanji akan kembali untuk mendengar kebenaran dari Doctor. Pasukan mundur menuju Rhodes Island. Dalam adegan yang tempat dan waktunya tidak disebutkan, Ace yang terluka parah memberi tahu seorang penjaga yang selamat bahwa Ace tidak akan pergi sampai Doctor dan Amiya aman.

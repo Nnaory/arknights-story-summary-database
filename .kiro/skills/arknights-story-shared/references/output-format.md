@@ -1,6 +1,6 @@
 # Format dan Lokasi File
 
-Satu unit (satu chapter main story, atau satu event side story) melewati tiga agent dan menghasilkan file berikut.
+Satu unit (satu chapter main story, atau satu event side story) melewati empat agent (dialog-to-story, story-summarizer, story-revisitor, story-translator) dan menghasilkan file berikut.
 
 ## 1. Lokasi file dan siapa yang menulisnya
 
@@ -11,11 +11,11 @@ Satu unit (satu chapter main story, atau satu event side story) melewati tiga ag
 | `archive/<kat>/<id>/NN-*.txt` | Dialog resmi per stage (English) | koordinator (skrip) | tidak |
 | `archive/<kat>/<id>/story-raw.md` | Cerita mentah, lengkap, kronologis | `dialog-to-story` | tidak |
 | `archive/<kat>/<id>/bible.md` | Cast, kata ganti, glosarium, catatan | `dialog-to-story` | tidak |
-| `en/<kat>/<id>/story.md` | Story final English (Story + Discussion) | `story-summarizer` | ya |
-| `en/<kat>/<id>/fast-summary.md` | Fast Summary English | `story-summarizer` | ya |
+| `en/<kat>/<id>/story.md` | Story final English (Story + Discussion) | `story-summarizer`, dipoles `story-revisitor` | ya |
+| `en/<kat>/<id>/fast-summary.md` | Fast Summary English | `story-summarizer`, dipoles `story-revisitor` | ya |
 | `id/<kat>/<id>/story.md` | Story final Indonesia (Cerita + Pembahasan) | `story-translator` | ya |
 | `id/<kat>/<id>/fast-summary.md` | Fast Summary Indonesia | `story-translator` | ya |
-| `work/<kat>/<id>/...` | Catatan kerja dan progres tiap agent | agent masing-masing | tidak |
+| `work/<kat>/<id>/...` | Catatan kerja dan progres tiap agent; `density-note.md` bila Story di atas 35% | agent masing-masing | tidak |
 
 Aturan:
 - Id unit berasal dari `sources.yaml`. Jangan menciptakan id sendiri.
@@ -25,7 +25,7 @@ Aturan:
 
 ## 2. Status unit di `sources.yaml` (hanya koordinator yang mengubah)
 
-`pending` -> `dialog-ready` -> `raw-writing` -> `raw-ready` -> `summarizing` -> `summary-ready` -> `translating` -> `written` -> `reviewed`. Status khusus: `failed`.
+`pending` -> `dialog-ready` -> `raw-writing` -> `raw-ready` -> `summarizing` -> `summary-ready` -> `polishing` -> `polish-ready` -> `translating` -> `written` -> `reviewed`. Status khusus: `failed`.
 
 ## 3. Metadata (front matter YAML) untuk file final
 
@@ -104,7 +104,7 @@ Aturan isi:
 
 ## 6. Batas panjang (diukur oleh `scripts/check_output.py`)
 
-- **Bagian 1 (Story/Cerita) di `en`: target 30-35% dari jumlah kata dialog sumber, maksimal 35% (batas keras), minimal 28%.** Di bawah 28% teks menjadi sinopsis dan hampir pasti ada hal penting yang hilang.
+- **Bagian 1 (Story/Cerita) di `en`: target 30-35% dari jumlah kata dialog sumber. Normalnya maksimal 35%. Toleransi sampai 45% hanya jika chapter berisi banyak adegan inti, dan hanya dengan `work/<kat>/<id>/density-note.md` (daftar adegan inti dan alasan tidak bisa dipadatkan). Di atas 45% tidak pernah. Minimal 28%.** Di bawah 28% teks menjadi sinopsis dan hampir pasti ada hal penting yang hilang.
 - Yang dihitung hanya kata ucapan di dialog (tanpa nama pembicara dan header) dan hanya bagian 1 Story final. Pembahasan tidak dihitung.
 - Versi `id` mengikuti `en` (selisih kecil karena bahasa wajar). Jangan ditambah atau dikurangi isinya.
 - Cerita mentah (`story-raw.md`) tidak dibatasi panjangnya, tetapi harus parafrase, bukan salinan dialog (kira-kira tidak melebihi 100% dari kata dialog).

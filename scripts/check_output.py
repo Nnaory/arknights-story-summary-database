@@ -23,6 +23,7 @@ import sys
 from pathlib import Path
 
 MAX_RATIO = 0.35
+MAX_TOLERANCE = 0.45
 MIN_RATIO = 0.28
 MAX_REPORT_PER_1K = 15.0
 REPORT = re.compile(
@@ -180,7 +181,7 @@ def check_lang(lang: str, unit: str) -> int:
     story_p = Path(lang) / unit / "story.md"
     fast_p = Path(lang) / unit / "fast-summary.md"
     bad = []
-    print(f"sumber: {src} kata dialog, {n_stage} stage; batas Story {int(src * MAX_RATIO)} kata")
+    print(f"sumber: {src} kata dialog, {n_stage} stage; batas normal {int(src * MAX_RATIO)} kata, toleransi {int(src * MAX_TOLERANCE)} kata (dengan density-note)")
     for p in (story_p, fast_p):
         if not p.is_file():
             print(f"GAGAL: {p} tidak ada")
@@ -192,8 +193,17 @@ def check_lang(lang: str, unit: str) -> int:
     print(f"{lang}: Story {m['words']} kata ({100 * ratio:.0f}% dialog), {m['scenes']} babak, {m['paragraphs']} paragraf, kutipan {m['quotes']}")
     if lang == "en":
         print(f"   kata kerja pelaporan {m['report_verbs_per_1k']}/1000 kata, he/she/his/her {m['gender_pronouns']}")
-    if ratio > MAX_RATIO:
-        bad.append(f"Story {m['words']} kata melebihi batas {int(src * MAX_RATIO)} ({100 * ratio:.0f}% > 35%)")
+    note = Path("work") / unit / "density-note.md"
+    if ratio > MAX_TOLERANCE:
+        bad.append(f"Story {m['words']} kata melebihi toleransi {int(src * MAX_TOLERANCE)} ({100 * ratio:.0f}% > 45%)")
+    elif ratio > MAX_RATIO:
+        if lang == "en":
+            if note.is_file() and note.read_text(encoding="utf-8").strip():
+                print(f"   toleransi kepadatan dipakai ({100 * ratio:.0f}% di antara 35% dan 45%), density-note.md ada")
+            else:
+                bad.append(f"Story {m['words']} kata ({100 * ratio:.0f}%) di atas 35% tanpa work/{unit}/density-note.md (toleransi sampai 45% hanya dengan catatan)")
+        else:
+            print(f"   id {100 * ratio:.0f}% dari dialog (di atas 35%): acuan utama adalah en")
     if lang == "en" and ratio < MIN_RATIO:
         bad.append(f"Story {100 * ratio:.0f}% < {int(MIN_RATIO * 100)}%: terlalu pendek, kemungkinan menjadi sinopsis / hal penting hilang")
     if lang == "en" and m["report_verbs_per_1k"] > MAX_REPORT_PER_1K:

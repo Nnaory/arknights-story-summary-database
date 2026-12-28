@@ -6,7 +6,7 @@ Teknik diadaptasi dari `danjdewhurst/story-skills` (MIT): `revision-continuity` 
 
 ## 1. Anggaran
 
-Dari prompt: `max_words` (batas keras, 35% dari kata dialog, bagian Story saja), `target_words` (sekitar 32% dari kata dialog) dan batas bawah (28%). Tujuannya berada antara 30% dan 35%. Terlalu pendek (di bawah 28%) membuat teks menjadi sinopsis dan menghilangkan detail adegan inti, jadi pakai seluruh anggaran untuk adegan inti. Kamu tidak punya alat menghitung kata, jadi pakai ukuran kasar:
+Dari prompt: `normal_max` (batas normal, 35% dari kata dialog, bagian Story saja; toleransi sampai 45% hanya dengan density-note, diurus revisitor), `target_words` (sekitar 32% dari kata dialog) dan batas bawah (28%). Tujuannya berada antara 30% dan 35%. Terlalu pendek (di bawah 28%) membuat teks menjadi sinopsis dan menghilangkan detail adegan inti, jadi pakai seluruh anggaran untuk adegan inti. Kamu tidak punya alat menghitung kata, jadi pakai ukuran kasar:
 
 - 1 kalimat ≈ 18-22 kata. 1 paragraf (4-5 kalimat) ≈ 90 kata.
 - `target_words` / 90 = jumlah paragraf bagian Story. Contoh: target 2.200 kata ≈ 24 paragraf.

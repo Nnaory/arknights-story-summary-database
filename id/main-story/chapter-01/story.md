@@ -8,7 +8,7 @@ source_dialog: archive/main-story/chapter-01/
 source_stages: 12
 source_server: en_US
 status: draft
-uncertain_items: 12
+uncertain_items: 15
 translation_of: en/main-story/chapter-01/story.md
 ---
 
@@ -16,107 +16,116 @@ translation_of: en/main-story/chapter-01/story.md
 
 ## Cerita
 
-### Kota di Bawah Awan
+### Jalanan Reunion
 
-Awan Catastrophe menggantung di atas Chernobog, dan Dobermann menyebutnya pertanda buruk. Reunion mungkin sedang berpesta di jalanan, kata Nearl, dan sang medis berkelakar bahwa para berandal itu mendapat cuaca piknik yang sempurna. Nearl meminta maaf dengan sungguh-sungguh, yang memancing "Pfft" kecil dari Amiya. Dobermann dan Ace kemudian membagi tugas pengintaian di antara kelompok masing-masing.
+Langit di atas Chernobog makin gelap, dan awan Catastrophe kini berbentuk lebih jelas daripada kabut hitam sebelumnya, pertanda buruk bagi Dobermann. Seorang medis menggerutu bahwa Reunion mendapat cuaca yang sempurna untuk piknik. Gerutuan itu membuat Amiya geli, dan sang medis yang malu meminta maaf karena bercanda di saat seperti ini. Jawaban Amiya, Rhodes Island didirikan bukan supaya semua orang terus memasang wajah tegang. Dobermann dan Ace lalu berpisah untuk mengintai, dengan harapan kekacauan menutupi suara mereka.
 
-Regu tiba di Azazel, klinik pasar gelap khusus para Infected. Tempat itu terbengkalai dan tampak seperti pernah diserang Reunion. Seorang penjaga menyesalkan bahwa Azazel, yang menguasai jaringan intelijen bawah tanah Chernobog, menolak bekerja sama dengan Rhodes Island. Amiya, yang hadir dalam perundingan itu, mengatakan persoalannya tidak sesederhana itu. Banyak Infected bersembunyi di dalam kota daripada dilemparkan ke karantina, dan Amiya menduga Azazel juga menolak tawaran Reunion.
+### Klinik yang Ditinggalkan
 
-Kepada Doctor, Amiya memaparkan apa yang dihadapi para Infected. Oripathy tidak bisa disembuhkan. Penyakit itu membunuh, sekaligus memberi kekuatan seperti Originium Arts milik Amiya yang bisa dipakai tanpa staf, tetapi "masyarakat beradab" merampas segala kesempatan untuk hidup normal. Chernobog adalah mercusuar keberadaban itu, dan hanya sedikit Infected yang pernah ditawari pilihan antara Rhodes Island, Reunion, atau pihak lain. Amiya bertanya-tanya apakah Rhodes Island hanyalah "Azazel yang lain."
+Pasukan menemukan sebuah klinik yang tampak ditinggalkan dan diserang. Klinik itu bernama Azazel, klinik pasar gelap yang hanya melayani para Infected. Orang-orangnya memegang jaringan intelijen bawah tanah Chernobog, tetapi menolak bekerja sama dengan Rhodes Island. Seorang penjaga yang pernah hadir dalam perundingan masih kesal dengan sikap mereka yang dingin dan angkuh. Ace dan Amiya lebih pemaaf: para Infected nyaris tidak memercayai siapa pun, dan tidak semua orang sanggup menanggung risiko Rhodes Island.
 
-### Serbuan
+Amiya memakai reruntuhan itu untuk menunjukkan kepada Doctor nasib para Infected. Oripathy memberi kekuatan luar biasa, tetapi tidak ada obatnya, mengubah tubuh orang yang meninggal menjadi sumber infeksi baru, dan merampas kehidupan yang normal. Chernobog dulu adalah mercusuar peradaban yang takut, benci, mengasingkan, dan membersihkan mereka. Amiya bertanya-tanya apakah Rhodes Island hanyalah "Azazel yang lain."
 
-Waktu tersisa kurang dari satu jam, jadi Dobermann menolak jalan memutar. Pasukan sebesar ini tidak bisa bersembunyi, dan penyergapan di jalan-jalan sempit sangat mungkin terjadi, sehingga regu harus menerobos lurus. Apa pun penilaian Doctor, rencananya sama: menyerbu musuh, memecah formasi mereka, menghancurkan basis tembak mereka, lalu mundur cepat. Amiya memercayai keputusan Doctor.
+### Menyeberangi Wilayah Reunion
 
-Dobermann mengingatkan Amiya bahwa kepercayaan tidak dibangun dalam satu pertempuran. Meski begitu, Dobermann telah mengakui Doctor sebagai komandan dan, setidaknya di medan perang, mempertaruhkan nyawa pada Doctor. Nearl memimpin serbuan dengan pepatah Kazimierz, "Maut menyusulmu saat kau berhenti untuk beristirahat," dan tak lama kemudian regu nyaris keluar dari wilayah yang dikuasai Reunion.
+Waktu tersisa kurang dari satu jam, dan jalan memutar berisiko membuat pasukan terjebak dalam Catastrophe. Dobermann tidak melihat pilihan selain menerobos langsung wilayah Reunion, dan penilaian Doctor menentukan rencananya: menyerbu musuh, memecah formasi mereka, menghancurkan basis tembak mereka, lalu mundur. Kepercayaan Amiya pada keputusan Doctor bertemu pandangan Dobermann yang lebih dingin: kepercayaan tidak dibangun dalam satu pertempuran. Meski begitu, Dobermann sudah mempercayakan nyawa kepada Doctor di medan perang. Nearl tidak menunggu lebih lama. "Maut menyusulmu saat kau berhenti untuk beristirahat," kata pepatah Kazimierz, dan ia memimpin serbuan.
 
-### Langit yang Runtuh
+Pasukan kehilangan para pengejar dan mendekati pintu keluar selatan, tetapi warga sipil yang mengungsi justru berpapasan dengan Reunion. Seorang warga menjerit. Ace mengingatkan Amiya bahwa mereka tidak bisa menyelamatkan semua orang, meski setiap nyawa berharga. Pasukan Reunion kemudian membanjiri pintu-pintu keluar, dan Dobermann memerintahkan pasukan menembus jalan keluar dengan bertempur.
 
-Di dekat pintu keluar selatan, warga sipil yang melarikan diri berpapasan dengan Reunion, yang menyerang mereka. Ace sadar regu tidak mampu menyelamatkan semua orang, dan pasukan Reunion terus membanjir lewat pintu-pintu keluar. Di tempat lain, Mephisto menerima kabar dari salah satu pengintai Faust bahwa Rhodes Island terjebak di sekitar pusat kota. Mephisto menilai mereka serangga, tetapi serangga yang bisa mengganggu "rencana kita," jadi menyingkirkan mereka tidak ada ruginya. Para pejuang Reunion di jalanan berteriak bahwa orang-orang Chernobog-lah yang membuat para Infected menjadi seperti ini, dan Nearl memerintahkan para Operator bertahan dan membuka jalur kabur.
+### Catastrophe
 
-Lalu bebatuan berjatuhan dari gedung-gedung dan langit berubah merah tua. Anggota Reunion berseru bahwa hari penghakiman telah tiba, dan sebagian tertimpa di tempat mereka berdiri. Sebuah suara tak terlihat melantunkan bait tentang Originium raksasa yang jatuh menimpa bayangan maut yang hangus. Crownslayer bertanya kepada Talulah apa yang harus dilakukan selanjutnya. Talulah berujar bahwa regu itu mungkin masih bisa selamat, lalu memerintahkan agar para sisa dihabisi. Dobermann sudah memperkirakan balas dendam, bukan kehancuran total. Ini lebih mirip manifesto bagi "Era Para Infected."
+Di tempat lain, Mephisto mendengar dari salah satu pengintai Faust bahwa Rhodes Island terjebak di sekitar pusat kota. Serangga-serangga itu, pikirnya, mungkin masih bisa memanfaatkan kekacauan untuk kabur dan mengganggu "rencana kita." Di jalanan, para pejuang Reunion menghantamkan diri ke pasukan sambil berteriak bahwa para bajingan Chernobog-lah yang membuat para Infected menjadi seperti ini, dan Nearl memerintahkan para operator bertahan dan membuka jalur kabur.
 
-Dalam keruntuhan itu, gugusan batu raksasa merobohkan gedung di seberang jalan, dan sang medis terancam bahaya. Doctor mendorongnya menyingkir. Nearl menerjang untuk melindungi Doctor dan terluka, tetapi masih sanggup mengangkat perisainya. Nearl tidak sanggup membiarkan Doctor celaka di depan matanya. Ketika hujan batu mereda, semua Operator berhasil melewatinya, dan regu menekan beberapa penyintas yang mengamuk lalu berpindah tempat.
+Batu-batu lalu berjatuhan dari gedung-gedung, menghancurkan para pejuang Reunion yang berseru bahwa keselamatan telah tiba, dan langit berubah menjadi merah darah. Sebuah suara tak terlihat melantunkan bait tentang Originium raksasa yang jatuh menimpa bayangan hangus sang maut, dan Crownslayer bertanya kepada Talulah apa yang berikutnya. Jawaban Talulah, mereka mungkin selamat dari Catastrophe, dan sisa-sisanya harus dihabisi. Dobermann sebelumnya mengira Reunion akan memakai Catastrophe untuk membalas dendam, bukan untuk menghancurkan Chernobog. Ini terdengar lebih seperti manifesto tentang "Era Infected."
 
-### Sang Tiran di Alun-Alun
+Langit runtuh dan merobohkan gedung satu demi satu. Ketika bahaya mendekati sang medis, Doctor mendorongnya menyingkir, dan Nearl menerjang maju untuk melindungi Doctor, menahan perisainya meski kesakitan. Sesudahnya Nearl menegur Doctor karena mengambil risiko itu: Doctor seharusnya membawanya serta supaya ia bisa melindungi Doctor, dan ia tidak bisa membiarkan Doctor terluka di depan matanya. Setelah hujan batu mereda, semua operator terhitung, paling-paling hanya luka ringan. Para pejuang Reunion yang selamat tetap menyerang, dan pasukan menumpas mereka lalu bergerak lagi.
 
-Catastrophe mulai melemah, tetapi puing menutup setiap jalan, dan Reunion memenuhi alun-alun serta reruntuhan. Meski kehilangan separuh pasukan, mereka masih bisa membunuh regu ini belasan kali. Namun berhenti di tempat terbuka sama dengan celaka, jadi Nearl memerintahkan semua terus bergerak ke pintu keluar. Lalu barisan Reunion berhenti bergerak, dan satu sosok berjalan sendirian menuju garis pertahanan. Dobermann menyebutnya penguasa Reunion, dan Amiya menyebut namanya: Talulah. Nearl mencium bau baja dan belerang, dan menilai api sosok itu cukup kuat untuk melahap seluruh Terra.
+### Penguasa Reunion
 
-Nearl mendesak Amiya membawa Doctor pergi saat itu juga. Talulah adalah "monster hidup," dan jika regu tetap di sana, seluruh tim penyelamat akan mati. Nearl menyatakan Team E4 akan menahan garis, sementara Ace ingin regu Ace sendiri yang menanganinya. Amiya tidak tahan melihat ada yang dikorbankan: "Rhodes Island... tidak akan meninggalkan kalian!"
+Catastrophe melemah, tetapi puing menutup semua jalan, dan alun-alun di depan penuh sesak oleh Reunion. Dobermann menghitung, bahkan dengan separuh jumlah mereka musnah, Reunion masih bisa membunuh pasukan itu belasan kali. Nearl memerintahkan terobosan selagi kekacauan berlangsung, meski peluangnya tipis. Lalu Reunion berhenti bergerak, dan satu sosok berjalan sendirian ke arah barisan. Dobermann mengenalnya sebagai penguasa Reunion, dan Amiya menyebut namanya: Talulah. Nearl mencium bau baja dan belerang dan menilai nyala apinya cukup kuat untuk menelan Terra.
 
-Panas berkumpul di tangan Talulah. Nearl kehilangan seluruh zirahnya tetapi tidak berhenti. Ace memerintahkan mundur dan menyuruh para Sniper menembak untuk memutus rapalan, tetapi semua yang berada di dekat Talulah musnah jadi ketiadaan. Perlawanan tidak akan mengubah nasib tanah ini, kata Talulah, dan Rhodes Island seharusnya berdiri bersama para Infected. Talulah akan memberi akhir yang disukainya: "...Lenyaplah."
+Nearl mendesak Amiya membawa Doctor pergi: Talulah adalah "monster hidup," dan kalau tim penyelamat bertahan, mereka semua akan mati. Amiya menolak meninggalkan siapa pun. Team E4 akan menahan barisan, kata Nearl, sementara Amiya, Doctor, dan para medis kabur, tetapi Ace menyela: skuad Ace yang akan menanganinya. Panas berkumpul di tangan Talulah dan melengkungkan udara. Arts-nya membuat Nearl tidak punya sepotong zirah pun yang utuh, tetapi Nearl menolak berhenti. Blok itu mulai meleleh, dan Ace memerintahkan para Sniper menembak untuk memecah perapalannya. Jawaban Talulah, perlawanan memang membawa harapan tetapi tidak mengubah nasib mereka. Chernobog sudah dibebaskan, pekerjaan Reunion selesai, dan Rhodes Island seharusnya berdiri bersama para Infected. Lalu terdengar, "...Lenyaplah."
 
-Amiya sudah melangkah ke depan. "Kau tidak akan menyakiti mereka... Aku tidak akan pernah membiarkanmu melakukannya!" Sendirian, Amiya menahan Arts Talulah ketika materi gelap mengurung mereka di dalam alun-alun, meski penghalangnya terbakar. Dobermann memperingatkan Amiya soal cincinnya, tetapi kalimat itu terputus. Amiya meminta maaf kepada Doctor dan berkata ia tidak ingin kehilangan orang yang paling berarti baginya untuk kedua kalinya. Khawatir akan kehilangan Amiya, Nearl mulai menghancurkan Arts Talulah sambil berdoa kepada Cahaya Kazimierz, dan Talulah bereaksi dengan terkejut.
+Amiya melangkah ke depan. "Kau tidak akan menyakiti mereka... Aku tidak akan pernah mengizinkanmu!" Materi gelap mengurung Arts Talulah di dalam alun-alun, tetapi penghalang Amiya terbakar. Peringatan Dobermann bahwa cincinnya akan-- terputus tanpa akhir, dan Amiya tidak peduli. Ia meminta maaf kepada Doctor: meski ini mendatangkan bencana, ia tidak ingin kehilangan orang yang paling berharga baginya lagi. Nearl mulai menghancurkan Arts itu sambil melafalkan "Wahai Cahaya Kazimierz, Radiant Knight mempersembahkan tubuhnya kepadamu...," dan Dobermann mendesak Doctor untuk pergi saja.
 
-Ace maju. Amiya sudah berbuat cukup, dan yang lain akan berbagi bebannya. Ace memerintahkan Dobermann membawa Amiya pergi dan berjanji, "Sampai jumpa lagi." Kepada Doctor, Ace meminta maaf: Doctor mungkin tidak ingat Ace, tetapi Ace mengingat Doctor, dan suatu hari Doctor dan Amiya akan menghadapi tanah yang kejam ini bersama-sama. "Ayo pergi. Semoga selamat."
+Ace melangkah maju. "Cukup... Kau sudah berjuang dengan baik. Biar kami yang berbagi bebanmu." Dobermann harus membawa Amiya, dan Ace akan segera menyusul. Amiya mulai meminta Ace berjanji sesuatu, tetapi tidak pernah menyelesaikannya. Ace berbalik kepada Doctor, yang mungkin tidak mengingat Ace, meski Ace mengingat Doctor dan tahu orang seperti apa Doctor itu. Suatu hari Doctor dan Amiya akan menghadapi tanah yang kejam ini bersama-sama, dan Doctor harus "menjaganya baik-baik." Lalu Ace memberi aba-aba untuk pergi, disertai harapan agar mereka selamat di jalan.
 
-### Menembus Kepungan
+### Terobosan
 
-Dobermann mengumumkan bahwa mereka telah menembus kepungan. Nearl mulai membicarakan mereka yang ditinggalkan lalu berhenti dengan pilu, dan Dobermann menyuruhnya diam agar Amiya, yang pingsan, tidak mendengar. Mereka yang bertahan telah memilih agar regu tetap hidup, dan regu harus membalasnya dengan membawa Amiya dan Doctor pulang dengan selamat. Ketika Amiya siuman, ia menanyakan Ace dan yang lain, tetapi tidak ada yang menjawab. "Begitu rupanya," katanya. Amiya yakin Ace akan baik-baik saja karena semua orang di Rhodes Island kuat, lalu bertanya kepada Doctor apakah ia boleh bersandar pada Doctor sebentar.
+Dobermann mengumumkan bahwa pasukan telah menembus kepungan. Ketika Nearl mulai membicarakan mereka yang ditinggalkan dan hancur dalam kepedihan, Dobermann menyuruhnya diam agar Amiya yang tak sadarkan diri tidak mendengar. Amiya sudah memikul dunia di pundaknya. Mereka yang bertahan telah memilih membiarkan pasukan hidup, dan cara membalasnya adalah membawa Amiya dan Doctor pulang. Nearl tidak lagi yakin Radiant Knight harus selalu menjadi mercusuar harapan, tetapi ia akan melakukan bagiannya.
 
-Sementara itu Talulah bergumam, "Merepotkan sekali." Mephisto takjub melihat "orang itu" terus bertarung sementara separuh kota terbakar. Sebuah suara tak terlihat berkata bahwa orang itu bertarung sampai akhir yang pahit. Talulah akan mengingat Rhodes Island.
+Amiya terbangun, mendapati dirinya bisa berjalan sendiri, dan ingin tahu kabar Ace dan yang lain. Ia yakin Ace akan baik-baik saja, karena semua orang di Rhodes Island kuat. Sementara itu Talulah menggumam bahwa semua ini merepotkan. Mephisto takjub melihat "orang itu" terus bertarung sementara separuh kota terbakar, dan sebuah suara tak terlihat menyebutnya pertarungan sampai titik darah penghabisan. Talulah akan mengingat Rhodes Island.
 
-### Pintu Keluar
+### W di Pintu Keluar
 
-Di pintu keluar, Dobermann sudah memulihkan komunikasi dan memanggil O.P.D., tetapi tidak bisa menghubungi tim pengintai. Sebuah suara bertanya apakah mereka sungguh mengira bisa berjalan santai keluar dari Chernobog. Si pembicara, yang membawa bahan peledak, menyebut dirinya W. Ia tidak menyukai "naga betina itu, Talulah," dan ingin berduaan dengan Doctor. Ia mengaku pernah bertemu orang-orang licin yang berpakaian seperti Rhodes Island, dan Amiya berharap mereka adalah tim pengintai. W bertanya daya tarik apa yang membuat orang begitu rela menyerahkan nyawa, sebab tak seorang pun dari mereka akan kembali. Amiya menyatakan setiap nyawa berharga, dan pertempuran pun dimulai.
+Di pintu keluar, komunikasi pulih dan O.P.D. akan segera bergabung, tetapi Dobermann masih belum bisa menghubungi tim pengintai. Sebuah suara tak terlihat bertanya apakah mereka sungguh mengira bisa berjalan santai keluar dari Chernobog, dan Nearl berseru bahwa orang itu memegang bahan peledak. Si pembicara, yang tidak menyimpan rasa sayang pada Talulah, menyebut namanya W dan menginginkan "waktu berduaan" dengan Doctor. W juga pernah bertemu beberapa orang licin berpakaian seperti Rhodes Island, dan tidak seorang pun dari mereka akan kembali. Amiya berharap mereka adalah tim pengintai. W bertanya-tanya pesona apa yang dimiliki Amiya sampai orang begitu rela menyerahkan nyawa.
 
-Setelah itu W berkata ia sudah mendapatkan apa yang ia cari. Ketika anggota Reunion ragu-ragu, salah satunya melapor bahwa mereka mundur atas perintah Talulah. W menantikan pertemuan berikutnya dengan Amiya, dan lain kali ia akan mendengar kebenaran dari Doctor. Lalu ia pergi, dan Dobermann memerintahkan mundur segera, jauh melewati waktu pertemuan yang ditentukan.
+Amiya menjawab dengan amarah: "W dari Reunion Movement, kau sudah keterlaluan!" Setiap nyawa berharga, satu per satu tanpa terkecuali, dan W tidak akan pernah menodainya. W tertawa dan menyambutnya, "Majulah," dan Rhodes Island bersiap bertempur.
 
-### Yang Ditinggalkan Ace
+### Mundur
 
-Dalam adegan terpisah, seorang penjaga yang terluka bertanya di mana yang lain. Nearl dan yang lain telah menembus kepungan bersama Amiya dan Doctor, dan semua yang bertahan sudah tiada, hanya menyisakan Ace dan sang penjaga. Sang penjaga teringat Talulah menyingkirkan para penjaga seperti balok mainan, dan menyebutnya Catastrophe yang menjelma. Ace telah memberi perawatan darurat, dan nyawa sang penjaga dibeli dengan lengan Ace. Ace menolak menerobos keluar sendirian: sebelum Doctor dan Amiya aman, monster itu harus dihentikan lebih dulu. "Aku segera kembali." Sang penjaga meminta maaf karena merasa tidak pantas, lalu mulai mengucapkan kalimat untuk Amiya tentang mimpi semua orang, tetapi terputus.
+Setelah pertempuran, W merasa suasana itu bernostalgia dan seolah menyatukan sesuatu: kini ia ingat Amiya. Ia sudah mendapatkan apa yang ia cari, dan pasukan boleh pergi. Ketika seorang anggota Reunion memanggil namanya, W berkata mereka boleh tinggal dan mati kalau mau, tetapi anggota Reunion itu menyampaikan perintah Talulah untuk mundur dan membiarkan pasukan pergi. W membiarkannya: berlarut-larut itu membosankan. Ia menantikan pertemuan lagi dengan Amiya, dan dengan "orang itu" juga, dan lain kali ia akan mendengar kebenaran dari Doctor. Dobermann memerintahkan mundur segera, karena waktu pertemuan sudah lama terlewat, dan Amiya pergi mengawal para operator di belakang.
 
-Amiya merasakan duka yang tiba-tiba. Sang medis mulai menangis, dan Amiya memintanya jangan menangis, setidaknya untuk sekarang, karena seseorang pernah berkata kepadanya bahwa air mata sebaiknya disimpan sampai perang usai. "Ayo pergi... Kita pulang."
+Dalam sebuah adegan yang tempat dan waktunya tidak disebutkan, seorang penjaga yang terluka dan Ace adalah satu-satunya yang tersisa dari mereka yang bertahan; yang lain sudah tiada. Lengan Ace menjadi bayaran bagi nyawa si penjaga, dan keduanya hanya mengulur waktu Talulah beberapa menit. Sampai Doctor dan Amiya aman, Ace menolak pergi, karena monster itu harus dihentikan lebih dulu. "Aku segera kembali," janji Ace, dan si penjaga meminta maaf karena merasa tidak pantas. Amiya, di antara para operator yang mundur, tiba-tiba merasakan duka. Ketika sang medis mulai menangis, Amiya memintanya menahan diri: seseorang pernah memberi tahu Amiya bahwa air mata sebaiknya menunggu sampai perang usai. "Ayo pergi... Kita pulang."
 
 ## Pembahasan
 
 ### Ringkasan Kejadian Kunci
 
-1. Regu mengintai Chernobog yang dikuasai Reunion di bawah awan Catastrophe dan menemukan klinik Azazel yang terbengkalai.
-2. Amiya menjelaskan kepada Doctor bagaimana para Infected hidup.
-3. Penilaian Doctor mengarah pada serbuan menembus wilayah Reunion.
-4. Reunion menyerang warga sipil dan membanjiri pintu-pintu keluar; Mephisto, Talulah, dan Crownslayer muncul.
-5. Catastrophe jatuh dan menewaskan banyak anggota Reunion.
-6. Doctor mendorong sang medis menyingkir, dan Nearl melindungi Doctor.
-7. Talulah menghadapi regu sendirian di alun-alun.
-8. Amiya menahan Arts Talulah dan kehilangan kesadaran; Nearl menangkal Arts itu, dan Ace bertahan untuk menutupi pelarian.
-9. Regu menembus kepungan.
-10. W menghadang regu di pintu keluar, lalu mundur atas perintah Talulah.
-11. Ace dan seorang penjaga yang terluka berbincang, dan Amiya merasakan duka.
+1. Pasukan mengintai jalanan yang dikuasai Reunion di bawah awan Catastrophe yang makin pekat.
+2. Di klinik Azazel yang ditinggalkan, Amiya menjelaskan keadaan para Infected kepada Doctor.
+3. Dengan waktu kurang dari satu jam, pasukan menyepakati rencana menyerbu menembus wilayah Reunion.
+4. Dobermann memperingatkan Amiya bahwa kepercayaan tidak dibangun dalam satu pertempuran, sambil mengakui Doctor sebagai komandan.
+5. Reunion menyerang warga sipil dan mengirim pasukan melalui pintu-pintu keluar.
+6. Mephisto, Talulah, dan Crownslayer menyaksikan Catastrophe menimpa kota.
+7. Doctor mendorong sang medis menjauh dari bahaya dan Nearl melindungi Doctor.
+8. Talulah berjalan sendirian menuju garis pertahanan.
+9. Nearl dan Ace menawarkan diri menahan garis, dan Amiya menahan Arts Talulah.
+10. Ace menyuruh Amiya dan Doctor pergi dan tetap tinggal.
+11. Pasukan menembus kepungan, dan Talulah berkata akan mengingat Rhodes Island.
+12. W menghadang di pintu keluar dan bertarung melawan Rhodes Island.
+13. W mengenali Amiya dan mundur bersama Reunion atas perintah Talulah.
+14. Pasukan mundur menuju Rhodes Island. Dalam adegan yang tempat dan waktunya tidak disebutkan, Ace memberi tahu seorang penjaga yang selamat bahwa Ace tidak akan pergi sampai Doctor dan Amiya aman.
 
 ### Karakter
 
-- **Amiya**: Rhodes Island. Ia seorang Infected dan bisa memakai Originium Arts tanpa staf. Ia menahan Talulah dan kehilangan kesadaran.
-- **Dobermann**: Rhodes Island. Dobermann memimpin pengintaian, menyampaikan komunikasi, dan mengakui Doctor sebagai komandan.
-- **Nearl**: "Radiant Knight" dari Kazimierz, pemimpin Team E4. Ia melindungi Doctor dan melawan Talulah.
-- **Ace**: Rhodes Island, dipanggil "Bos" oleh seorang penjaga. Ace memimpin sebuah regu dan bertahan untuk menghentikan Talulah.
-- **Talulah**: penguasa Reunion, yang memakai Arts panas yang dahsyat.
-- **W**: Reunion. Ia menginginkan kebenaran dari Doctor.
-- **Mephisto**, **Crownslayer**, dan **Faust**: pihak Reunion. Faust hanya disebut.
+- **Doctor**: orang yang diselamatkan, disapa sebagai komandan oleh Dobermann. Tidak pernah berbicara. Mendorong sang medis menyingkir.
+- **Amiya**: Rhodes Island, Infected; memakai Originium Arts tanpa tongkat. Menahan Arts Talulah dan kehilangan kesadaran.
+- **Dobermann**: Rhodes Island; mengintai, meneruskan komunikasi, memimpin mundur.
+- **Nearl**: Rhodes Island, "Radiant Knight." Melindungi Doctor dan melawan Talulah.
+- **Ace**: Rhodes Island; memimpin sebuah skuad, bertahan untuk menahan Talulah dan berniat menghentikannya.
+- **Talulah**: penguasa Reunion; memakai Arts panas yang dahsyat.
+- **W**: Reunion; tidak menyimpan rasa sayang pada Talulah; menginginkan kebenaran dari Doctor.
+- **Mephisto, Crownslayer**: pihak Reunion. **Faust**: hanya disebut.
 
 ### Istilah dan Lore
 
-- **Catastrophe**: awan di atas Chernobog yang kedatangannya membawa batu berjatuhan.
-- **Azazel**: klinik pasar gelap yang hanya melayani para Infected.
-- **Oripathy**: tidak ada obatnya; tubuh Infected menjadi sumber infeksi baru.
-- **Doctor Rescue Operation**: operasi yang tampil di layar sebagai Fase 3 dan, kemudian, Fase Mundur Terakhir.
-- **Team E4** dan **Operation Squad E0**: disebut di layar dan oleh Nearl.
+- **Azazel**: klinik pasar gelap untuk para Infected dengan akses ke jaringan intelijen bawah tanah Chernobog.
+- **Oripathy**: tidak bisa disembuhkan; tubuh orang yang meninggal menjadi sumber infeksi baru.
+- **Catastrophe**: awan di atas Chernobog yang kemunculannya membawa batu berjatuhan dan langit merah darah.
+- **Team E4, Operation Squad E0, Doctor Rescue Operation**: label di layar dan yang diucapkan untuk pasukan dan misinya.
+- **O.P.D.**: disebut akan segera bergabung dengan pasukan.
 
 ### Motivasi, Konflik, dan Konsekuensi
 
-Kewaspadaan Dobermann terhadap Doctor bertolak belakang dengan kepercayaan Amiya. Dobermann menilai pemakaian Catastrophe oleh Reunion sebagai manifesto, bukan sekadar balas dendam. Interpretasi: duka Amiya yang tiba-tiba muncul setelah adegan Ace dan sang penjaga, meski dialog tidak menghubungkan keduanya.
+- Reunion memakai Catastrophe untuk melawan Chernobog dan para pembelanya sekaligus.
+- Penolakan Amiya untuk meninggalkan siapa pun, serta pengorbanan Nearl dan Ace, mendorong kebuntuan itu. Keputusan bertahan itu membuat pasukan kehilangan mereka yang tinggal.
+- Interpretasi: W menggoda Amiya dan berkata ia sudah "mendapatkan apa yang ia cari," yang menunjukkan bahwa ia sedang menguji Amiya dan Doctor, tetapi dialog tidak menyebutkan apa yang ia ketahui.
 
 ### Catatan Sumber
 
-1. Kalimat sang penjaga tentang "urusan" Azazel dengan Reunion kacau, sehingga tidak jelas siapa yang berurusan dengan Reunion.
-2. Penilaian Doctor adalah pilihan pemain tiga arah, dan kalimat sesudahnya berbeda menurut cabang. Hanya rencana yang sama di semua cabang yang diperlakukan sebagai fakta.
-3. Beberapa pilihan pemain dengan satu opsi (klinik, "Terima kasih...", Doctor mendorong sang medis, nasib Ace, "Rhodes Island, bersiap tempur!") diperlakukan sebagai fakta.
-4. Suara-suara tak terlihat saat Catastrophe, termasuk baitnya, tidak teridentifikasi, dan Crownslayer diberi label terpisah.
-5. Ucapan Nearl "Dia sempat tepat waktu!" tidak jelas tentang siapa yang bertindak.
-6. Kalimat Dobermann tentang cincin Amiya terputus.
-7. Nearl mengatakan Team E4 yang akan bertahan, sedangkan Ace mengatakan regu Ace yang akan bertahan, sehingga tidak jelas siapa yang bertahan.
-8. Siapa yang membawa Amiya tidak disebutkan.
-9. "Orang itu" dan balasan suara tak terlihat tentangnya tidak teridentifikasi.
-10. Klaim W bahwa tim pengintai tidak akan kembali tidak dikonfirmasi, dan nasib tim pengintai tidak disebutkan.
-11. Adegan Ace dan sang penjaga tidak punya tempat atau waktu yang dinyatakan, dan kalimat terakhir sang penjaga terputus.
-12. Suara tak terlihat sebelum duka Amiya, dan nasib Ace, tidak diketahui.
+1. Adegan Azazel: ucapan seorang penjaga tentang "urusan" dengan Reunion tidak terbaca jelas; siapa yang berurusan dengan Reunion tidak jelas.
+2. Tanggapan di Azazel mengikuti pilihan pemain dengan satu opsi dan diperlakukan sebagai fakta.
+3. Penilaian Doctor adalah pilihan pemain tiga arah dengan ucapan yang berbeda di tiap cabang. Hanya rencana yang sama yang ditulis sebagai fakta.
+4. Pilihan satu opsi berikutnya ("Terima kasih...") diperlakukan sebagai fakta.
+5. Lawan bicara Mephisto tidak disebut namanya, dan suara tak terlihat pertama menjawab dengan diam.
+6. Ucapan suara-suara tak terlihat dalam adegan Catastrophe tidak diatribusikan; Crownslayer diberi label terpisah lalu berbicara kepada Talulah.
+7. Dorongan Doctor kepada sang medis mengikuti pilihan satu opsi. Ucapan Nearl "Dia berhasil tepat waktu!" memakai "dia" untuk tindakannya sendiri.
+8. Ucapan Dobermann "Cincinmu akan--" terputus; apa yang terjadi pada cincin Amiya tidak disebutkan.
+9. Nearl berkata Team E4 akan tinggal, sedangkan Ace berkata skuad Ace yang akan tinggal; siapa persisnya yang tinggal tidak jelas.
+10. Siapa yang menggendong Amiya tidak disebutkan, dan Amiya tidak diberi tahu apa yang terjadi pada Ace.
+11. "Orang itu" dalam ucapan Mephisto dan "Dia bertarung sampai titik darah penghabisan" dari suara tak terlihat tidak teridentifikasi.
+12. Adegan W memuat pilihan bercabang dan pilihan satu opsi dengan ucapan lanjutan yang identik. Klaim W bahwa tim pengintai tidak akan kembali tidak terkonfirmasi.
+13. Adegan Ace dan penjaga tidak memiliki tempat atau waktu yang disebutkan, dan ucapan terakhir si penjaga terpotong.
+14. Sebuah suara tak terlihat ("Mereka semua... Aku...", "Amiya?") di adegan terakhir tidak teridentifikasi.
+15. Ucapan Ace bahwa Doctor harus "menjaganya baik-baik" tidak menyebutkan siapa "-nya." Konteks mengisyaratkan Amiya, tetapi dialog tidak menyatakannya, sehingga Cerita membiarkannya tanpa kepastian.

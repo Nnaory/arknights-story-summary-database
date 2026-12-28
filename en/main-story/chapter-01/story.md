@@ -8,114 +8,123 @@ source_dialog: archive/main-story/chapter-01/
 source_stages: 12
 source_server: en_US
 status: draft
-uncertain_items: 12
+uncertain_items: 15
 ---
 
 # Evil Time Part 2
 
 ## Story
 
-### A City Under the Cloud
+### Reunion's Streets
 
-The Catastrophe cloud hung over Chernobog, and Dobermann called it a bad omen. Reunion was probably partying in the streets, Nearl said, and the Medic joked that the thugs had found perfect picnic weather. Nearl apologized in earnest, which drew a small "Pfft" from Amiya. Dobermann and Ace then divided the scouting between their groups.
+The sky over Chernobog was darkening, and the Catastrophe cloud had taken a clearer shape than the black haze before it, a bad omen to Dobermann. A Medic's grumble that Reunion had found perfect picnic weather amused Amiya, and the embarrassed Medic apologized for joking at such a time. Amiya's answer was that Rhodes Island had not been founded to keep everyone straight-faced. Dobermann and Ace then split up to scout, trusting the chaos to cover the noise.
 
-The squad reached Azazel, a black-market clinic for the Infected, abandoned and looking as though Reunion had attacked it. A Guard resented that Azazel, with its hold on Chernobog's underground intelligence network, had refused to work with Rhodes Island. Amiya, who had been at the negotiations, said that was not the whole story. Many of the Infected hid in the city rather than be thrown into quarantine, and she guessed Azazel had turned down Reunion's proposals too.
+### The Abandoned Clinic
 
-To Doctor, Amiya laid out what the Infected faced. Oripathy had no cure. It killed, and it granted powers such as her own Originium Arts without a staff, yet "civilized society" stripped away any chance at a normal life. Chernobog had been the shining beacon of that civility, and few of the Infected were ever offered a choice between Rhodes Island, Reunion or anyone else. Amiya wondered whether Rhodes Island was "but another Azazel."
+The squad found a clinic that looked abandoned and attacked. It was Azazel, a black-market clinic serving only the Infected. Its people held Chernobog's underground intelligence network yet had refused to work with Rhodes Island, and a Guard who had attended the negotiations still resented their cold, arrogant manner. Ace and Amiya were more forgiving: the Infected trusted almost no one, and not everyone could stomach Rhodes Island's risks.
 
-### The Charge
+Amiya used the ruin to show Doctor the Infected's lot. Oripathy granted extraordinary power, but it had no cure, turned the bodies of the dead into new sources of infection, and stripped away any normal life. Chernobog had been the shining beacon of a civility that feared, hated, exiled and purged them. Amiya wondered whether Rhodes Island was "but another Azazel."
 
-Less than an hour remained, so Dobermann refused any detour. A force this large could not hide, and an ambush in the narrow streets was likely, so the squad had to cut straight across. Doctor's assessment led to the same plan either way: storm the enemy, break up their formation, destroy their firebase and fall back fast. Amiya trusted Doctor's decisions.
+### Across Reunion Ground
 
-Dobermann cautioned her that trust was not built in a single battle, yet had acknowledged Doctor as a commander and, on the battlefield at least, entrusted life to Doctor. Nearl led the charge with a Kazimierz saying, "Death catches up to you when you stop to take a break," and soon the squad was almost out of Reunion-held ground.
+Less than an hour remained, and a detour risked catching the squad in the Catastrophe. Dobermann saw no option but to cut straight across Reunion's territory, and Doctor's assessment settled the plan: storm the enemy, break their formation, destroy their firebase and fall back. Amiya's trust in Doctor's decisions met a cooler view from Dobermann: trust was not built in one battle. Even so, Dobermann had already entrusted life to Doctor on the battlefield. Nearl did not wait for more. "Death catches up to you when you stop to take a break," went the Kazimierz saying, and she led the charge.
 
-### The Sky Falls
+The squad lost its pursuers and neared the southern exit, but evacuating civilians were running into Reunion. A civilian screamed. Ace reminded Amiya that they could not save everybody, though every life was precious. Reunion forces then poured through the exits, and Dobermann ordered the squad to fight their way out.
 
-Near the southern exit, fleeing civilians ran into Reunion, who attacked them. The squad lacked the capacity to save everybody, Ace knew, and Reunion forces came pouring through the exits. Elsewhere, Mephisto learned from one of Faust's scouts that Rhodes Island was trapped around the city center. Insects, he judged, but insects that could interfere with "our plans," so getting rid of them would do no harm. Reunion fighters on the streets screamed that Chernobog's people had made the Infected what they were, and Nearl ordered the Operators to hold and open an escape route.
+### The Catastrophe
 
-Then rocks fell from the buildings and the sky turned crimson. Reunion members cried that judgment day had come, and some were crushed where they stood. An unseen voice recited a verse of titanic Originium falling on the scorched shadow of death. Crownslayer asked Talulah what to do next, and she mused that the squad might yet survive, then ordered the stragglers finished. Dobermann had expected revenge, not total destruction; it looked more like a manifesto for an "Era of the Infected."
+Elsewhere, Mephisto had learned from one of Faust's scouts that Rhodes Island was trapped around the city center. These insects, he thought, might still use the confusion to escape and interfere with "our plans." On the streets, Reunion fighters threw themselves at the squad, screaming that the Chernobog bastards had made the Infected what they were, and Nearl ordered the operators to hold and open an escape route.
 
-In the collapse, a massive cluster toppled the building across the street and the Medic was in danger. Doctor pushed her out of the way, and Nearl rushed in to cover Doctor and was hurt, yet could still hold her shield. She could not allow harm to come to Doctor before her eyes. When the rockfall thinned every Operator had come through, and the squad suppressed the few raving survivors and relocated.
+Rocks then fell from the buildings, crushing Reunion fighters who cried that salvation had come, and the sky turned bloody crimson. An unseen voice recited a verse about the titanic Originium falling upon the scorched shadow of death, and Crownslayer asked Talulah what came next. Talulah's reply was that they might survive the Catastrophe, and the stragglers were to be finished off. Dobermann had expected Reunion to use the Catastrophe for revenge, not to destroy Chernobog; it sounded more like a manifesto about an "Era of the Infected."
 
-### The Tyrant on the Plaza
+The sky came down, toppling buildings one after another. When danger closed on the Medic, Doctor pushed her aside, and Nearl charged forward to shield Doctor, holding her shield despite the pain. Afterward Nearl reproached Doctor for the risk: Doctor should take her along, so she could protect Doctor, and she could not allow harm to come before her eyes. Once the rocks thinned, every operator was accounted for, with at most light injuries. Surviving Reunion fighters attacked anyway, and the squad suppressed them and moved on.
 
-The Catastrophe was weakening, but rubble blocked every road, and Reunion filled the plaza and ruins. Even with half their men lost they could kill the squad a dozen times over, yet stopping in the open meant being done for, so Nearl ordered everyone on toward the exit. Then Reunion's ranks stopped moving, and one figure walked alone toward the defensive line. Dobermann named her as Reunion's ruler, and Amiya named her Talulah. Nearl noticed a scent of steel and sulfur and judged her flames strong enough to swallow Terra whole.
+### The Ruler of Reunion
 
-Nearl urged Amiya to take Doctor and go at once. Talulah was "a living monster," and if the squad stayed, the whole rescue team would die. Nearl declared that Team E4 would hold the line, while Ace wanted Ace's own squad to handle it. Amiya could not bear to see anyone sacrificed: "Rhodes Island... won't abandon you!"
+The Catastrophe weakened, but rubble blocked every road, and the plaza ahead was packed with Reunion. Even with half their number wiped out, Dobermann reckoned, they could kill the squad a dozen times over. Nearl ordered a breakthrough while the chaos lasted, though the chance was slim. Then Reunion stopped moving, and a lone figure walked toward the line. Dobermann knew her as Reunion's ruler, and Amiya gave her name: Talulah. Nearl caught a scent of steel and sulfur and judged her flames strong enough to swallow Terra.
 
-Heat gathered in Talulah's hands. Nearl lost every piece of armor yet would not stop, and Ace ordered a fall back and had the Snipers fire to interrupt the casting, but everything near Talulah was reduced to nothingness. Resistance would not change this land's fate, Talulah said, and Rhodes Island should have stood with the Infected. She would grant an ending she was fond of: "...Disappear."
+Nearl urged Amiya to take Doctor and go: Talulah was "a living monster," and if the rescue team stayed, all of them would die. Amiya refused to abandon anyone. Team E4 would hold the line, Nearl declared, while Amiya, Doctor and the medics escaped, but Ace cut in: Ace's squad would handle it instead. Heat gathered in Talulah's hands and bent the air. Her Arts left Nearl without a single intact piece of armor, yet Nearl refused to stop. The block began to melt, and Ace ordered Snipers to fire to break her casting. Talulah's answer was that resistance would bring hope but not change their fate; Chernobog was liberated, Reunion's work was done, and Rhodes Island should have stood with the Infected. Then came "...Disappear."
 
-Amiya had already stepped in front. "You will not hurt them... I will never allow you to do that!" Alone, she held back Talulah's Arts as dark matter sealed them inside the plaza, though her barrier caught fire. Dobermann warned her about her ring, but the line was cut off. Amiya apologized to Doctor and said she did not want to lose the person dearest to her ever again. Fearing they would lose her, Nearl began destroying Talulah's Arts with a prayer to the Light of Kazimierz, and Talulah reacted with surprise.
+Amiya stepped in front. "You will not hurt them... I will never allow you to do that!" Dark matter sealed Talulah's Arts inside the plaza, but Amiya's barrier caught fire. Dobermann's warning that her ring would-- trailed off unfinished, and Amiya did not care. She apologized to Doctor: even if this brought disaster, she did not want to lose the person dearest to her ever again. Nearl began destroying the Arts, reciting "O Light of Kazimierz, the Radiant Knight offers her body to thee...," and Dobermann urged Doctor to just go.
 
-Ace stepped in. Amiya had done enough, and the others would share her burden. Ace ordered Dobermann to take Amiya away and promised, "I'll see you soon." To Doctor, Ace apologized: Doctor might not remember Ace, but Ace remembered Doctor, and a day would come when Doctor and Amiya faced this cruel land together. "Let's go. Godspeed."
+Ace stepped in. "That's enough... You've done well. Let us share your burden." Dobermann was to take Amiya along, and Ace would see them soon. Amiya began to ask Ace to promise something but never finished. Ace turned to Doctor, who might not remember Ace, though Ace remembered Doctor and knew what kind of person Doctor was. One day Doctor and Amiya would face this cruel land together, and Doctor must "cherish her." Then Ace gave the word to go, with a wish of godspeed.
 
 ### Breakout
 
-Dobermann announced that they had broken through the encirclement. Nearl began to speak of those left behind and broke off in anguish, and Dobermann hushed her so Amiya, who had lost consciousness, would not hear. Those who stayed had chosen to let the squad live, and the squad had to repay them by bringing Amiya and Doctor home safely. When Amiya woke, she asked about Ace and the others and got no answer. "I see," she said, certain Ace would be fine because everyone at Rhodes Island was strong, and asked Doctor if she could lean on Doctor for a while.
+Dobermann announced the squad had broken through the encirclement. When Nearl began to speak of those left behind and broke into anguish, Dobermann hushed her so the unconscious Amiya would not hear; Amiya already carried the world on her shoulders. Those who stayed had chosen to let the squad live, and the way to repay them was to bring Amiya and Doctor home. Nearl was no longer sure the Radiant Knight should always be a beacon of hope, but she would do her part.
 
-Meanwhile Talulah muttered "What a pain." Mephisto marveled at how "that guy" had kept fighting while half the city burned. An unseen voice said he had fought until the bitter end. Talulah would remember Rhodes Island.
+Amiya woke, found she could walk on her own, and wanted news of Ace and the others. She was sure Ace would be fine, because everyone at Rhodes Island was strong. Meanwhile Talulah muttered that it was a pain. Mephisto marveled at how "that guy" had kept fighting with half the city burnt, and an unseen voice called it a fight to the bitter end. Talulah would remember Rhodes Island.
 
-### The Exit
+### W at the Exit
 
-At the exit, Dobermann had restored communications and called in O.P.D., but could not reach the recon team. A voice asked whether they had really thought they could stroll out of Chernobog. The speaker, holding explosives, called herself W, had no love for "that she-dragon, Talulah," and wanted alone time with Doctor. She had met slick fellows dressed like Rhodes Island, she said, and Amiya hoped they were the recon team. W asked what charm made people give their lives so readily, since none of them would return. Amiya declared that every life was precious, and a battle began.
+At the exit, communications were restored and O.P.D. would join them soon, but Dobermann still could not reach the recon team. An unseen voice asked whether they had really expected to stroll out of Chernobog, and Nearl called out that she held explosives. The speaker, who had no love for Talulah, gave her name as W and wanted some "alone time" with Doctor. W had also met some slick fellows dressed like Rhodes Island, and none of them would be returning. Amiya hoped they were the recon team. W wondered what charm Amiya held that made people give their lives so eagerly.
 
-Afterward W said she had already gotten what she came for. When Reunion members hesitated, one reported they were falling back on Talulah's orders. W looked forward to meeting Amiya again, and next time she would hear the truth from Doctor. Then she left, and Dobermann ordered an immediate retreat, long past the rendezvous time.
+Amiya answered with fury: "W of the Reunion Movement, you've gone too far!" Every life was precious, each and every one, and W would never tarnish that. W laughed and welcomed it, "Come at me," and Rhodes Island prepared for combat.
 
-### What Ace Left Behind
+### The Retreat
 
-In a separate scene, a wounded Guard asked where the others were. Nearl and the rest had broken out with Amiya and Doctor, and everyone who stayed behind was gone, leaving only Ace and the Guard. The Guard remembered Talulah knocking the Guards aside like toy bricks and called her Catastrophe incarnate. Ace had given emergency treatment, and the Guard's life had been bought with Ace's arm. Ace refused to break out alone: until Doctor and Amiya were safe, that monster had to be stopped first. "I'll be right back." The Guard apologized for being unworthy and began a line to Amiya about everyone's dreams, but it was cut off.
+After the battle, W found the feeling nostalgic and seemed to put something together: she remembered Amiya now. She had already got what she came for, and the squad could go. When a Reunion Member called her name, W said they were free to stay and die if they wished, but the Reunion Member relayed Talulah's order to fall back and let the squad go. W let it drop: dragging things out was boring. She looked forward to seeing Amiya again, and "that person" too, and next time she would hear the truth from Doctor. Dobermann ordered an immediate retreat, since the rendezvous time was long missed, and Amiya went to escort the operators in the back.
 
-Amiya felt a sudden grief. The Medic began to cry, and Amiya asked her not to, at least for now, because someone had once told her that tears should be saved until the war was over. "Let's go... We're going home."
+In a scene whose place and time go unstated, a wounded Guard and Ace were all that remained of those who had stayed behind; the rest were gone. Ace's arm had paid for the Guard's life, and the two had stalled Talulah only a few minutes. Until Doctor and Amiya were safe, Ace refused to leave, since that monster had to be stopped first. "I'll be right back," Ace promised, and the Guard apologized for being unworthy. Amiya, among the retreating operators, felt a sudden grief. When the Medic began to cry, Amiya urged her to hold off: someone had once told Amiya that tears should wait until the war was over. "Let's go... We're going home."
 
 ## Discussion
 
 ### Key Events
 
-1. The squad scouts Reunion-held Chernobog under the Catastrophe cloud and finds the Azazel clinic abandoned.
-2. Amiya explains to Doctor how the Infected live.
-3. Doctor's assessment leads to a charge through Reunion territory.
-4. Reunion attacks civilians and floods the exits; Mephisto, Talulah and Crownslayer appear.
-5. The Catastrophe falls, crushing many Reunion members.
-6. Doctor pushes the Medic aside, and Nearl shields Doctor.
-7. Talulah faces the squad alone on the plaza.
-8. Amiya holds back Talulah's Arts and loses consciousness; Nearl counters the Arts, and Ace stays to cover the escape.
-9. The squad breaks the encirclement.
-10. W confronts the squad at the exit, then withdraws on Talulah's orders.
-11. Ace and a wounded Guard talk, and Amiya feels grief.
+1. The squad scouted Reunion-held streets under the growing Catastrophe cloud.
+2. At the abandoned Azazel clinic, Amiya explained the Infected's situation to Doctor.
+3. With under an hour left, the squad adopted a plan to charge through Reunion territory.
+4. Dobermann warned Amiya that trust was not built in one battle, while acknowledging Doctor as a commander.
+5. Reunion attacked civilians and sent forces through the exits.
+6. Mephisto, Talulah and Crownslayer watched as the Catastrophe fell on the city.
+7. Doctor pushed the Medic out of danger and Nearl shielded Doctor.
+8. Talulah walked alone to the defensive line.
+9. Nearl and Ace volunteered to hold the line, and Amiya held back Talulah's Arts.
+10. Ace sent Amiya and Doctor away and stayed behind.
+11. The squad broke out, and Talulah said she would remember Rhodes Island.
+12. W blocked the exit and fought Rhodes Island.
+13. W recognized Amiya and withdrew with Reunion on Talulah's order.
+14. The squad retreated toward Rhodes Island. In a scene of unstated place and time, Ace told a surviving Guard that Ace would not leave until Doctor and Amiya were safe.
 
 ### Characters
 
-- **Amiya**: Rhodes Island. She is Infected and can use Originium Arts without a staff. She holds off Talulah and loses consciousness.
-- **Dobermann**: Rhodes Island. Dobermann leads scouting, relays communications and acknowledges Doctor as commander.
-- **Nearl**: "the Radiant Knight" of Kazimierz, leader of Team E4. She shields Doctor and fights Talulah.
-- **Ace**: Rhodes Island, called "Boss" by a Guard. Ace leads a squad and stays behind to stop Talulah.
-- **Talulah**: Reunion's ruler, who uses overwhelming heat Arts.
-- **W**: Reunion. She wants the truth from Doctor.
-- **Mephisto**, **Crownslayer** and **Faust**: Reunion side. Faust is only mentioned.
+- **Doctor**: the person being rescued, addressed as a commander by Dobermann. Never speaks. Pushed the Medic aside.
+- **Amiya**: Rhodes Island, Infected; uses Originium Arts without a staff. Held back Talulah's Arts and lost consciousness.
+- **Dobermann**: Rhodes Island; scouts, relays communications, leads the retreat.
+- **Nearl**: Rhodes Island, "the Radiant Knight." Shielded Doctor and fought Talulah.
+- **Ace**: Rhodes Island; leads a squad, stayed behind to hold off Talulah and intended to stop her.
+- **Talulah**: Reunion's ruler; uses overwhelming heat Arts.
+- **W**: Reunion; has no love for Talulah; wants the truth from Doctor.
+- **Mephisto, Crownslayer**: Reunion side. **Faust**: mentioned only.
 
 ### Terms and Lore
 
-- **Catastrophe**: a cloud over Chernobog whose onset brings falling rocks.
-- **Azazel**: a black-market clinic serving only the Infected.
-- **Oripathy**: no cure; Infected bodies become new sources of infection.
-- **Doctor Rescue Operation**: the operation shown on-screen as Phase 3 and, later, the Final Retreat Phase.
-- **Team E4** and **Operation Squad E0**: named on-screen and by Nearl.
+- **Azazel**: black-market clinic for the Infected with access to Chernobog's underground intelligence network.
+- **Oripathy**: incurable; the bodies of the dead become new sources of infection.
+- **Catastrophe**: a cloud over Chernobog whose onset brought falling rocks and a crimson sky.
+- **Team E4, Operation Squad E0, Doctor Rescue Operation**: on-screen and spoken labels for the squads and the mission.
+- **O.P.D.**: mentioned as joining the squad shortly.
 
 ### Motivations, Conflicts and Consequences
 
-Dobermann's wariness about Doctor contrasts with Amiya's trust. Dobermann reads Reunion's use of the Catastrophe as a manifesto, not just vengeance. Interpretation: Amiya's sudden grief follows the Ace and Guard scene, though the dialog does not link them.
+- Reunion used the Catastrophe against Chernobog and its defenders alike.
+- Amiya's refusal to abandon anyone, and Nearl's and Ace's sacrifice, drove the standoff. Their stand cost the squad those who stayed.
+- Interpretation: W's goading of Amiya and her remark that she had "got what she came for" suggest she was testing Amiya and Doctor, but the dialog does not say what she learned.
 
 ### Source Notes
 
-1. The Guard's line about Azazel's "dealings" with Reunion is garbled, so who dealt with Reunion is unclear.
-2. Doctor's assessment is a three-way player choice, and the lines that follow differ by branch. Only the shared plan is treated as fact.
-3. Several single-option player choices (the clinic, "Thank you...", Doctor pushing the Medic aside, Ace's fate, "Rhodes Island, prepare for combat!") are treated as fact.
-4. The unseen voices at the Catastrophe, including the verse, are not identified, and Crownslayer is labeled separately.
-5. Nearl's "She made it in time!" is unclear about who acted.
-6. Dobermann's line about Amiya's ring is cut off.
-7. Nearl says Team E4 will stay while Ace says Ace's squad will, so who stayed is unclear.
-8. Who carries Amiya is not stated.
-9. "That guy" and the unseen voice's reply about him are not identified.
-10. W's claim that the recon team will not return is not confirmed, and the recon team's fate is unstated.
-11. The Ace and Guard scene has no stated place or time, and the Guard's last line is cut off.
-12. The unseen voice before Amiya's grief, and Ace's fate, are unknown.
+1. Azazel scene: a Guard's line about "dealings" with Reunion is garbled; who dealt with Reunion is unclear.
+2. The Azazel response followed a single-option player choice and was treated as fact.
+3. Doctor's assessment was a three-way player choice with branch-specific lines. Only the shared plan was written as fact.
+4. A later single-option choice ("Thank you...") was treated as fact.
+5. Mephisto's addressee is unnamed, and the first unseen voice answered with silence.
+6. The unseen voices' lines in the Catastrophe scene are not attributed; Crownslayer is labeled separately and then addresses Talulah.
+7. Doctor's push of the Medic followed a single-option choice. Nearl's line "She made it in time!" uses "she" for her own action.
+8. Dobermann's line "Your ring will--" is cut off; what happens to Amiya's ring is not stated.
+9. Nearl said Team E4 would stay while Ace said Ace's squad would; who exactly stayed is unclear.
+10. Who carried Amiya is not stated, and Amiya is not told what happened to Ace.
+11. Mephisto's "that guy" and the unseen voice's "He fought until the bitter end" are not identified.
+12. W's scene had branching and single-option choices with identical following lines. W's claim that the recon team would not return is not confirmed.
+13. The Ace and Guard scene has no stated place or time, and the Guard's last line is cut off.
+14. An unseen voice ("They're all... I...", "Amiya?") in the final scene is unidentified.
+15. Ace's line that Doctor must "cherish her" does not name who "her" is. The context suggests Amiya, but the dialog does not say, so the Story leaves it unresolved.

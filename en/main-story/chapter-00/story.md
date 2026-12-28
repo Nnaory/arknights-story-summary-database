@@ -15,137 +15,138 @@ uncertain_items: 12
 
 ## Story
 
-### A Voice in the Dark
+### A Voice Without a Name
 
-The chapter opened on a voice with no name. Remembering a name was enough, it urged, because this was no place to linger and "She still needs you." It gave a date, December 23rd, and pressed on: "You must try to remember." Fragments of a medical procedure followed, along with a few unlabeled cries for help. None of the speakers was identified.
+The chapter opened on a voice that belonged to no one. It greeted a listener it had not seen in a long time, told them that remembering their own name was enough, and warned, "She still needs you." It gave a date, December 23rd, and urged the listener to recall what it meant. Then came fragments of an operation, vitals stabilizing and a caution about VFib, and a last whispered apology for making someone suffer again. Who lay on the table and who spoke was never made clear.
 
-Doctor woke in a facility in Chernobog, an Ursus city, with Amiya and a Medic close by. Amiya had been anxious until the Medic urged her to calm down, and now she was overjoyed. Doctor remembered nothing. Rhodes Island was Doctor's organization, and Doctor was her partner, "the most important person to me." She wanted only a little more time.
+Doctor woke in a Rhodes Island facility in Chernobog, a city of Ursus, with no memory. Amiya, flustered over how long Doctor had taken to wake, had to be calmed by the Medic. Once Doctor was awake, she explained that Doctor was a member of Rhodes Island and her partner, "the most important person to me," and asked for a little more time. The reunion was cut short when armed intruders in outfits matching the Reunion Movement broke in. Communications were dead, so Dr. Kal'tsit, who was meant to command, could not be reached. Amiya suspected the Ursus government, yet nobody outside should have known Doctor was there. She asked Doctor to take command anyway. The Medic objected that it was too risky, but even without memories Doctor had fought beside them before, and Amiya believed Doctor could do it. A battle began.
 
-There was none. Armed Reunion Movement fighters broke into the facility, and communications went dead. Nobody else was supposed to know Doctor was there, and Amiya wondered whether the Ursus government had found them. Dr. Kal'tsit could not direct the defense as planned, so Amiya asked Doctor to take command. Doctor had no memories but had fought beside them before, and she believed in Doctor regardless. The orders held, and the attackers retreated.
+### Dobermann
 
-### Dobermann and PRTS
+Doctor's orders held. The intruders were driven off, and a guard remarked that the commands had been perfect, just as Amiya had said. Dobermann, captain of Op Team E1, arrived in the middle of it, because Reunion had struck that team too. The organization of the Infected had always seemed a bit extreme to Dobermann, and open violence in an Ursus city was a death wish that would only deepen the chaos. Chernobog had to be left at once.
 
-Dobermann arrived in the aftermath, scolding a guard who had nearly been killed. Reunion had struck Dobermann's team as well. An organization of the Infected had always seemed extreme to Dobermann, and open violence in an Ursus city was a death wish. With Doctor recovered, the plan was to leave Chernobog. The amnesia gave Dobermann pause, since trusting a stranger's command did not come easily, but Amiya's word was enough. Dobermann, captain of Op Team E1, and Amiya would lead their teams west to a rendezvous point. Today was the last chance to get Doctor out, and Dobermann had a bad feeling about it.
+Trusting a stranger with amnesia did not come easily to the captain, but Amiya's judgment settled it. The plan was to escort Doctor back to Rhodes Island, the two teams heading west separately toward a rendezvous point since Kal'tsit was out of reach. Today was the last chance, and Dobermann had a bad feeling about it.
 
-A call came through from Rhodes Island, but it was PRTS, not Kal'tsit, who had not yet returned there. Interference allowed only a partial Neural Network connection. Amiya kept PRTS on the line and reconnected Doctor to the backup system, which would make battle smoother than spoken orders. PRTS verified Doctor by fingerprint and granted security clearance 8: "Welcome home, Doctor."
+Then a call came through from PRTS, the Rhodes Island backup system. Interference allowed only a partial Neural Network connection, and Kal'tsit had yet to return to Rhodes Island. PRTS was ready to hang up, but Amiya urged it to stay because she wanted Doctor reconnected for an edge in battle. Verification took only a touch. The fingerprint matched, security clearance was 8, and PRTS greeted Doctor with "Welcome home."
 
-### A City Under Attack
+### The City Turns on Itself
 
-The streets showed how far Reunion had gone. Soldiers tore through houses, calling residents "filthy Chernos," and Ursus guards could not hold a line. Dobermann saw a planned operation. Even the secret facility where Doctor had been found had been breached, so Reunion might already hold all of Chernobog. Nearby, a hiding woman was dragged out of an alley, and she begged the soldiers to spare her child.
+Outside, Chernobog was being torn apart house by house. Reunion soldiers turned rooms inside out and cursed the "filthy Chernos." A woman begged to be let go, a man told someone to run and save their child, and a child called for Mama. Ursus guards, outnumbered, held the line. Amiya could not understand why Reunion was doing this. To Dobermann it was plain: the wolves in sheep's clothing had finally bared their fangs, and an attack this fierce had been planned. Even the supposedly secret facility had been breached, so all of Chernobog might already be in Reunion's hands.
 
-Amiya decided they had to stop this and take out the attackers before moving on, since no one knew how long the chaos would last. Dobermann spoke her name in warning, then accepted her command and ordered the squads to use surprise. The Rhodes Island creed guided her: "Silent we shall be, should conflict be avoidable-- but fight tooth and nail, should it be necessary!" Doctor led the ambush, and the Reunion squad fell.
+Two Reunion soldiers hunted the fleeing Chernos, one vowing to make them pay for what they had done to his family. They found a woman hiding in an alley, and she begged them to spare her child. Amiya decided to stop it. Reunion would not disband on its own and nobody knew how long the chaos would last, so the best course was to defeat the attackers and move on. Dobermann agreed to follow her command, and Doctor's team struck while the enemy still did not know they were there. Amiya then recited the Rhodes Island creed: "Silent we shall be, should conflict be avoidable-- but fight tooth and nail, should it be necessary!"
 
-The rescued woman recoiled and asked fearfully whether Amiya was Infected too. She was, and so were Dobermann, most of Rhodes Island and the Reunion fighters they had just defeated. All of them carried Oripathy. Ursus was especially cold toward them. Propaganda taught civilians to fear the Infected, hunts went unremarked, and some people cheered. That was why Reunion had chosen this place, and when Ursus crushed the riot, the Infected of Chernobog would suffer more.
+Afterward Amiya went to the woman, who met her with fear and begged not to be hurt along with her children. Amiya told her to hide, then explained the fear to Doctor. She, Dobermann, most of Rhodes Island and even the Reunion soldiers they had just fought had contracted Oripathy, the terrible illness that made them "the Infected."
 
-Doctor, by Kal'tsit's and Amiya's account, was a cutting-edge Oripathy researcher, a neurology doctor who was now a field commander. Rhodes Island searched for a cure and also eased the troubles around the Infected, to end the spread of hatred and disease. Then, in a low voice, Dobermann reminded Amiya that the city had three hours before the Catastrophe consumed it.
+Ursus treated the Infected with particular cruelty. Propaganda taught civilians to fear them, and nobody blinked when they were hunted. That was why Reunion had chosen this place, and once Ursus crushed the riot, the Infected of Chernobog would suffer more. Rhodes Island worked against all of it, searching for a cure while easing the problems the Infected faced, and Dobermann hoped this might become Doctor's calling too. Kal'tsit and Amiya had called Doctor a cutting-edge Oripathy researcher, and although the captain doubted an amnesiac could serve again, Doctor had already relearned how to command.
 
-### Through the Streets
+In hushed tones Dobermann gave Amiya the hard figure: three hours. After that, the entire city would be consumed by the Catastrophe.
 
-On television, a host claimed the Chernobog Military Police had the situation under control. The reality was an Ursus captain and soldiers pinned down by Reunion, which had more numbers and more morale. Roads were blocked, the party's vehicles were useless, and splitting up would have been suicide. When scouts spotted a Reunion force closing in, Doctor led another fight.
+### No Quiet Way Out
 
-Afterward the Ursus Captain confronted them, suspecting spies and dismissing Amiya as a "little girl." Dobermann feared that exposure would bring the Ursus government down on them. Amiya pointed to their shared enemy, and then the haze thickened. A woman from Reunion arrived with well-trained minions and gave one order: "Go. Tear them apart." Dobermann saw in her a different class from the ordinary thugs and wondered whether she was Reunion's ringleader. Amiya urged the Captain to evacuate before the route was cut.
+A TV broadcast claimed the Chernobog Military Police had the unrest under control. The street told a different story: an Ursus Captain rallied a faltering guard with threats of execution for anyone who ran, while Reunion pressed harder. Sneaking out was no longer possible, and with the roads wrecked and blockaded, the group had to stay large enough to cut through any blockade, because splitting up would be suicide. Scouts then spotted Reunion forces about to meet them, and another fight began.
 
-The Captain would not hear it. Calling Amiya "Rabbit," the Captain ordered the Infected to scram. If Amiya meant to ruin the city, someone would come for her, since "The rage of Ursus is never-ending." Amiya thanked the Captain, and the party left for the first rendezvous point while an unseen voice declared, "All Chernobogians... Must die."
+When it ended, the Ursus Captain turned on the newcomers, suspecting spies, calling Amiya "a little girl," and ordering her to put down her weapon. Dobermann feared what exposure to the Ursus government would mean and readied to back her up. Then Reunion arrived, led by a woman Dobermann judged to be on a completely different level from ordinary thugs, and she sent her minions in. The Captain, who had been tasked with holding the street, still sent Amiya's party away. If Amiya meant to ruin the city, someone would come for her, because "The rage of Ursus is never-ending." Amiya thanked the Captain and the party fled toward the first rendezvous point. Behind them a voice promised, "All Chernobogians... Must die."
 
 ### Ace
 
-Short of the rendezvous point, Ace met them alone, with Reunion pursuers from the central area close behind. Dobermann wanted to know where Ace's team was. Ace only turned to Doctor and asked for orders, "Just like the good ol' days." Once Amiya explained the amnesia, a single question settled the matter: whether Doctor's command ability had suffered. Amiya assured him it had not. "What has been lost can be found again," Ace said.
+Ace turned up alone, having left the team at the rendezvous point, while Reunion soldiers closed in on the group. The first words to Doctor were a request for orders, "Just like the good ol' days." Amiya apologized for how much had changed and explained the amnesia, but vouched that Doctor's judgment was as sharp as ever. "What has been lost can be found again," came the answer, and Ace obeyed. Doctor's orders sent Team E3, which had been hiding nearby, to pincer the enemy. That was Ace's rule for jammed communications: teams stayed near the rendezvous point so the operation survived the loss of Ace or the scout, and checking on Dobermann first had been a risk Ace acknowledged. Amiya backed the fight with her Arts.
 
-The fight began as Reunion fighters were urged to release their inner beasts. Ace ordered Team E3 to back up Dobermann, and Team E3, which had been waiting under cover, closed the pincer. With communications jammed, teams were to stay near the rendezvous point so the operation could go on if Ace or the scout was lost. Dobermann concluded that Ace had left the team there and come alone, and Ace admitted that checking on Dobermann's group had been a risk. Amiya backed them with her Arts, and Ace asked Doctor to command.
+The next clash revealed that Reunion was using enslaved infected beasts as troops. Dobermann felt they were no mere beasts but more like the party itself, and Ace ordered a merciful end for them. With the Catastrophe about to break, Ace judged Reunion either insane or just evil to pick such a moment for chaos. Dobermann thought it might be a bit of both.
 
-Later, Reunion's troops included infected beasts. Dobermann sensed they were no mere beasts and felt more like the party itself, and Ace ordered a merciful end for them. The Catastrophe was about to break. Reunion could be outmaneuvered and Ursus could be evaded, but a Catastrophe could not. To incite chaos at such a time, Reunion had to be insane or just evil. Dobermann's verdict: perhaps both.
+### Pawns
 
-### What Reunion Is
+The sky grew darker, and even the wind stopped. Disabling a nomadic city like Chernobog must have taken weeks of preparation, yet Reunion did not show the discipline for a covert takeover, and most of its members still wandered the streets taking revenge. When the Catastrophe fell, even Chernobog would become Originium-filled ruins. The masked Reunion leader was a cut above the rest, but she could not have destroyed a city alone.
 
-The sky had darkened, the clouds were not moving, and the wind had stopped. When the Catastrophe fell, Dobermann said, even impregnable Chernobog would be shattered into Originium-filled ruins. Crippling a nomadic city must have taken weeks of preparation, yet Ace saw none of the discipline of a covert takeover. Most Reunion members were roaming the streets for revenge.
+Dobermann had met such leaders in other battles. To them soldiers were pawns, used when needed, abandoned when not, and kept in a frenzy with a little hatred or fear. Any Infected could join by putting on a uniform and a badge, which explained Reunion's endless numbers: oppressed Infected would walk into a sea of hellfire for any light at the end of the tunnel. This was not a commander but a tyrant. Ace answered with a lesson from an unnamed teacher: "If facing a pawn, capture it; If facing a fortress, topple it; If facing the Crown, overthrow it." Light-armored troops waited ahead, and since a detour would cost time they did not have, the group chose to clear them out.
 
-Dobermann had met leaders like the masked Reunion woman before. They treated soldiers as pawns to be fed hatred or fear and discarded afterward. Any Infected could join by putting on a uniform and a badge, which explained the endless numbers: oppressed people who saw a light, however thin, would walk into a sea of hellfire for it. This was not a commander but a tyrant, Dobermann told Doctor. Ace passed on a teacher's saying: "If facing a pawn, capture it; If facing a fortress, topple it; If facing the Crown, overthrow it." Light-armored troops blocked the shortest route, and the party chose to clear them rather than lose time on a detour.
+### The Hunting Ground
+
+The route led toward the central town of South Chernobog, where Nearl and Team E4 were supposed to be waiting. A guard feared Nearl had been attacked, but Ace would hear no speculation until they could see for themselves. Then a haze rolled in and the ambush closed: fire from ahead, Reunion forces behind, and the scout separated from the group. A voice vowed to grind the party's bones to dust.
+
+Another voice cut in. The newcomer had just finished purging the Southeast Fortress and rushed over on hearing the news. "These are my hunting grounds, Crownslayer," he declared, and demanded that she hand the party over. Crownslayer named him Mephisto and objected, but he reminded her that her troops had already sent their information and that she was responsible only for the core energy sector and its surroundings. She left with part of the Reunion force, wishing him failure.
 
 ### Mephisto's Game
 
-Beyond a park lay the rendezvous point, where Nearl and Team E4 should have been waiting. Instead the party walked into an ambush. A voice ordered, "Kill them," and another promised, "This time, I'll grind your bones to dust!" Their scout had been separated from them. A third voice cut in. It had just finished purging the Southeast Fortress and claimed this ground as its hunting ground, addressing Crownslayer. She answered, "Mephisto?" Her part was done, he reminded her, and she was responsible only for the core energy sector and its surroundings. She cautioned him against doing anything unnecessary and left with part of the troops, unable to wait to see him fail.
+Mephisto introduced himself and apologized for Crownslayer's rudeness. The party had never been Reunion's target, but their tactics and personnel had caught his interest, and he wanted a little competition, a ritual of sorts. Dobermann dismissed him as a kid and quietly prepared to break through, only to learn that his troops had blocked every escape route within minutes. His rule was simple: the party won as long as it stayed alive, and the Reunion troops around him would keep trying to kill them until then. Amiya pleaded that the Catastrophe was coming. It was, he replied, the best time to celebrate. She called him sick.
 
-Mephisto introduced himself. The party had never been Reunion's target, but their tactics and makeup had caught his interest, and he suspected Rhodes Island's ambitions went far beyond test tubes. He wanted a little competition, a ritual of sorts. His troops had already cut every escape route, and the party would win simply by staying alive. Dobermann dismissed him as a kid and quietly told Amiya to prepare to break through. Amiya's plea that the Catastrophe was coming drew only a reply that it was the best time to celebrate, and she called him sick.
+His real curiosity was elsewhere. He knew what had happened in the central area, and the masked person they had rescued fascinated him. "You are somewhat different from us," he declared, wondering what device in the facility had preserved that life. If Rhodes Island gave him this person as a gift, the others could go. Amiya told Doctor to get behind her.
 
-Then he turned to the central area. He knew what had happened there, and the masked person they had rescued interested him. What was that person, and what device in the facility had preserved their life? Would Rhodes Island give the person to him as a gift? Amiya ordered Doctor to get behind her.
-
-The battle that followed was brutal. Mephisto commanded his troops like chess pieces, calling out squares, "Next up, F3, E5!", and sending Casters to C7 to "Capture their Rook!" Flanking groups pushed at the defensive line while enemy Casters hid behind their Defenders, and the Medic and a guard were hurt. Amiya answered with Defenders, a Sniper and her own Casters, and Ace sent Vanguards to flush the enemy out. Amiya was astonished that an unruly mob had become an army under him. Dobermann had found a weak point in the enemy line but lacked the strength to exploit it, and time was running out.
+The fight that followed ran on Mephisto's chess-like orders, such as sending Casters to C7 to "Capture their Rook!" Disorderly thugs moved like an army under him. The Medic was hurt, flanking attempts had to be fought off, and Dobermann saw that suppressing Mephisto would throw the enemy into disarray, but time was running out. Amiya searched for a way to turn the tables and broke off mid-sentence.
 
 ### The Radiant Knight
 
-Reunion soldiers were flung into the air. A voice remarked that the party had taken its time, and that she had already moved the civilians. Amiya cried "Miss Nearl!" Dobermann was glad Nearl had been deployed for this operation. Nearl praised the signal flare as a judicious move and greeted Doctor: "Radiant Knight, Nearl, at your service. Your chariot has arrived."
+Reunion soldiers were suddenly flung into the air. A voice rang out: "You guys sure took your sweet time. I even had time to relocate the civilians." Amiya cried out for Miss Nearl, and Nearl greeted Doctor formally: "Radiant Knight, Nearl, at your service. Your chariot has arrived."
 
-Nearl rebuked Mephisto. Reunion had taken Chernobog's military strongholds like a well-oiled machine, yet his men were deranged thugs who burned the city and hunted the innocent. Someone who plotted such crimes could not have designed the plan to take down a city, and Nearl guessed his commander had told him to cause chaos while he gave in to perversion. Mephisto called for Faust and ordered Nearl shot through the mouth.
-
-Nearl stopped Faust's ballista with only a shield, which Mephisto called impossible, but she was struck and coughed. A second shot followed, and Nearl called out that it was coming from her right. Another hit would leave her defenseless, Dobermann cautioned, and Amiya told her to retreat. Nearl refused. The sniper was too powerful, and she had to intercept his attacks to protect the others. Ace ordered Snipers to fire on a raised platform to the south, and Mephisto cried out in fury. Ace doubted the shots had landed, since at most they put pressure on the sniper. While Team E3's Snipers kept him occupied, Nearl urged Amiya to make her move. Amiya sent Team E1 Snipers to suppress Reunion's forces and Team E2 to break the defensive line. Mephisto raged that he wanted to kill every one of them.
-
-Nearl ordered Team E4 to break through the formation and clear everything at once. A Reunion soldier shouted not to let her get closer, only to find that she had been twenty meters away a moment before. A Kazimierz knight, Nearl declared, was not to be challenged until they had trained a few more decades.
+Nearl condemned what she saw. Reunion had seized Chernobog's military strongholds like a well-oiled machine, yet Mephisto's men were deranged thugs burning the city and hunting innocents. She judged that his commander had probably ordered him to cause chaos and that he had succumbed to perversion. Mephisto called for Faust to shoot her through the mouth. Nearl blocked the ballista with only a shield, which left Mephisto calling it impossible, and she refused to retreat, since only she could intercept the sniper's shots. Ace had Team E3's Snipers fire at the raised platform to the south, and Nearl, unwilling to give the sniper time to set up, sent Amiya to suppress the Reunion forces while she led Team E4 in a charge: "Let's run wild!!"
 
 ### Escape
 
-The party broke the encirclement and eliminated its pursuers, though Ace noted that these were only a small part of the force. Nearl and Ace compared notes on the sniper. Shots had come from different directions, and the first two blasts had landed at nearly the same moment but with a noticeable delay between them, so they could not have come from one repeating ballista. Several turrets, or someone moving so fast as to seem in many places, might explain it. Mephisto had sent Faust against Nearl but never against Rhodes Island, Dobermann observed, and he never fought himself. Either his combat ability was lacking or he was hiding it.
+The pursuit was eliminated and the encirclement broken. Nearl and Ace compared notes on the sniper. Two shots had landed with a noticeable delay between them, so they could not have come from the same ballista. Nearl suspected turrets or automatic devices set up in advance, and Ace wondered whether the enemy moved fast enough to be in several places at once. Mephisto had never attacked anyone himself, which left Dobermann suspecting that either his combat skill was lacking or he was hiding it. In any case, Nearl pointed out, they were no longer in his territory.
 
-Amiya thanked Nearl, who credited their agreed plan. On the road she had seen Reunion's atrocities, and Amiya, not she, had earned this victory and should have more confidence. When Dobermann complained about repeating the amnesia story, Nearl revealed that one of her friends had lost her memories too. She was sure Doctor and that friend would get along, since Doctor should understand how precious the present was. The group set out to escort Doctor to Rhodes Island.
+Amiya thanked Nearl for arriving in time. Nearl had only followed the plan agreed beforehand, adjusting to the situation as Amiya had asked, and credited Amiya, who could end the crisis, with earning the victory. Then Nearl guessed who Doctor was and offered that a friend of hers had lost her memories as well and would get along with Doctor. They set off to escort Doctor to Rhodes Island.
 
-Elsewhere, Faust apologized for the failure. Mephisto blamed himself and asked Faust to track Rhodes Island while he reported to Talulah, who should have taken Chernobog's core command tower by now and would decide the fate of "these insects." Be careful, he urged Faust, then called his comrades to "welcome our new era!!"
+Elsewhere, Faust apologized for the failure, but Mephisto brushed it off, since the mistake was his own lost temper. He asked Faust to track Rhodes Island while he reported to Talulah, who by now should have taken over Chernobog's core command tower and would decide the fate of "these insects." "Let us go forth and welcome our new era!!" he declared.
 
 ## Discussion
 
 ### Key Events
 
-1. An unattributed voice urged someone to remember, and Doctor woke with amnesia in a Chernobog facility.
-2. Reunion attacked the facility, and Amiya asked Doctor to take command.
-3. Dobermann arrived. PRTS verified Doctor with clearance 8.
-4. The party saw Reunion attacking Chernobog and stopped a squad hunting civilians.
-5. Amiya and Dobermann explained Oripathy, the Infected and Rhodes Island's mission. The Catastrophe was three hours away.
-6. The party slipped past an Ursus Captain and a masked Reunion leader.
-7. Ace joined them. Team E3 ambushed Reunion pursuers.
-8. The party faced Reunion's infected beasts and decided to give them a merciful end.
-9. Dobermann explained how Reunion treated its soldiers.
-10. Crownslayer and Mephisto sprang an ambush. Mephisto asked for Doctor.
-11. Nearl arrived and the party broke out.
-12. Mephisto and Faust withdrew to follow Rhodes Island, and Mephisto reported to Talulah.
+1. An unattributed voice and medical fragments open the chapter; Doctor wakes with amnesia in a Rhodes Island facility in Chernobog.
+2. Reunion breaks into the facility and communications are cut. Amiya asks Doctor to command, and the first battle follows.
+3. Dobermann arrives with Op Team E1, and the plan to escort Doctor west is made. PRTS connects and verifies Doctor, clearance 8.
+4. The party sees Reunion's violence against civilians and decides to intervene.
+5. Amiya explains Oripathy and the Infected, and Dobermann explains Ursus's treatment of them and Rhodes Island's purpose. Three hours remain before the Catastrophe.
+6. The party avoids a fight with an Ursus Captain as a masked Reunion leader attacks.
+7. They meet Ace and defeat a Reunion force that includes infected beasts.
+8. Dobermann and Ace discuss Reunion's leaders and soldiers.
+9. An ambush on the way to Nearl's rendezvous is interrupted by Mephisto, and Crownslayer leaves.
+10. Mephisto begins his game and asks Rhodes Island to hand over the rescued person.
+11. Nearl and Team E4 arrive, and Nearl confronts Mephisto while Faust snipes.
+12. The party breaks through. Mephisto and Faust withdraw to report to Talulah.
 
 ### Characters
 
-- **Doctor:** Rhodes Island member and Amiya's partner, with amnesia. Commands in the field. Never speaks.
-- **Amiya:** Rhodes Island, Infected. Leads a team.
-- **Dobermann:** Infected captain of Op Team E1, called "Instructor."
-- **Ace:** Rhodes Island, leads Team E3.
-- **Nearl:** Radiant Knight, Kazimierz knight, leads Team E4.
-- **PRTS:** Rhodes Island's backup system.
-- **Crownslayer:** Reunion leader of the core energy sector and its surroundings.
-- **Mephisto:** Reunion. Commands troops with chess-like orders.
-- **Faust:** Mephisto's sniper.
-- **Talulah:** named by Mephisto, who reports to her.
-- **Kal'tsit:** mentioned. She has not returned to Rhodes Island.
+- Doctor: Rhodes Island member with amnesia, rescued from a Chernobog facility. A field commander and, per Dobermann, a cutting-edge Oripathy researcher. Has no dialogue.
+- Amiya: Rhodes Island; Infected; leads a team and puts Doctor in command.
+- Dobermann: captain of Op Team E1; Infected; addressed as "Instructor"; distrustful of Reunion.
+- Ace: leads Team E3; stays near rendezvous points; follows Doctor's orders.
+- Nearl: Radiant Knight; Kazimierz knight; leads Team E4.
+- Mephisto: Reunion; commands troops with chess-like orders; interested in Doctor.
+- Crownslayer: Reunion; responsible for the core energy sector and its surroundings.
+- Faust: Mephisto's sniper.
+- Talulah: named by Mephisto as the one he reports to.
+- Medic: unnamed Rhodes Island medic.
+- PRTS: Rhodes Island backup system; verifies Doctor.
+- Ursus Captain: defends a street in Chernobog and lets the party leave.
 
 ### Terms and Lore
 
-- **Rhodes Island:** works to find a cure for infection and to ease problems for the Infected.
-- **Reunion Movement:** organization of the Infected that is attacking Chernobog.
-- **Oripathy:** a terrible illness. Those who have it are the Infected.
-- **Chernobog:** Ursus city, described as nomadic.
-- **Catastrophe:** a disaster three hours away that will turn Chernobog into Originium-filled ruins.
-- **Neural Network:** Rhodes Island's backup system, connected to Doctor through PRTS.
+- Rhodes Island: seeks a cure for infection and works to ease problems of the Infected.
+- Reunion Movement: organization of the Infected attacking Chernobog.
+- Chernobog: Ursus city, described as nomadic, set to be consumed by the Catastrophe in three hours.
+- Oripathy: terrible illness; those with it are the Infected.
+- Catastrophe: looming disaster that will turn Chernobog into Originium-filled ruins.
+- Chernos: slur used by Reunion for Chernobog's people.
+- Neural Network, PRTS: partial connection provides Doctor an edge in battle.
 
 ### Motivations, Conflicts and Consequences
 
-Rhodes Island wants to take Doctor out of Chernobog before the Catastrophe, while Reunion's attack makes every route dangerous. Ursus treats the Infected harshly, and Reunion's violence makes this worse for the Infected in the city. Mephisto's interest in Doctor ends the chapter with Reunion following the party.
-
-Interpretation: Mephisto's "masked person" is most likely Doctor, since the party had just rescued Doctor.
+- Reunion's attack is a planned operation, per Dobermann's inference. Rhodes Island's secret facility was breached, which forces the retreat.
+- Amiya intervenes to protect civilians even at the risk of exposure, and Dobermann follows her judgment.
+- Interpretation: Mephisto's interest in Doctor shifts the party's escape from simple retreat to a pursuit that will continue (he and Faust set out to track Rhodes Island).
+- The Catastrophe deadline pressures all sides.
 
 ### Source Notes
 
-1. The opening voice, "She still needs you," and the "Distant Voice" medical lines never name the speaker, the patient or the "she." The ??? lines in the first stage are not marked as memories.
-2. In stage 01 the player's reply options differ by branch. Only content common to all branches is treated as fact.
-3. The Medic is never named. Doctor's PRTS verification was a single-option choice labeled as speech, but PRTS says Doctor did not speak.
-4. Dobermann's line "Weren't you planning to transfer leadership to--" is cut off and names no recipient.
-5. The affiliation of the woman, the man and the child in Chernobog is not stated.
-6. The ??? voices that report "unknown variables" are not identified.
-7. The masked Reunion woman is not named and is not linked to Crownslayer. Whether the ??? voices in the ambush are Crownslayer is not stated.
-8. The "Boss" in the guard's line is not stated to be Ace, and the nature of the beasts is not explained.
-9. The teacher in Ace's saying is not named.
-10. Mephisto is identified only through Crownslayer's "Mephisto?" and his own introduction.
-11. That Doctor is the "masked person" is never stated outright, and the device that preserved Doctor's life is not explained.
-12. Faust is identified as the sniper only by context. Talulah's role is not stated beyond Mephisto's report.
+1. The opening voice, "She still needs you," the date December 23rd, and the "Distant Voice" medical lines are never identified or marked as memory.
+2. The ??? voices in the first stage ("Take my hand!!", "...It's done...!", "Thank you for all of your guidance...") are unidentified. Amiya is identified only through the Medic's reply.
+3. Doctor's responses were player choices and are not treated as spoken. Replies differed by branch in the first stage; only the common content is used. The PRTS verification choice is labelled "(Speak)" though PRTS says Doctor did not speak.
+4. Dobermann's line "Weren't you planning to transfer leadership to--" is cut off; the recipient is not named.
+5. The Female, Male and Child in the Chernobog streets have no stated affiliation.
+6. ??? voices after the first Chernobog battle ("unknown variables") are not identified.
+7. The masked female Reunion leader and the ??? voice "All Chernobogians... Must die." are not named, and no link to Crownslayer is made.
+8. "Boss" in the Guard's line is not stated to be Ace. The beasts' nature ("more like us") is not explained.
+9. The teacher in Ace's quote is not named. Dobermann's views on Reunion's leaders are inference.
+10. The ??? voices in the ambush ("Kill them.", "I've caught you.") are not identified, and the newcomer is identified as Mephisto only through Crownslayer's "Mephisto?" and his self-introduction.
+11. The "masked person" Mephisto wants is not explicitly stated to be Doctor. The device that preserved their life is not explained.
+12. Faust is identified as the sniper only by context ("Faust's ballista"). Whether the sniper was in several places at once is unresolved. Talulah's role is not stated beyond receiving Mephisto's report. Several stages (0-3, 0-4 End, 0-5, 0-6 Begin, 0-8 End, 0-9 Begin, 0-10 End, 0-11 Begin) have no text.

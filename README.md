@@ -18,7 +18,7 @@ id/main-story/chapter-00/fast-summary.md
 
 ## Cara dibuat
 
-Dialog resmi game (bahasa Inggris) -> cerita mentah (`dialog-to-story`) -> ringkasan (`story-summarizer`) -> terjemahan (`story-translator`) -> `en/` dan `id/`. Alur lengkap di [docs/workflow.md](docs/workflow.md). Dialog sumber tidak disertakan di repo. Asal data dan cara mengambil ulang ada di [docs/data-source.md](docs/data-source.md). Panduan untuk agent ada di [AGENTS.md](AGENTS.md).
+Dialog resmi game (bahasa Inggris) -> cerita mentah (`dialog-to-story`) -> ringkasan (`story-summarizer`) -> poles (`story-revisitor`) -> terjemahan (`story-translator`) -> `en/` dan `id/`. Alur lengkap di [docs/workflow.md](docs/workflow.md). Dialog sumber tidak disertakan di repo. Asal data dan cara mengambil ulang ada di [docs/data-source.md](docs/data-source.md). Panduan untuk agent ada di [AGENTS.md](AGENTS.md).
 
 ```
 archive/   dialog sumber, cerita mentah, bible (lokal, tidak di-commit)

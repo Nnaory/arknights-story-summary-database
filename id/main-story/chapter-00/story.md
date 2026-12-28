@@ -16,137 +16,138 @@ translation_of: en/main-story/chapter-00/story.md
 
 ## Cerita
 
-### Suara dalam Kegelapan
+### Suara Tanpa Nama
 
-Chapter ini dibuka dengan sebuah suara tanpa nama. Suara itu mendesak agar sebuah nama diingat. Itu sudah cukup, sebab ini bukan tempat untuk berlama-lama, dan "Dia masih membutuhkanmu." Ia menyebut tanggal 23 Desember, lalu terus mendesak: "Kau harus berusaha mengingat." Setelah itu terdengar potongan prosedur medis dan beberapa teriakan minta tolong tanpa label. Tidak satu pun pembicaranya diidentifikasi.
+Chapter ini dibuka dengan suara yang bukan milik siapa pun. Suara itu menyapa seseorang yang sudah lama tidak ditemuinya, berkata bahwa cukup dengan mengingat nama sendiri, lalu memperingatkan, "Dia masih membutuhkanmu." Ia menyebut tanggal, 23 Desember, dan mendesak si pendengar untuk mengingat artinya. Setelah itu terdengar serpihan sebuah operasi: tanda vital yang stabil dan peringatan soal VFib, lalu bisikan terakhir yang meminta maaf karena membuat seseorang menderita lagi. Siapa yang terbaring di meja dan siapa yang berbicara tidak pernah dijelaskan.
 
-Doctor terbangun di sebuah fasilitas di Chernobog, kota Ursus, dengan Amiya dan seorang medis di dekatnya. Amiya sempat cemas sampai sang medis menyuruhnya tenang, dan kini ia sangat gembira. Doctor tidak mengingat apa pun. Rhodes Island adalah organisasi Doctor, dan Doctor adalah rekan Amiya, "orang yang paling penting bagiku." Amiya hanya meminta sedikit waktu lagi.
+Doctor terbangun tanpa ingatan di sebuah fasilitas Rhodes Island di Chernobog, kota milik Ursus. Amiya panik karena Doctor begitu lama sadar, dan sang medis harus menenangkannya. Setelah Doctor terjaga, Amiya menjelaskan bahwa Doctor adalah anggota Rhodes Island sekaligus rekannya, "orang yang paling penting bagiku", lalu meminta sedikit waktu lagi. Pertemuan kembali itu terputus ketika penyusup bersenjata dengan pakaian seperti Reunion Movement menerobos masuk. Komunikasi mati, sehingga Dr. Kal'tsit, yang seharusnya memimpin, tidak bisa dihubungi. Amiya mencurigai pemerintah Ursus, padahal tidak seorang pun di luar seharusnya tahu Doctor berada di sana. Ia tetap meminta Doctor mengambil alih komando. Sang medis keberatan karena terlalu berisiko, tetapi walau tanpa ingatan, Doctor pernah bertempur bersama mereka, dan Amiya yakin Doctor mampu. Pertempuran pun dimulai.
 
-Waktu itu tidak ada. Para pejuang Reunion Movement menerobos masuk ke fasilitas dan komunikasi terputus. Seharusnya tidak ada yang tahu Doctor berada di sana, dan Amiya bertanya-tanya apakah pemerintah Ursus telah menemukan mereka. Dr. Kal'tsit tidak bisa mengarahkan pertahanan seperti rencana, jadi Amiya meminta Doctor mengambil komando. Doctor tidak punya ingatan, tetapi pernah bertempur bersama mereka, dan Amiya tetap percaya pada Doctor. Perintah Doctor berhasil, dan para penyerang mundur.
+### Dobermann
 
-### Dobermann dan PRTS
+Perintah Doctor berhasil. Para penyusup terusir, dan seorang penjaga berkomentar bahwa arahannya sempurna, persis seperti kata Amiya. Di tengah pertempuran, Dobermann, kapten Op Team E1, tiba karena Reunion juga menyerang timnya. Bagi Dobermann, organisasi para Infected itu sejak dulu terasa agak ekstrem, dan kekerasan terbuka di kota Ursus adalah jalan menuju kematian yang hanya akan memperparah kekacauan. Chernobog harus segera ditinggalkan.
 
-Dobermann tiba setelah pertempuran dan memarahi seorang penjaga yang nyaris tewas. Reunion juga menyerang tim Dobermann. Bagi Dobermann, organisasi para Infected selalu terasa ekstrem, dan kekerasan terbuka di kota Ursus sama dengan mencari mati. Doctor sudah ditemukan, maka rencananya meninggalkan Chernobog. Amnesia Doctor membuat Dobermann ragu, sebab tidak mudah mempercayai komando orang asing, tetapi kata-kata Amiya sudah cukup. Dobermann, kapten Op Team E1, dan Amiya akan memimpin tim masing-masing ke barat menuju titik pertemuan. Hari ini kesempatan terakhir untuk membawa Doctor keluar, dan Dobermann punya firasat buruk.
+Mempercayai orang asing yang kehilangan ingatan bukan hal mudah bagi sang kapten, tetapi penilaian Amiya menuntaskan keraguannya. Rencananya, Doctor dikawal kembali ke Rhodes Island. Kedua tim bergerak ke barat secara terpisah menuju titik pertemuan, karena Kal'tsit tidak bisa dihubungi. Hari ini kesempatan terakhir, dan Dobermann punya firasat buruk.
 
-Sebuah panggilan masuk dari Rhodes Island, tetapi yang menelepon PRTS, bukan Kal'tsit, yang belum kembali ke sana. Gangguan hanya memungkinkan sambungan Neural Network sebagian. Amiya menahan PRTS di saluran dan menyambungkan kembali Doctor ke sistem cadangan, yang membuat pertempuran lebih lancar daripada perintah lisan. PRTS memverifikasi Doctor lewat sidik jari dan memberikan izin keamanan tingkat 8: "Selamat datang kembali, Doctor."
+Lalu sebuah panggilan masuk dari PRTS, sistem cadangan Rhodes Island. Gangguan hanya memungkinkan sambungan Neural Network sebagian, dan Kal'tsit belum kembali ke Rhodes Island. PRTS sudah siap menutup sambungan, tetapi Amiya memintanya bertahan karena ingin Doctor tersambung kembali demi keunggulan di medan tempur. Verifikasinya hanya butuh satu sentuhan. Sidik jari cocok, izin keamanan level 8, dan PRTS menyambut Doctor dengan "Selamat datang di rumah."
 
-### Kota yang Diserang
+### Kota yang Memakan Dirinya Sendiri
 
-Jalan-jalan memperlihatkan sejauh mana Reunion bertindak. Para prajurit mengobrak-abrik rumah sambil menyebut penghuninya "Chernos kotor", dan penjaga Ursus tidak sanggup mempertahankan garis. Dobermann melihat sebuah operasi yang direncanakan. Fasilitas rahasia tempat Doctor ditemukan pun sudah ditembus, sehingga Reunion mungkin sudah menguasai seluruh Chernobog. Di dekat situ, seorang perempuan yang bersembunyi diseret keluar dari gang, dan ia memohon agar para prajurit mengampuni anaknya.
+Di luar, Chernobog dikoyak rumah demi rumah. Prajurit Reunion membongkar isi ruangan dan mengumpat "Chernos kotor". Seorang wanita memohon untuk dilepaskan, seorang pria menyuruh seseorang lari dan menyelamatkan anaknya, dan seorang anak memanggil Mama. Para penjaga Ursus, kalah jumlah, bertahan di garis mereka. Amiya tidak mengerti mengapa Reunion berbuat begini. Bagi Dobermann jawabannya jelas: serigala berbulu domba akhirnya menunjukkan taring, dan serangan sebuas ini pasti sudah direncanakan. Fasilitas yang katanya rahasia pun berhasil ditembus, jadi seluruh Chernobog mungkin sudah jatuh ke tangan Reunion.
 
-Amiya memutuskan mereka harus menghentikan ini dan melumpuhkan para penyerang sebelum melanjutkan perjalanan, sebab tidak ada yang tahu berapa lama kekacauan akan berlangsung. Dobermann menyebut namanya untuk memperingatkan, lalu menerima komandonya dan menyuruh regu-regu memanfaatkan kejutan. Semboyan Rhodes Island menuntun Amiya: "Kami akan diam, bila konflik bisa dihindari--tetapi akan melawan sekuat tenaga, bila memang harus!" Doctor memimpin penyergapan, dan regu Reunion itu tumbang.
+Dua prajurit Reunion memburu para Chernos yang melarikan diri, salah satunya bersumpah akan membuat mereka membayar atas apa yang telah dilakukan pada keluarganya. Mereka menemukan seorang wanita bersembunyi di gang, dan wanita itu memohon agar anaknya diampuni. Amiya memutuskan menghentikan mereka. Reunion tidak akan bubar dengan sendirinya dan tidak ada yang tahu berapa lama kekacauan ini berlangsung, jadi langkah terbaik adalah mengalahkan para penyerang lalu melanjutkan perjalanan. Dobermann setuju mengikuti komandonya, dan tim Doctor menyerang selagi musuh belum tahu kehadiran mereka. Amiya lalu melafalkan semboyan Rhodes Island: "Kami akan diam bila konflik bisa dihindari-- tetapi bertarung mati-matian bila memang harus!"
 
-Perempuan yang diselamatkan itu mundur dan bertanya dengan takut apakah Amiya juga seorang Infected. Memang benar, begitu pula Dobermann, sebagian besar Rhodes Island, dan para pejuang Reunion yang baru saja dikalahkan. Semuanya mengidap Oripathy. Ursus sangat dingin terhadap mereka. Propaganda mengajari warga sipil takut pada para Infected, perburuan dibiarkan tanpa komentar, dan sebagian orang bersorak. Itulah sebabnya Reunion memilih tempat ini, dan ketika Ursus menumpas kerusuhan, para Infected di Chernobog akan semakin menderita.
+Setelah itu Amiya menghampiri si wanita, yang menyambutnya dengan ketakutan dan memohon agar tidak disakiti bersama anak-anaknya. Amiya menyuruhnya bersembunyi, lalu menjelaskan ketakutan itu kepada Doctor. Ia sendiri, Dobermann, sebagian besar anggota Rhodes Island, bahkan prajurit Reunion yang baru saja mereka lawan, terjangkit Oripathy, penyakit mengerikan yang membuat mereka disebut "para Infected".
 
-Menurut Kal'tsit dan Amiya, Doctor adalah peneliti Oripathy terdepan, seorang dokter saraf yang kini menjadi komandan lapangan. Rhodes Island mencari obat sekaligus meringankan kesulitan di sekitar para Infected, demi mengakhiri menyebarnya kebencian dan penyakit. Lalu, dengan suara pelan, Dobermann mengingatkan Amiya bahwa kota ini punya waktu tiga jam sebelum Catastrophe menelannya.
+Ursus memperlakukan para Infected dengan kekejaman khusus. Propaganda mengajari warga untuk takut pada mereka, dan tak seorang pun peduli ketika mereka diburu. Itulah sebabnya Reunion memilih tempat ini, dan begitu Ursus menumpas kerusuhan, para Infected di Chernobog akan lebih menderita. Rhodes Island bekerja melawan semua itu, mencari obat sambil meringankan masalah yang dihadapi para Infected. Dobermann berharap ini bisa menjadi panggilan Doctor juga. Kal'tsit dan Amiya menyebut Doctor peneliti Oripathy mutakhir, dan meski sang kapten meragukan orang yang kehilangan ingatan bisa bertugas lagi, Doctor sudah membuktikan bisa kembali memimpin.
 
-### Menyusuri Jalan-Jalan
+Dengan suara pelan, Dobermann menyampaikan angka yang berat kepada Amiya: tiga jam. Sesudah itu, seluruh kota akan ditelan Catastrophe.
 
-Di televisi, seorang pembawa acara mengklaim Chernobog Military Police telah menguasai keadaan. Kenyataannya, seorang kapten Ursus dan prajuritnya terjepit oleh Reunion, yang jumlahnya lebih banyak dan semangatnya lebih tinggi. Jalan-jalan terblokir, kendaraan rombongan tidak berguna, dan berpencar sama saja dengan bunuh diri. Ketika para pengintai melihat pasukan Reunion mendekat, Doctor memimpin pertempuran lagi.
+### Tak Ada Jalan Keluar yang Tenang
 
-Setelah itu sang kapten Ursus menghadang mereka. Ia mencurigai mata-mata dan menepis Amiya sebagai "gadis kecil". Dobermann khawatir ketahuan akan mendatangkan pemerintah Ursus ke atas mereka. Amiya menunjuk musuh yang sama-sama mereka hadapi, lalu kabut menebal. Seorang perempuan dari Reunion datang bersama anak buah yang terlatih baik dan memberi satu perintah: "Pergi. Cabik-cabik mereka." Dobermann melihat perempuan itu berada di kelas yang berbeda dari para preman biasa dan bertanya-tanya apakah dia pemimpin Reunion. Amiya mendesak sang kapten untuk mengevakuasi diri sebelum jalur terputus.
+Siaran TV menyebut Polisi Militer Chernobog sudah menguasai kerusuhan. Keadaan di jalanan berkata lain: seorang kapten Ursus menyemangati penjaga yang mulai goyah dengan ancaman hukuman mati bagi siapa pun yang lari, sementara Reunion terus menekan. Menyelinap keluar tidak lagi mungkin. Jalan-jalan rusak dan diblokade, sehingga kelompok itu harus tetap cukup besar untuk menembus blokade mana pun, karena berpencar sama dengan bunuh diri. Para pengintai kemudian melihat pasukan Reunion yang hendak menemui mereka, dan pertempuran lain pun pecah.
 
-Sang kapten tidak mau mendengar. Sambil memanggil Amiya "Kelinci", ia menyuruh para Infected enyah. Kalau Amiya berniat menghancurkan kota ini, seseorang akan datang mencarinya, sebab "Amarah Ursus tidak pernah berakhir." Amiya berterima kasih kepada sang kapten, dan rombongan berangkat ke titik pertemuan pertama, sementara sebuah suara tak terlihat menyatakan, "Semua orang Chernobog... Harus mati."
+Seusai pertempuran, sang kapten Ursus berbalik menghadapi para pendatang, curiga mereka mata-mata. Ia menyebut Amiya "gadis kecil" dan menyuruhnya menurunkan senjata. Dobermann cemas membayangkan akibatnya bila pemerintah Ursus mengetahui mereka, dan bersiap mendukung Amiya. Lalu Reunion datang, dipimpin seorang wanita yang menurut Dobermann berada di level yang sama sekali berbeda dari bajingan biasa, dan ia mengirim anak buahnya maju. Sang kapten, yang ditugaskan menahan jalan itu, tetap menyuruh rombongan Amiya pergi. Jika Amiya memang hendak menghancurkan kota ini, akan ada yang memburunya, sebab "Amarah Ursus tak pernah berakhir." Amiya berterima kasih kepada sang kapten dan rombongan melarikan diri menuju titik pertemuan pertama. Di belakang mereka, sebuah suara berjanji, "Semua warga Chernobog... Harus mati."
 
 ### Ace
 
-Sebelum sampai di titik pertemuan, Ace menemui mereka seorang diri, dengan para pengejar Reunion dari kawasan pusat tepat di belakangnya. Dobermann ingin tahu di mana tim Ace. Ace hanya menoleh ke Doctor dan meminta perintah, "Seperti di masa lalu yang indah." Setelah Amiya menjelaskan soal amnesia, satu pertanyaan menuntaskan persoalan: apakah kemampuan komando Doctor menurun. Amiya meyakinkan Ace bahwa tidak. "Yang hilang bisa ditemukan kembali," kata Ace.
+Ace muncul sendirian setelah meninggalkan timnya di titik pertemuan, sementara prajurit Reunion mengepung rombongan. Kata pertamanya kepada Doctor adalah permintaan perintah, "Seperti masa-masa dulu." Amiya meminta maaf karena banyak hal telah berubah dan menjelaskan soal amnesia itu, tetapi ia menjamin penilaian Doctor setajam dulu. "Yang hilang bisa ditemukan kembali," jawab Ace, lalu menurut. Atas perintah Doctor, Team E3 yang bersembunyi di dekat sana menjepit musuh dari dua sisi. Itulah aturan Ace saat komunikasi terganggu: tim tetap berada di dekat titik pertemuan agar operasi bertahan meski Ace atau pengintai hilang, dan memeriksa Dobermann lebih dulu adalah risiko yang diakui Ace. Amiya mendukung pertempuran dengan Arts-nya.
 
-Pertempuran dimulai ketika para pejuang Reunion didesak untuk melepaskan binatang buas dalam diri mereka. Ace memerintahkan Team E3 membantu Dobermann, dan Team E3, yang menunggu di balik perlindungan, menutup penjepitan. Karena komunikasi diacak, tim-tim harus tetap dekat titik pertemuan agar operasi bisa berlanjut bila Ace atau pengintai hilang. Dobermann menyimpulkan Ace meninggalkan timnya di sana dan datang sendirian, dan Ace mengakui memeriksa kelompok Dobermann adalah risiko. Amiya mendukung mereka dengan Arts, dan Ace meminta Doctor memberi komando.
+Bentrokan berikutnya mengungkap bahwa Reunion memakai binatang Infected yang diperbudak sebagai pasukan. Dobermann merasa mereka bukan sekadar binatang, melainkan lebih mirip rombongan mereka sendiri, dan Ace memerintahkan agar mereka diberi akhir yang berbelas kasih. Dengan Catastrophe yang hampir pecah, Ace menilai Reunion gila atau sekadar jahat karena memilih saat seperti ini untuk menebar kekacauan. Dobermann berpikir mungkin keduanya.
 
-Kemudian, pasukan Reunion menyertakan binatang buas yang terinfeksi. Dobermann merasa mereka bukan sekadar binatang, malah lebih mirip rombongan mereka sendiri, dan Ace memerintahkan agar mereka diakhiri dengan belas kasihan. Catastrophe hampir pecah. Reunion bisa dikelabui dan Ursus bisa dihindari, tetapi Catastrophe tidak. Memicu kekacauan di saat seperti ini berarti Reunion pasti gila atau sekadar jahat. Vonis Dobermann: mungkin keduanya.
+### Bidak
 
-### Apa Itu Reunion
+Langit makin gelap, dan angin pun berhenti. Melumpuhkan kota nomaden seperti Chernobog pasti memerlukan persiapan berminggu-minggu, tetapi Reunion tidak menunjukkan disiplin untuk pengambilalihan diam-diam, dan sebagian besar anggotanya masih berkeliaran di jalan untuk membalas dendam. Saat Catastrophe jatuh, Chernobog pun akan menjadi reruntuhan penuh Originium. Pemimpin Reunion bertopeng itu satu tingkat di atas yang lain, tetapi ia tak mungkin menghancurkan kota seorang diri.
 
-Langit telah menggelap, awan tidak bergerak, dan angin berhenti. Ketika Catastrophe jatuh, ujar Dobermann, bahkan Chernobog yang tak tertembus pun akan hancur menjadi reruntuhan penuh Originium. Melumpuhkan kota nomaden pasti butuh persiapan berminggu-minggu, tetapi Ace tidak melihat disiplin pengambilalihan diam-diam. Sebagian besar anggota Reunion berkeliaran di jalanan untuk membalas dendam.
+Dobermann pernah bertemu pemimpin semacam itu di pertempuran lain. Bagi mereka prajurit hanyalah bidak, dipakai saat perlu, dibuang saat tidak, dan dijaga tetap kalap dengan sedikit kebencian atau ketakutan. Setiap Infected bisa bergabung hanya dengan mengenakan seragam dan lencana, dan itu menjelaskan jumlah Reunion yang seolah tak habis: Infected yang tertindas akan melangkah ke lautan api neraka demi setitik cahaya di ujung terowongan. Ini bukan komandan, melainkan tiran. Ace menjawab dengan pelajaran dari seorang guru yang tidak disebut namanya: "Jika menghadapi bidak, tangkap; jika menghadapi benteng, runtuhkan; jika menghadapi Mahkota, gulingkan." Pasukan lapis baja ringan menunggu di depan, dan karena memutar akan memakan waktu yang tidak mereka punya, rombongan memilih menyingkirkan mereka.
 
-Dobermann pernah bertemu pemimpin seperti perempuan Reunion bertopeng itu. Mereka memperlakukan prajurit sebagai bidak yang dicekoki kebencian atau ketakutan, lalu dibuang sesudahnya. Setiap Infected bisa bergabung hanya dengan mengenakan seragam dan lencana, dan itu menjelaskan jumlah mereka yang tak ada habisnya: orang-orang tertindas yang melihat setitik cahaya, setipis apa pun, akan berjalan ke lautan api neraka demi cahaya itu. Kepada Doctor, Dobermann menyebut ini bukan komandan, melainkan tiran. Ace meneruskan ucapan seorang guru: "Jika berhadapan dengan bidak, tangkap; Jika berhadapan dengan benteng, runtuhkan; Jika berhadapan dengan Mahkota, gulingkan." Pasukan berzirah ringan menghalangi rute terpendek, dan rombongan memilih membersihkan mereka daripada kehilangan waktu dengan memutar.
+### Tempat Perburuan
+
+Rute itu mengarah ke kota pusat di South Chernobog, tempat Nearl dan Team E4 seharusnya menunggu. Seorang penjaga khawatir Nearl diserang, tetapi Ace tidak mau mendengar dugaan apa pun sebelum mereka melihat sendiri. Lalu kabut tebal menyelimuti dan penyergapan menutup: tembakan dari depan, pasukan Reunion di belakang, dan pengintai terpisah dari rombongan. Sebuah suara bersumpah akan menggiling tulang mereka menjadi debu.
+
+Suara lain menyela. Si pendatang baru saja selesai membersihkan Southeast Fortress dan bergegas datang begitu mendengar kabar. "Ini tempat perburuanku, Crownslayer," katanya, menuntut agar rombongan itu diserahkan. Crownslayer menyebutnya Mephisto dan keberatan, tetapi Mephisto mengingatkan bahwa pasukannya sudah mengirim informasi dan ia hanya bertanggung jawab atas sektor energi inti beserta sekitarnya. Crownslayer pergi bersama sebagian pasukan Reunion, mendoakan agar ia gagal.
 
 ### Permainan Mephisto
 
-Di seberang sebuah taman terletak titik pertemuan, tempat Nearl dan Team E4 seharusnya menunggu. Namun rombongan justru masuk ke dalam penyergapan. Sebuah suara memerintah, "Bunuh mereka," dan suara lain berjanji, "Kali ini, akan kuhancurkan tulangmu jadi debu!" Pengintai mereka terpisah dari rombongan. Suara ketiga menyela. Suara itu baru selesai membersihkan Southeast Fortress dan menyebut tempat ini ladang perburuannya, seraya menyapa Crownslayer. Crownslayer menjawab, "Mephisto?" Tugasnya sudah selesai, ia diingatkan, dan ia hanya bertanggung jawab atas core energy sector dan sekitarnya. Crownslayer memperingatkannya agar tidak melakukan hal yang tidak perlu, lalu pergi bersama sebagian pasukan, tak sabar menunggu kegagalannya.
+Mephisto memperkenalkan diri dan meminta maaf atas kekasaran Crownslayer. Rombongan itu tidak pernah menjadi target Reunion, tetapi taktik dan personel mereka menarik minatnya, dan ia menginginkan sedikit persaingan, semacam ritual. Dobermann menganggapnya bocah dan diam-diam bersiap menerobos, hanya untuk mendapati bahwa pasukannya telah menutup semua jalur kabur dalam hitungan menit. Aturannya sederhana: rombongan menang selama tetap hidup, dan pasukan Reunion di sekelilingnya akan terus berusaha membunuh mereka sampai saat itu. Amiya memohon, Catastrophe sudah di depan mata. Justru itu waktu terbaik untuk berpesta, jawab Mephisto. Amiya menyebutnya sakit jiwa.
 
-Mephisto memperkenalkan diri. Rombongan itu tidak pernah menjadi target Reunion, tetapi taktik dan susunan mereka menarik minatnya, dan ia menduga ambisi Rhodes Island jauh melampaui tabung reaksi. Ia menginginkan sedikit persaingan, semacam ritual. Pasukannya sudah memutus setiap jalur kabur, dan rombongan menang hanya dengan tetap hidup. Dobermann menepisnya sebagai bocah dan diam-diam menyuruh Amiya bersiap menerobos. Amiya memohon, Catastrophe akan datang, tetapi Mephisto hanya menjawab bahwa itulah saat terbaik untuk berpesta. Amiya menyebutnya sakit jiwa.
+Rasa penasarannya yang sebenarnya tertuju pada hal lain. Ia tahu apa yang terjadi di area pusat, dan orang bertopeng yang mereka selamatkan membuatnya terpikat. "Kau agak berbeda dari kami," katanya, bertanya-tanya perangkat apa di fasilitas itu yang telah menjaga nyawa tersebut. Jika Rhodes Island menyerahkan orang ini sebagai hadiah, yang lain boleh pergi. Amiya menyuruh Doctor berlindung di belakangnya.
 
-Lalu Mephisto beralih ke kawasan pusat. Ia tahu apa yang terjadi di sana, dan orang bertopeng yang diselamatkan rombongan menarik minatnya. Apa orang itu, dan perangkat apa di fasilitas itu yang telah mempertahankan nyawanya? Maukah Rhodes Island menyerahkan orang itu kepadanya sebagai hadiah? Amiya menyuruh Doctor berlindung di belakangnya.
+Pertarungan sesudahnya berjalan di bawah perintah bergaya catur dari Mephisto, misalnya mengirim Caster ke C7 untuk "Tangkap Benteng mereka!" Para bajingan yang tadinya tak terkendali bergerak seperti pasukan di bawah komandonya. Sang medis terluka, upaya serangan sayap harus ditangkis, dan Dobermann melihat bahwa menekan Mephisto akan membuat musuh kocar-kacir, tetapi waktu hampir habis. Amiya mencari cara membalikkan keadaan dan berhenti di tengah kalimat.
 
-Pertempuran berikutnya brutal. Mephisto memerintah pasukannya seperti bidak catur, menyerukan petak-petak, "Berikutnya, F3, E5!", dan mengirim para Caster ke C7 untuk "Tangkap Rook mereka!" Kelompok-kelompok pengapit mendesak garis pertahanan sementara para Caster musuh bersembunyi di balik Defender mereka, dan sang medis serta seorang penjaga terluka. Amiya membalas dengan Defender, seorang Sniper, dan Caster-nya sendiri, sedangkan Ace mengirim Vanguard untuk memancing musuh keluar. Amiya terkejut melihat gerombolan liar berubah menjadi pasukan di bawah komandonya. Dobermann telah menemukan titik lemah di garis musuh, tetapi tidak punya tenaga untuk memanfaatkannya, dan waktu hampir habis.
+### Radiant Knight
 
-### Sang Radiant Knight
+Prajurit Reunion tiba-tiba terlempar ke udara. Sebuah suara menggema: "Kalian benar-benar lama sekali. Aku sampai sempat memindahkan para warga sipil." Amiya berseru memanggil Nona Nearl, dan Nearl menyapa Doctor dengan resmi: "Radiant Knight, Nearl, siap melayani. Kereta Anda telah tiba."
 
-Para prajurit Reunion terlempar ke udara. Sebuah suara berkomentar bahwa rombongan terlalu lama, dan ia sudah memindahkan warga sipil. Amiya berseru, "Nona Nearl!" Dobermann lega Nearl dikerahkan untuk operasi ini. Nearl memuji suar sinyal itu sebagai langkah bijak dan menyapa Doctor: "Radiant Knight, Nearl, siap melayani. Kereta Anda telah tiba."
-
-Nearl mencela Mephisto. Reunion merebut benteng-benteng militer Chernobog seperti mesin yang terlumasi dengan baik, tetapi anak buah Mephisto adalah preman gila yang membakar kota dan memburu orang tak bersalah. Orang yang merencanakan kejahatan semacam itu tidak mungkin merancang rencana untuk menjatuhkan sebuah kota, dan Nearl menduga atasan Mephisto menyuruhnya menciptakan kekacauan sementara ia menyerah pada kebejatan. Mephisto memanggil Faust dan memerintahkan agar Nearl ditembak tepat di mulut.
-
-Nearl menahan balista Faust hanya dengan sebuah perisai, hal yang menurut Mephisto mustahil, tetapi Nearl terkena tembakan dan terbatuk. Tembakan kedua menyusul, dan Nearl berseru bahwa tembakan itu datang dari sisi kanannya. Satu pukulan lagi akan membuatnya tak berdaya, Dobermann memperingatkan, dan Amiya menyuruhnya mundur. Nearl menolak. Penembak itu terlalu kuat, dan ia harus menghadang serangannya untuk melindungi yang lain. Ace memerintahkan para Sniper menembak ke sebuah platform tinggi di selatan, dan Mephisto berteriak murka. Ace meragukan tembakan itu mengenai sasaran, karena paling banter tembakan itu menekan sang penembak. Selagi para Sniper Team E3 menyibukkan penembak itu, Nearl mendesak Amiya bergerak. Amiya mengirim para Sniper Team E1 untuk menekan pasukan Reunion dan Team E2 untuk menembus garis pertahanan. Mephisto mengamuk, ia ingin membunuh mereka semua.
-
-Nearl memerintahkan Team E4 menembus formasi dan menyapu bersih semuanya sekaligus. Seorang prajurit Reunion berteriak agar Nearl jangan dibiarkan mendekat, tetapi mendapati bahwa sesaat sebelumnya Nearl masih berada dua puluh meter jauhnya. Seorang ksatria Kazimierz, kata Nearl, tidak untuk ditantang sebelum mereka berlatih beberapa dekade lagi.
+Nearl mengecam apa yang dilihatnya. Reunion merebut benteng-benteng militer Chernobog bagai mesin yang terlumasi dengan baik, tetapi anak buah Mephisto adalah bajingan gila yang membakar kota dan memburu orang tak bersalah. Ia menilai komandan Mephisto mungkin memerintahkannya menimbulkan kekacauan dan bahwa Mephisto sendiri telah tunduk pada kebejatan. Mephisto memerintahkan Faust menembak Nearl lewat mulutnya. Nearl menahan balista itu hanya dengan perisai, membuat Mephisto menyebutnya mustahil, dan ia menolak mundur karena hanya dirinya yang bisa mencegat tembakan sang penembak jitu. Ace menyuruh para Sniper Team E3 menembak ke panggung tinggi di selatan, dan Nearl, tak mau memberi sang penembak waktu bersiap, mengutus Amiya menekan pasukan Reunion sementara ia memimpin Team E4 menyerbu: "Ayo mengamuk!!"
 
 ### Meloloskan Diri
 
-Rombongan menerobos kepungan dan melenyapkan para pengejarnya, meski Ace mencatat bahwa mereka hanya sebagian kecil dari pasukan. Nearl dan Ace bertukar pengamatan tentang penembak itu. Tembakan datang dari arah berbeda, dan dua ledakan pertama jatuh hampir bersamaan tetapi dengan jeda yang terasa di antaranya, sehingga tidak mungkin berasal dari satu balista yang menembak berulang. Beberapa menara tembak, atau seseorang yang bergerak begitu cepat hingga tampak berada di banyak tempat, bisa menjelaskannya. Mephisto mengirim Faust melawan Nearl tetapi tidak pernah melawan Rhodes Island, Dobermann mengamati, dan ia sendiri tidak pernah bertarung. Entah kemampuan tempurnya kurang atau ia menyembunyikannya.
+Para pengejar disingkirkan dan kepungan pecah. Nearl dan Ace bertukar pengamatan tentang sang penembak jitu. Dua tembakan mendarat dengan jeda yang terasa jelas, jadi tidak mungkin berasal dari balista yang sama. Nearl menduga ada menara tembak atau perangkat otomatis yang dipasang sebelumnya, dan Ace bertanya-tanya apakah musuh bergerak cukup cepat untuk berada di beberapa tempat sekaligus. Mephisto sendiri tak pernah menyerang siapa pun, sehingga Dobermann curiga kemampuan tempurnya kurang atau sengaja disembunyikan. Bagaimanapun, kata Nearl, mereka sudah tidak berada di wilayahnya.
 
-Amiya berterima kasih kepada Nearl, yang menyebut rencana yang telah disepakati. Di perjalanan Nearl melihat kekejaman Reunion, dan Amiya, bukan dirinya, yang berhak atas kemenangan ini dan seharusnya lebih percaya diri. Ketika Dobermann mengeluh soal cerita amnesia yang terulang, Nearl mengungkapkan bahwa salah satu temannya juga kehilangan ingatan. Ia yakin Doctor dan temannya itu akan akur, sebab Doctor seharusnya mengerti betapa berharganya masa kini. Rombongan berangkat mengantar Doctor ke Rhodes Island.
+Amiya berterima kasih kepada Nearl karena tiba tepat waktu. Nearl hanya mengikuti rencana yang disepakati sebelumnya dan menyesuaikan diri dengan keadaan seperti yang diminta Amiya, dan ia menilai kemenangan itu berkat Amiya, yang mampu mengakhiri krisis. Lalu Nearl menebak siapa Doctor dan menyebut seorang temannya juga kehilangan ingatan dan akan cocok dengan Doctor. Mereka berangkat mengawal Doctor ke Rhodes Island.
 
-Di tempat lain, Faust meminta maaf atas kegagalan itu. Mephisto menyalahkan dirinya sendiri dan meminta Faust melacak Rhodes Island sementara ia melapor kepada Talulah, yang seharusnya sudah merebut menara komando inti Chernobog dan akan menentukan nasib "serangga-serangga ini". Hati-hati, ia mendesak Faust, lalu memanggil rekan-rekannya untuk "menyambut era baru kita!!"
+Di tempat lain, Faust meminta maaf atas kegagalannya, tetapi Mephisto menepisnya, sebab kesalahan itu berasal dari emosinya sendiri yang lepas kendali. Ia meminta Faust melacak Rhodes Island sementara ia melapor kepada Talulah, yang seharusnya kini sudah menguasai menara komando inti Chernobog dan akan menentukan nasib "serangga-serangga ini". "Mari kita maju dan sambut era baru kita!!" serunya.
 
 ## Pembahasan
 
 ### Ringkasan Kejadian Kunci
 
-1. Sebuah suara tanpa atribusi mendesak seseorang untuk mengingat, dan Doctor terbangun dengan amnesia di sebuah fasilitas di Chernobog.
-2. Reunion menyerang fasilitas, dan Amiya meminta Doctor mengambil komando.
-3. Dobermann tiba. PRTS memverifikasi Doctor dengan izin tingkat 8.
-4. Rombongan melihat Reunion menyerang Chernobog dan menghentikan sebuah regu yang memburu warga sipil.
-5. Amiya dan Dobermann menjelaskan Oripathy, para Infected, dan misi Rhodes Island. Catastrophe tinggal tiga jam lagi.
-6. Rombongan menyelinap melewati seorang kapten Ursus dan seorang pemimpin Reunion bertopeng.
-7. Ace bergabung. Team E3 menyergap para pengejar Reunion.
-8. Rombongan menghadapi binatang buas terinfeksi milik Reunion dan memutuskan mengakhiri mereka dengan belas kasihan.
-9. Dobermann menjelaskan cara Reunion memperlakukan prajuritnya.
-10. Crownslayer dan Mephisto menjebak rombongan. Mephisto meminta Doctor.
-11. Nearl tiba dan rombongan menerobos keluar.
-12. Mephisto dan Faust mundur untuk membuntuti Rhodes Island, dan Mephisto melapor kepada Talulah.
+1. Suara tanpa nama dan serpihan medis membuka chapter; Doctor terbangun dengan amnesia di fasilitas Rhodes Island di Chernobog.
+2. Reunion menerobos fasilitas dan komunikasi terputus. Amiya meminta Doctor memimpin, dan pertempuran pertama pun terjadi.
+3. Dobermann tiba bersama Op Team E1, dan rencana mengawal Doctor ke barat disusun. PRTS tersambung dan memverifikasi Doctor, izin level 8.
+4. Rombongan melihat kekerasan Reunion terhadap warga sipil dan memutuskan campur tangan.
+5. Amiya menjelaskan Oripathy dan para Infected, dan Dobermann menjelaskan perlakuan Ursus terhadap mereka serta tujuan Rhodes Island. Tersisa tiga jam sebelum Catastrophe.
+6. Rombongan menghindari pertarungan dengan kapten Ursus saat pemimpin Reunion bertopeng menyerang.
+7. Mereka bertemu Ace dan mengalahkan pasukan Reunion yang menyertakan binatang Infected.
+8. Dobermann dan Ace membahas para pemimpin dan prajurit Reunion.
+9. Penyergapan di jalan menuju titik pertemuan Nearl disela oleh Mephisto, dan Crownslayer pergi.
+10. Mephisto memulai permainannya dan meminta Rhodes Island menyerahkan orang yang diselamatkan.
+11. Nearl dan Team E4 tiba, dan Nearl menghadapi Mephisto sementara Faust menembak dari jauh.
+12. Rombongan menerobos keluar. Mephisto dan Faust mundur untuk melapor kepada Talulah.
 
 ### Karakter
 
-- **Doctor:** anggota Rhodes Island dan rekan Amiya, mengalami amnesia. Memimpin di lapangan. Tidak pernah berbicara.
-- **Amiya:** Rhodes Island, Infected. Memimpin sebuah tim.
-- **Dobermann:** kapten Op Team E1 yang Infected, dipanggil "Instruktur".
-- **Ace:** Rhodes Island, memimpin Team E3.
-- **Nearl:** Radiant Knight, ksatria Kazimierz, memimpin Team E4.
-- **PRTS:** sistem cadangan Rhodes Island.
-- **Crownslayer:** pemimpin Reunion untuk core energy sector dan sekitarnya.
-- **Mephisto:** Reunion. Memimpin pasukan dengan perintah ala catur.
-- **Faust:** penembak Mephisto.
-- **Talulah:** disebut oleh Mephisto, yang melapor kepadanya.
-- **Kal'tsit:** hanya disebut. Ia belum kembali ke Rhodes Island.
+- Doctor: anggota Rhodes Island yang mengalami amnesia, diselamatkan dari fasilitas di Chernobog. Komandan lapangan dan, menurut Dobermann, peneliti Oripathy mutakhir. Tidak punya dialog.
+- Amiya: Rhodes Island; Infected; memimpin sebuah tim dan menyerahkan komando kepada Doctor.
+- Dobermann: kapten Op Team E1; Infected; disapa "Instruktur"; tidak memercayai Reunion.
+- Ace: memimpin Team E3; berada di dekat titik pertemuan; menuruti perintah Doctor.
+- Nearl: Radiant Knight; ksatria Kazimierz; memimpin Team E4.
+- Mephisto: Reunion; memerintah pasukan dengan perintah bergaya catur; tertarik pada Doctor.
+- Crownslayer: Reunion; bertanggung jawab atas sektor energi inti beserta sekitarnya.
+- Faust: penembak jitu Mephisto.
+- Talulah: disebut Mephisto sebagai pihak yang ia lapori.
+- Sang medis: medis Rhodes Island yang tidak disebut namanya.
+- PRTS: sistem cadangan Rhodes Island; memverifikasi Doctor.
+- Kapten Ursus: mempertahankan sebuah jalan di Chernobog dan membiarkan rombongan pergi.
 
 ### Istilah dan Lore
 
-- **Rhodes Island:** berusaha menemukan obat untuk infeksi dan meringankan masalah bagi para Infected.
-- **Reunion Movement:** organisasi para Infected yang sedang menyerang Chernobog.
-- **Oripathy:** penyakit mengerikan. Mereka yang menderitanya adalah para Infected.
-- **Chernobog:** kota Ursus, digambarkan sebagai kota nomaden.
-- **Catastrophe:** bencana tiga jam lagi yang akan mengubah Chernobog menjadi reruntuhan penuh Originium.
-- **Neural Network:** sistem cadangan Rhodes Island, terhubung ke Doctor melalui PRTS.
+- Rhodes Island: mencari obat untuk infeksi dan berupaya meringankan masalah para Infected.
+- Reunion Movement: organisasi para Infected yang menyerang Chernobog.
+- Chernobog: kota Ursus, digambarkan sebagai kota nomaden, akan ditelan Catastrophe dalam tiga jam.
+- Oripathy: penyakit mengerikan; mereka yang mengidapnya adalah para Infected.
+- Catastrophe: bencana yang mengancam dan akan mengubah Chernobog menjadi reruntuhan penuh Originium.
+- Chernos: hinaan yang dipakai Reunion untuk penduduk Chernobog.
+- Neural Network, PRTS: sambungan sebagian memberi Doctor keunggulan di medan tempur.
 
 ### Motivasi, Konflik, dan Konsekuensi
 
-Rhodes Island ingin membawa Doctor keluar dari Chernobog sebelum Catastrophe, sementara serangan Reunion membuat setiap rute berbahaya. Ursus memperlakukan para Infected dengan keras, dan kekerasan Reunion memperburuk keadaan bagi para Infected di kota itu. Ketertarikan Mephisto pada Doctor mengakhiri chapter dengan Reunion membuntuti rombongan.
-
-Interpretasi: "orang bertopeng" yang dimaksud Mephisto kemungkinan besar adalah Doctor, sebab rombongan baru saja menyelamatkan Doctor.
+- Serangan Reunion adalah operasi terencana, menurut kesimpulan Dobermann. Fasilitas rahasia Rhodes Island berhasil ditembus, sehingga rombongan terpaksa mundur.
+- Amiya campur tangan demi melindungi warga sipil meski berisiko terbongkar, dan Dobermann mengikuti penilaiannya.
+- Interpretasi: minat Mephisto pada Doctor mengubah pelarian rombongan dari sekadar mundur menjadi pengejaran yang akan berlanjut (ia dan Faust bersiap melacak Rhodes Island).
+- Tenggat Catastrophe menekan semua pihak.
 
 ### Catatan Sumber
 
-1. Suara pembuka, "Dia masih membutuhkanmu," dan baris medis "Suara dari Kejauhan" tidak pernah menyebut pembicara, pasien, ataupun siapa "dia". Baris-baris ??? di stage pertama tidak ditandai sebagai ingatan.
-2. Di stage 01 pilihan balasan pemain berbeda menurut cabang. Hanya isi yang sama di semua cabang yang diperlakukan sebagai fakta.
-3. Sang medis tidak pernah disebut namanya. Verifikasi PRTS terhadap Doctor berupa pilihan tunggal berlabel ucapan, tetapi PRTS mengatakan Doctor tidak berbicara.
-4. Ucapan Dobermann "Bukankah kau berencana menyerahkan kepemimpinan kepada--" terpotong dan tidak menyebut penerimanya.
-5. Afiliasi si perempuan, si laki-laki, dan si anak di Chernobog tidak dinyatakan.
-6. Suara-suara ??? yang melaporkan "variabel tak dikenal" tidak diidentifikasi.
-7. Perempuan Reunion bertopeng itu tidak disebut namanya dan tidak dikaitkan dengan Crownslayer. Apakah suara-suara ??? dalam penyergapan adalah Crownslayer tidak dinyatakan.
-8. "Boss" dalam ucapan penjaga tidak dinyatakan sebagai Ace, dan sifat binatang-binatang itu tidak dijelaskan.
-9. Guru dalam ucapan Ace tidak disebut namanya.
-10. Mephisto hanya diidentifikasi melalui ucapan Crownslayer "Mephisto?" dan perkenalan dirinya sendiri.
-11. Bahwa Doctor adalah "orang bertopeng" tidak pernah dinyatakan secara tegas, dan perangkat yang mempertahankan nyawa Doctor tidak dijelaskan.
-12. Faust diidentifikasi sebagai penembak hanya lewat konteks. Peran Talulah tidak dinyatakan selain laporan Mephisto.
+1. Suara pembuka, "Dia masih membutuhkanmu", tanggal 23 Desember, dan ucapan medis dari "Suara Jauh" tidak pernah diidentifikasi atau ditandai sebagai ingatan.
+2. Suara ??? di stage pertama ("Raih tanganku!!", "...Sudah selesai...!", "Terima kasih atas semua bimbinganmu...") tidak diketahui. Amiya hanya teridentifikasi lewat balasan sang medis.
+3. Tanggapan Doctor adalah pilihan pemain dan tidak diperlakukan sebagai ucapan. Balasan berbeda per cabang di stage pertama; hanya isi yang sama yang dipakai. Pilihan verifikasi PRTS berlabel "(Speak)", padahal PRTS menyatakan Doctor tidak berbicara.
+4. Ucapan Dobermann "Bukankah kau berencana menyerahkan kepemimpinan kepada--" terpotong; penerimanya tidak disebut.
+5. Wanita, Pria, dan Anak di jalanan Chernobog tidak punya afiliasi yang dinyatakan.
+6. Suara ??? setelah pertempuran pertama di Chernobog ("variabel yang tidak diketahui") tidak diidentifikasi.
+7. Pemimpin Reunion wanita bertopeng dan suara ??? "Semua warga Chernobog... Harus mati." tidak disebut namanya, dan tidak ada hubungan yang ditarik dengan Crownslayer.
+8. "Boss" dalam ucapan penjaga tidak dinyatakan sebagai Ace. Hakikat para binatang itu ("lebih mirip kita") tidak dijelaskan.
+9. Guru dalam kutipan Ace tidak disebut namanya. Pandangan Dobermann tentang pemimpin Reunion adalah kesimpulannya sendiri.
+10. Suara ??? dalam penyergapan ("Bunuh mereka.", "Aku menangkapmu.") tidak diidentifikasi, dan si pendatang baru teridentifikasi sebagai Mephisto hanya lewat ucapan Crownslayer "Mephisto?" dan perkenalan dirinya.
+11. "Orang bertopeng" yang diinginkan Mephisto tidak dinyatakan secara eksplisit sebagai Doctor. Perangkat yang menjaga nyawanya tidak dijelaskan.
+12. Faust teridentifikasi sebagai penembak jitu hanya lewat konteks ("balista Faust"). Apakah sang penembak berada di beberapa tempat sekaligus belum terjawab. Peran Talulah tidak dinyatakan selain menerima laporan Mephisto. Beberapa stage (0-3, 0-4 End, 0-5, 0-6 Begin, 0-8 End, 0-9 Begin, 0-10 End, 0-11 Begin) tidak memiliki teks.

@@ -46,3 +46,14 @@ Setelah semua stage selesai, susun `bible.md` dari `stage-notes.md` (bukan dari 
 - **`???`**: tulis "an unseen voice" atau setara. Identitas baru ditetapkan jika dialog sesudahnya menyebut namanya atau karakter lain jelas menyapanya dengan nama itu, dan dicatat.
 - **Tutorial gameplay**: satu kalimat saja kecuali memuat informasi dunia.
 - Ejaan nama persis dari dialog.
+
+## Mode bagian (chapter besar)
+
+Dipakai bila prompt menyebut `part N dari M` dengan rentang stage (mis. `01-... sampai 19-...`).
+
+1. **Intake.** Baca `archive/<kat>/<id>/parts.json` untuk memastikan rentang stage. Periksa gerbang validasi hanya untuk stage di rentang itu. Progres di `work/<kat>/<id>/d2s-progress.md`: bagian per bagian (`## Part N`), resume dari stage berikutnya yang belum dicentang pada bagian itu.
+2. **Konteks lintas bagian.** Sebelum menulis stage pertama bagian N>1, baca `work/<kat>/<id>/stage-notes.md` yang ada (karakter, istilah, bukti kata ganti, hal tidak jelas dari bagian sebelumnya). Pakai ejaan dan bukti kata ganti yang sama. Jangan membaca `story-raw.part-*.md` bagian sebelumnya kecuali perlu menyamakan istilah yang tidak ada di catatan.
+3. **Hasil bagian.** `archive/<kat>/<id>/story-raw.part-NN.md` (NN dua digit) dengan header `# RAW STORY: {Title} ({id}) - part N/M` dan penanda `<!-- NEXT_STAGE -->` yang dihapus di akhir bagian. Satu komentar `<!-- stage: ... -->` per stage pada rentang itu. Jangan menulis `story-raw.md` pada mode bagian.
+4. **Stage notes.** Tambahkan blok tiap stage ke `stage-notes.md` yang sama (lengkap, seperti mode biasa). Jangan menghapus blok bagian sebelumnya.
+5. **Bible.** Pada bagian terakhir (N = M), setelah semua stage bagian itu selesai, kompilasi `archive/<kat>/<id>/bible.md` dari **seluruh** `stage-notes.md` (semua bagian): satu baris per karakter dan per istilah, tabel kata ganti final dengan bukti, daftar Unclear bernomor. Pada bagian selain terakhir, jangan menulis `bible.md`.
+6. **Penutupan bagian.** Tandai bagian selesai di `d2s-progress.md`. Laporan: path file bagian, jumlah stage, jumlah hal tidak jelas, kata ganti tanpa bukti, dan (bagian terakhir) bahwa bible sudah dikompilasi.

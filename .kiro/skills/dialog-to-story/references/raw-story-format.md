@@ -78,3 +78,9 @@ Aturan bible:
 - Tabel kata ganti hanya memuat karakter yang muncul berulang. Kolom bukti mengutip baris dialog. Tanpa bukti: `none (use name)`.
 - Daftar Unclear memuat semua `[?: ...]` dari cerita mentah, digabung dan diberi nomor, dengan rujukan stage.
 - Tidak ada interpretasi di bible. Hanya fakta yang dinyatakan dialog dan hal tidak jelas.
+
+## 4. Mode bagian (chapter besar)
+
+- File: `story-raw.part-01.md`, `story-raw.part-02.md`, ... (menggantikan `story-raw.md`). Format isi sama dengan bagian 1, header `# RAW STORY: {Title} ({id}) - part N/M`.
+- Penanda `<!-- stage: ... -->` tetap satu per stage. Urutan lintas bagian harus sama dengan urutan file stage.
+- `stage-notes.md` kumulatif seluruh bagian. `bible.md` tunggal untuk seluruh chapter, ditulis oleh tugas bagian terakhir.

@@ -35,6 +35,14 @@ Baca juga skill bersama `arknights-story-shared` (lore-guidelines, output-format
 - `en/<kat>/<id>/fast-summary.md`: 1-2 paragraf.
 - Catatan sementara di `work/<kat>/<id>/` (`sum-progress.md`, `sum-outline.md`).
 
+## Mode bagian (chapter besar)
+
+Untuk chapter yang dipecah (ada `archive/<kat>/<id>/parts.json` dan `story-raw.part-*.md`), satu tugas = satu bagian, dan anggaran kata per bagian ada di prompt (bagian dari anggaran chapter). Aturan lengkap di `references/compression-method.md` bagian "Mode bagian". Ringkasnya:
+
+- Masukan bagian N: `story-raw.part-NN.md` dan `bible.md` (utuh, sudah dikompilasi).
+- Hasil bagian N: `work/<kat>/<id>/part-NN-story.md` (hanya bagian `###` babak, tanpa front matter, tanpa Discussion) dan `work/<kat>/<id>/part-NN-notes.md` (Key Events bagian itu dan butir Source Notes bagian itu).
+- Tugas **bagian terakhir** juga merakit: menggabungkan semua `part-*-story.md` menjadi `en/<kat>/<id>/story.md` (dengan front matter, `# Judul`, `## Story`, `## Discussion` dari catatan bagian), membersihkan sambungan antar bagian, dan menulis `fast-summary.md` untuk seluruh chapter.
+
 ## Gerbang validasi
 
 Berhenti dan laporkan jika: `story-raw.md` atau `bible.md` tidak ada, penanda `<!-- NEXT_STAGE -->` masih ada, atau jumlah komentar `<!-- stage: ... -->` tidak sama dengan jumlah stage di prompt.

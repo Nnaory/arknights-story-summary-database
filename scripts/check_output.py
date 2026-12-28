@@ -5,6 +5,7 @@ Mode:
     python scripts/check_output.py raw   main-story/chapter-00
     python scripts/check_output.py en    main-story/chapter-00
     python scripts/check_output.py id    main-story/chapter-00
+    python scripts/check_output.py budget main-story/chapter-05   # anggaran panjang + perlu dipecah?
     python scripts/check_output.py stats <story-en.md> [<story-id.md>] --source-words N [--bible bible.md]
 
 - raw : story-raw.md dan bible.md ada, jumlah penanda stage = jumlah file stage, tanpa NEXT_STAGE.
@@ -42,6 +43,23 @@ SECTION_EN = ["Key Events", "Characters", "Terms and Lore", "Motivations, Confli
 SECTION_ID = ["Ringkasan Kejadian Kunci", "Karakter", "Istilah dan Lore", "Motivasi, Konflik, dan Konsekuensi", "Catatan Sumber"]
 # istilah resmi berbahasa Inggris yang wajar muncul di Story id
 ID_ALLOWED = ["Inspection and Quarantine Zone", "Emergency Handling Act", "Neural Network", "Doctor Rescue Operation"]
+
+
+FIRST_BLOCK = 8000      # kata dialog yang dihitung 35%
+TAIL_RATIO = 0.15       # rasio untuk kata dialog di atas FIRST_BLOCK
+CAP_NORMAL = 10000      # batas normal mutlak bagian Story (kata)
+CAP_TOL = 12000         # batas toleransi mutlak (kata)
+PART_THRESHOLD = 20000  # chapter di atas ini dipecah menjadi bagian
+
+
+def budget(w: int) -> dict:
+    """Anggaran panjang bagian Story en. 35% untuk 8.000 kata dialog pertama, 15% untuk sisanya."""
+    base = MAX_RATIO * min(w, FIRST_BLOCK) + TAIL_RATIO * max(w - FIRST_BLOCK, 0)
+    normal = min(int(base), CAP_NORMAL)
+    tol = min(int(base * MAX_TOLERANCE / MAX_RATIO), CAP_TOL)
+    target = int(round(normal * 0.91))
+    minw = int(-(-normal * 0.8 // 1))
+    return {"normal": normal, "tol": tol, "target": target, "min": minw, "paras": round(target / 85)}
 
 
 def dialog_words(folder: Path) -> tuple[int, int]:
@@ -145,19 +163,22 @@ def list_count(disc: str, heading: str) -> int:
 
 def check_raw(unit: str) -> int:
     arch = Path("archive") / unit
-    _, n_stage = dialog_words(arch)
+    src, n_stage = dialog_words(arch)
     bad = []
-    raw = arch / "story-raw.md"
+    parts = sorted(arch.glob("story-raw.part-*.md"))
+    raws = parts if parts else [arch / "story-raw.md"]
     bible = arch / "bible.md"
-    if not raw.is_file():
-        print(f"GAGAL: {raw} tidak ada")
-        return 1
-    t = raw.read_text(encoding="utf-8")
+    t = ""
+    for r in raws:
+        if not r.is_file():
+            print(f"GAGAL: {r} tidak ada")
+            return 1
+        t += r.read_text(encoding="utf-8") + "\n"
     marks = re.findall(r"<!-- stage: (\S+)", t)
     files = [f.stem for f in sorted(arch.glob("*.txt"))]
     words = len(re.sub(r"<!--.*?-->", "", t).split())
-    src, _ = dialog_words(arch)
-    print(f"raw: {words} kata ({100 * words / max(src, 1):.0f}% dialog), penanda stage {len(marks)}/{n_stage}, [?:] {len(re.findall(r'\[\?:', t))}")
+    label = f"{len(raws)} bagian" if parts else "1 berkas"
+    print(f"raw ({label}): {words} kata ({100 * words / max(src, 1):.0f}% dialog), penanda stage {len(marks)}/{n_stage}, [?:] {len(re.findall(r'\[\?:', t))}")
     if "NEXT_STAGE" in t:
         bad.append("penanda NEXT_STAGE tersisa")
     if marks != files:
@@ -175,13 +196,24 @@ def check_raw(unit: str) -> int:
     return 1 if bad else 0
 
 
+def show_budget(unit: str) -> int:
+    arch = Path("archive") / unit
+    src, n_stage = dialog_words(arch)
+    b = budget(src)
+    print(f"{unit}: {n_stage} stage, {src} kata dialog")
+    print(f"  normal_max {b['normal']} ({100 * b['normal'] / max(src, 1):.0f}%), tolerance_max {b['tol']} ({100 * b['tol'] / max(src, 1):.0f}%), target {b['target']}, min {b['min']}, perkiraan {b['paras']} paragraf")
+    print(f"  pecah menjadi bagian: {'YA (jalankan scripts/plan_parts.py)' if src > PART_THRESHOLD else 'tidak'}")
+    return 0
+
+
 def check_lang(lang: str, unit: str) -> int:
     arch = Path("archive") / unit
     src, n_stage = dialog_words(arch)
     story_p = Path(lang) / unit / "story.md"
     fast_p = Path(lang) / unit / "fast-summary.md"
     bad = []
-    print(f"sumber: {src} kata dialog, {n_stage} stage; batas normal {int(src * MAX_RATIO)} kata, toleransi {int(src * MAX_TOLERANCE)} kata (dengan density-note)")
+    B = budget(src)
+    print(f"sumber: {src} kata dialog, {n_stage} stage; batas normal {B['normal']} kata, toleransi {B['tol']} kata (dengan density-note), min {B['min']}")
     for p in (story_p, fast_p):
         if not p.is_file():
             print(f"GAGAL: {p} tidak ada")
@@ -194,18 +226,18 @@ def check_lang(lang: str, unit: str) -> int:
     if lang == "en":
         print(f"   kata kerja pelaporan {m['report_verbs_per_1k']}/1000 kata, he/she/his/her {m['gender_pronouns']}")
     note = Path("work") / unit / "density-note.md"
-    if ratio > MAX_TOLERANCE:
-        bad.append(f"Story {m['words']} kata melebihi toleransi {int(src * MAX_TOLERANCE)} ({100 * ratio:.0f}% > 45%)")
-    elif ratio > MAX_RATIO:
-        if lang == "en":
+    if lang == "en":
+        if m["words"] > B["tol"]:
+            bad.append(f"Story {m['words']} kata melebihi toleransi {B['tol']}")
+        elif m["words"] > B["normal"]:
             if note.is_file() and note.read_text(encoding="utf-8").strip():
-                print(f"   toleransi kepadatan dipakai ({100 * ratio:.0f}% di antara 35% dan 45%), density-note.md ada")
+                print(f"   toleransi kepadatan dipakai ({m['words']} > {B['normal']}), density-note.md ada")
             else:
-                bad.append(f"Story {m['words']} kata ({100 * ratio:.0f}%) di atas 35% tanpa work/{unit}/density-note.md (toleransi sampai 45% hanya dengan catatan)")
-        else:
-            print(f"   id {100 * ratio:.0f}% dari dialog (di atas 35%): acuan utama adalah en")
-    if lang == "en" and ratio < MIN_RATIO:
-        bad.append(f"Story {100 * ratio:.0f}% < {int(MIN_RATIO * 100)}%: terlalu pendek, kemungkinan menjadi sinopsis / hal penting hilang")
+                bad.append(f"Story {m['words']} kata di atas batas normal {B['normal']} tanpa work/{unit}/density-note.md")
+        if m["words"] < B["min"]:
+            bad.append(f"Story {m['words']} kata < minimal {B['min']}: terlalu pendek, kemungkinan menjadi sinopsis / hal penting hilang")
+    else:
+        print(f"   id: {m['words']} kata; acuan utama adalah en")
     if lang == "en" and m["report_verbs_per_1k"] > MAX_REPORT_PER_1K:
         bad.append(f"kata kerja pelaporan {m['report_verbs_per_1k']}/1000 kata > {MAX_REPORT_PER_1K:.0f} (tulis ulang paragraf berpola X said that)")
     mp = sorted(set(w.lower() for w in META_PLAYER.findall(story)))
@@ -321,6 +353,8 @@ def main() -> int:
     mode = a[0]
     if mode == "raw":
         return check_raw(a[1].strip("/"))
+    if mode == "budget":
+        return show_budget(a[1].strip("/"))
     if mode in ("en", "id"):
         return check_lang(mode, a[1].strip("/"))
     if mode == "stats":

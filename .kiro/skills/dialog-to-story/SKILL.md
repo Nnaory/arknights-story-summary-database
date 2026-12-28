@@ -48,10 +48,18 @@ Jangan menulis apa pun sebelum lolos:
 
 Jika gagal, berhenti dan laporkan. Jangan memperbaiki file dialog.
 
+## Mode bagian (chapter besar)
+
+Chapter di atas sekitar 20.000 kata dialog dipecah menjadi bagian (part). Rencana ada di `archive/<kat>/<id>/parts.json` (milik koordinator; hanya baca). Prompt tugas menyebut `part N dari M` dan rentang stage. Satu tugas = satu bagian. Aturan khusus ada di `references/method.md` bagian "Mode bagian". Ringkasnya:
+
+- Hasil bagian: `archive/<kat>/<id>/story-raw.part-NN.md` (bukan `story-raw.md`), berisi hanya stage pada rentang itu.
+- `work/<kat>/<id>/stage-notes.md` bersifat kumulatif lintas bagian: baca dulu isinya (bukti kata ganti dan ejaan dari bagian sebelumnya), lalu tambahkan blok stage baru.
+- `bible.md` hanya dikompilasi pada **bagian terakhir**, dari seluruh `stage-notes.md` (semua bagian).
+
 ## Larangan
 
 - Tidak menulis ke `archive/**/*.txt`, `sources.yaml`, `sources.md`, `en/`, atau `id/`.
 - Tidak mengarang kejadian, dialog, motivasi, karakter, atau lore. Tidak menambah deskripsi yang tidak ada di dialog.
 - Tidak memakai kata ganti tanpa bukti. Tidak membuat Doctor berbicara. Tidak memilih satu cabang pilihan sebagai kanon.
 - Tidak melewati stage. Tidak menggabungkan beberapa stage tanpa penanda stage.
-- Tidak mengerjakan lebih dari satu chapter per tugas.
+- Tidak mengerjakan lebih dari satu chapter (atau satu bagian dalam mode bagian) per tugas.

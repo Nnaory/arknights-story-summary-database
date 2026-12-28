@@ -53,3 +53,7 @@ Salin metadata dari `en`, ubah `language: id`, tambah `translation_of: en/<kat>/
    - Heading dan metadata benar.
 4. Catat temuan di `work/<kat>/<id>/trans-progress.md`.
 5. Laporan akhir singkat: path file, jumlah babak/butir yang dicocokkan, label baru yang ditambahkan, kemungkinan kesalahan di `en` yang ditemukan (tanpa memperbaikinya), kesulitan.
+
+## 7. Chapter besar
+
+Untuk Story di atas sekitar 5.000 kata: tulis dengan penanda `<!-- NEXT -->` di akhir bagian 1, lalu terjemahkan dan tambahkan babak demi babak dengan mengganti penanda (penggantian teks terarah). Terjemahkan Discussion setelah semua babak. Hapus penanda di akhir. Catat progres di `work/<kat>/<id>/trans-progress.md` (babak yang sudah selesai) untuk resume.

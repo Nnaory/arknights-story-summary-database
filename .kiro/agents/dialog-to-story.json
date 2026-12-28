@@ -29,6 +29,7 @@
                                       {
                                           "match":  [
                                                         "archive/**/story-raw.md",
+                                                        "archive/**/story-raw.part-*.md",
                                                         "archive/**/bible.md",
                                                         "work/**"
                                                     ],

@@ -65,9 +65,9 @@ python scripts/check_output.py stats <story.md> [<story-id.md>] --source-words N
 
 `pending` -> `dialog-ready` -> `raw-writing` -> `raw-ready` -> `summarizing` -> `summary-ready` -> `polishing` -> `polish-ready` -> `translating` -> `written` -> `reviewed`. Status khusus `failed` (alasan di `note`). `reviewed` hanya diubah pemilik.
 
-Batas panjang bagian Story `en` (kata dialog dari baris pertama keluaran `check_output.py en`): `normal_max = floor(0.35 x dialog)`, `tolerance_max = floor(0.45 x dialog)`, `target = round(0.32 x dialog)`, `min = ceil(0.28 x dialog)`, perkiraan paragraf = `target / 85`. Kata kerja pelaporan di bawah 15 per 1.000 kata.
+Batas panjang bagian Story `en`: jalankan `python scripts/check_output.py budget <kat>/<id>`. Skala bertingkat: 35% untuk 8.000 kata dialog pertama + 15% untuk sisanya, `normal_max` maksimal 10.000 kata, `tolerance_max` maksimal 12.000 kata (hanya dengan density-note), `target` sekitar 91% `normal_max`, `min` 80% `normal_max`. Kata kerja pelaporan di bawah 15 per 1.000 kata.
 
-Aturan toleransi: normal 35%. Hingga 45% hanya jika chapter berisi banyak adegan inti yang tidak bisa dipadatkan tanpa kehilangan sebab-akibat, dan hanya dengan `density-note.md` yang menyebut tiap adegan inti. Di atas 45% tidak pernah.
+Aturan toleransi: batas normal berlaku. Sampai `tolerance_max` hanya jika chapter berisi banyak adegan inti yang tidak bisa dipadatkan tanpa kehilangan sebab-akibat, dan hanya dengan `density-note.md` yang menyebut tiap adegan inti. Di atas `tolerance_max` tidak pernah.
 
 ## 6. Template tugas (isi prompt saat dispatch)
 
@@ -101,3 +101,14 @@ Aturan toleransi: normal 35%. Hingga 45% hanya jika chapter berisi banyak adegan
 - **story-revisitor**: editor. Memvariasikan pengulangan nama (tanpa kata ganti tanpa bukti dan tanpa peran karangan), memadatkan bagian yang bisa dipadatkan, merapikan kalimat janggal, menghapus detail tanpa dasar, memperbarui Fast Summary. Tidak menambah fakta. Tidak boleh menulis `id/` atau arsip.
 - **story-translator**: terjemahan faktual identik dan natural. Tidak boleh mengubah fakta atau memperbaiki `en` (hanya melaporkan).
 - **koordinator**: tidak menulis cerita. Mengambil data, mengirim tugas, memeriksa dengan skrip, mereview hasil revisitor, memperbaiki salah ketik dan kebocoran bahasa, memperbarui status, mencatat waktu.
+
+## 9. Chapter besar (mode bagian)
+
+Chapter di atas 20.000 kata dialog dipecah menjadi bagian (sekitar 15.000-19.000 kata dialog tiap bagian) berdasarkan rentang stage.
+
+1. Koordinator: `python scripts/check_output.py budget <kat>/<id>` (apakah perlu dipecah), lalu `python scripts/plan_parts.py <kat>/<id> --write` -> `archive/<kat>/<id>/parts.json`.
+2. `dialog-to-story`: satu tugas per bagian, berurutan (bagian 1, 2, ..., M). Hasil `story-raw.part-NN.md`. Bible dikompilasi pada bagian terakhir dari `stage-notes.md` kumulatif.
+3. Setelah semua bagian selesai dan `check_output.py raw` lolos: `story-summarizer` mengerjakan bagian satu per satu (`work/<kat>/<id>/part-NN-story.md`, `part-NN-notes.md`), dan tugas bagian terakhir merakit `en/.../story.md` dan `fast-summary.md`.
+4. `story-revisitor` dan `story-translator`: satu tugas per chapter pada file gabungan, bekerja per babak dengan progres tersimpan.
+5. Anggaran bagian untuk summarizer: bagi `normal_max`/`target`/`min` chapter sebanding dengan kata dialog bagian itu (`part_max = normal_max x kata_bagian / kata_chapter`).
+6. Status di `sources.yaml` tetap level chapter. Progres bagian di `parts.json` (`d2s`, `summary`: `pending`/`done`), diperbarui koordinator.

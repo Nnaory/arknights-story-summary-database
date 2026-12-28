@@ -70,3 +70,19 @@ Prompt revisi menyebut angka hasil ukur (mis. "Story 2.650 kata, batas 2.400") a
 ## 9. Laporan akhir
 
 Singkat: path file, perkiraan paragraf bagian Story dan babak, jumlah butir Source Notes, bagian yang berisiko (adegan inti yang dipadatkan keras), kesulitan terhadap skill.
+
+## 10. Mode bagian (chapter besar)
+
+Untuk chapter yang dipecah menjadi bagian oleh koordinator (`parts.json`).
+
+1. **Anggaran.** Prompt memberi anggaran bagian (`part_target`, `part_max`, `part_min`): bagian dari anggaran chapter yang sebanding dengan kata dialog bagian itu. Tulis bagian dalam rentang itu.
+2. **Masukan.** Baca `bible.md` dan `story-raw.part-NN.md`. Bagian N>1: baca juga **dua paragraf terakhir** `work/<kat>/<id>/part-(N-1)-story.md` untuk ritme, suara, dan penanda sambungan, dan `part-(N-1)-notes.md` untuk menjaga nomor butir Source Notes konsisten.
+3. **Hasil bagian.** `work/<kat>/<id>/part-NN-story.md`: hanya subjudul `###` dan paragraf (aturan gaya sama, narrative-style.md). Subjudul netral, tanpa kode stage. `work/<kat>/<id>/part-NN-notes.md`: daftar bernomor Key Events untuk bagian itu dan daftar butir Source Notes bagian itu (rujuk nomor butir `bible.md`).
+4. **Seleksi per bagian.** Lakukan reverse outline per bagian (bagian 2 dan 3 di atas). Adegan inti per bagian tidak boleh dihilangkan hanya karena anggaran bagian itu; jika terlalu ketat, padatkan adegan pendukung bagian lain di tugas berikutnya hanya bila masih ada anggaran.
+5. **Bagian terakhir: perakitan.**
+   - Baca semua `part-*-story.md` dan `part-*-notes.md`.
+   - Tulis `en/<kat>/<id>/story.md`: front matter, `# Judul`, `## Story` (gabungan semua bagian berurutan), `## Discussion` (Key Events seluruh chapter 10-25 butir pilihan, Characters, Terms and Lore, Motivations/Conflicts/Consequences dari `bible.md`, Source Notes gabungan yang dinomori ulang berurutan). Isi `uncertain_items` sama dengan jumlah butir.
+   - Perbaiki sambungan antar bagian (kalimat pembuka bagian berikutnya tidak mengulang penutup bagian sebelumnya). Jangan mengubah isi.
+   - Tulis `fast-summary.md` untuk seluruh chapter: 1-2 paragraf, hanya fakta di Story.
+   - Jumlah kata Story gabungan harus di bawah `normal_max` chapter. Jika di atas, padatkan bagian yang paling tidak inti sebelum menyimpan.
+6. **Catatan kerja.** `work/<kat>/<id>/sum-progress.md` mencatat bagian yang selesai (resume).

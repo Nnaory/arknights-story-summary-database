@@ -13,7 +13,7 @@ Antrian pekerjaan proyek. Status per chapter yang sebenarnya ada di `sources.yam
 
 Kata dialog = kata ucapan saja (tanpa nama pembicara dan header), diukur seperti `check_output.py`.
 
-| Chapter | Judul | Stage | Kata dialog | Story 35% (aturan sekarang) |
+| Chapter | Judul | Stage | Kata dialog | Story 35% (aturan lama, tidak dipakai lagi untuk chapter besar) |
 |---|---|---|---|---|
 | 0 | Evil Time Part 1 | 14 | 6.849 | 2.397 |
 | 1 | Evil Time Part 2 | 12 | 4.721 | 1.652 |
@@ -40,7 +40,7 @@ Chapter 0-4 kecil (5-9 ribu kata). Chapter 5 sampai 15 jauh lebih besar: total s
 |---|---|---|
 | 1 | 0, 1 | selesai, written (uji coba alur) |
 | 2 | 2, 3, 4 | selesai, written (draf, belum direview pemilik) |
-| 3 | 5 (14k kata), 6 (34k kata), 7 (44k kata) | **menunggu keputusan kebijakan chapter besar (lihat bawah)** |
+| 3 | 5 (14k kata), 6 (34k kata, 2 bagian), 7 (44k kata, 3 bagian) | berjalan |
 | 4 | 8 (78k), 9 (44k) | menunggu |
 | 5 | 10 (62k), 11 (47k), 12 (50k) | menunggu |
 | 6 | 13 (54k), 14 (93k), 15 (49k) | menunggu |
@@ -48,12 +48,30 @@ Chapter 0-4 kecil (5-9 ribu kata). Chapter 5 sampai 15 jauh lebih besar: total s
 
 Dialog chapter 0-15 sudah diunduh dan lolos `validate_dialog.py`. Satu stage (14-22 Before Operation) memang tidak punya teks di data sumber.
 
-## Masalah yang harus diputuskan sebelum batch 3 (chapter besar)
+## Kebijakan chapter besar (disetujui pemilik)
 
-1. **Kebijakan panjang Story untuk chapter besar.** Usul (skala bertingkat): 35% untuk 8.000 kata dialog pertama, 15% untuk sisanya, tanpa mengubah toleransi 45% pada bagian pertama. Contoh perkiraan Story: chapter 5 sekitar 3.700 kata, chapter 6 sekitar 6.700, chapter 8 sekitar 13.300, chapter 14 sekitar 15.000. Batas mutlak per chapter sekitar 10.000 kata bisa ditambahkan.
-2. **Pemecahan per bagian (part).** Chapter di atas sekitar 20.000 kata dialog dipecah menjadi bagian berdasarkan rentang stage (sekitar 15.000-20.000 kata dialog per bagian). Tiap bagian melewati `dialog-to-story` (resume dengan rentang stage), `story-summarizer` (ringkasan bagian), lalu hasilnya digabung menjadi satu Story per chapter. Revisitor dan translator bekerja per bagian lalu gabungan. Ini membutuhkan perubahan skill dan `check_output.py` sebelum chapter 6 dan seterusnya.
-3. **Waktu.** `dialog-to-story` memerlukan sekitar 1 menit per 1.000 kata dialog (8-9 menit untuk 8.000 kata). Total dialog chapter 5-15 sekitar 569.000 kata, jadi sekitar 9-10 jam untuk fase itu saja jika berurutan. Pilihan: tetap satu `dialog-to-story` pada satu waktu, atau izinkan dua instance paralel untuk chapter berbeda.
-4. **Mutu.** Chapter besar memerlukan bible per bagian yang digabung, supaya kata ganti dan glosarium konsisten antar bagian.
+1. **Panjang Story skala bertingkat**: 35% untuk 8.000 kata dialog pertama + 15% untuk sisanya. normal_max maksimal 10.000 kata, tolerance_max maksimal 12.000 kata (hanya dengan density-note). target sekitar 91% normal_max, min 80% normal_max. Hitung: `python scripts/check_output.py budget <kat>/<id>`.
+2. **Pemecahan per bagian (mode bagian)** untuk chapter di atas 20.000 kata dialog: `python scripts/plan_parts.py <kat>/<id> --write`. Detail alur: `docs/workflow.md` bagian 9.
+3. **Satu instance per agent** pada satu waktu. Dua instance `dialog-to-story` paralel baru dipertimbangkan setelah waktu bagian pertama terukur.
+4. **Chapter 5 sebagai uji** dengan alur sekarang (14.285 kata, satu bagian), lalu chapter 6 dan 7 dengan mode bagian.
+
+### Anggaran chapter 5-15
+
+| Chapter | Kata dialog | normal_max | tolerance_max | target | min | Bagian |
+|---|---|---|---|---|---|---|
+| 5 | 14285 | 3742 | 4812 | 3405 | 2994 | 1 |
+| 6 | 34311 | 6746 | 8674 | 6139 | 5397 | 2 |
+| 7 | 44412 | 8261 | 10622 | 7518 | 6609 | 3 |
+| 8 | 77931 | 10000 | 12000 | 9100 | 8000 | 5 |
+| 9 | 43767 | 8165 | 10497 | 7430 | 6532 | 3 |
+| 10 | 61503 | 10000 | 12000 | 9100 | 8000 | 4 |
+| 11 | 46930 | 8639 | 11107 | 7861 | 6912 | 3 |
+| 12 | 49847 | 9077 | 11670 | 8260 | 7262 | 3 |
+| 13 | 54241 | 9736 | 12000 | 8860 | 7789 | 4 |
+| 14 | 93205 | 10000 | 12000 | 9100 | 8000 | 6 |
+| 15 | 48576 | 8886 | 11425 | 8086 | 7109 | 3 |
+
+Perkiraan waktu `dialog-to-story` sekitar 1 menit per 1.000 kata dialog; total chapter 5-15 sekitar 569.000 kata (sekitar 9-10 jam fase itu saja).
 
 ## Urutan dalam satu batch (alur sekarang, untuk chapter kecil)
 

@@ -86,3 +86,9 @@ Sesudah:
 ## 5. Hal yang bukan tugasmu
 
 - Menambah fakta atau adegan baru. Menulis `id`. Mengubah `bible.md` atau cerita mentah. Menjalankan pengukuran (koordinator mengukur ulang).
+
+## 6. Chapter besar (Story di atas sekitar 5.000 kata)
+
+- Bekerja babak demi babak (subjudul `###`). Baca satu babak, polesi, simpan dengan penggantian teks terarah, lalu lanjut. Catat progres di `rev-progress.md` (babak yang sudah selesai) supaya bisa dilanjutkan jika terputus.
+- Jangan membaca seluruh file berulang kali. Baca seluruh Story sekali di awal (dengan `offset`/`limit`), kerjakan per babak, dan audit akhir per babak.
+- Batas panjang dan toleransi mengikuti angka di prompt (skala bertingkat; batas mutlak normal 10.000 kata, toleransi 12.000 kata).

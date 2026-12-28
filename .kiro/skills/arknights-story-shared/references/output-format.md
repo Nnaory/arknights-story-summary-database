@@ -9,13 +9,14 @@ Satu unit (satu chapter main story, atau satu event side story) melewati empat a
 | File | Isi | Ditulis oleh | Di-commit |
 |---|---|---|---|
 | `archive/<kat>/<id>/NN-*.txt` | Dialog resmi per stage (English) | koordinator (skrip) | tidak |
-| `archive/<kat>/<id>/story-raw.md` | Cerita mentah, lengkap, kronologis | `dialog-to-story` | tidak |
+| `archive/<kat>/<id>/story-raw.md` (atau `story-raw.part-NN.md` untuk chapter besar) | Cerita mentah, lengkap, kronologis | `dialog-to-story` | tidak |
+| `archive/<kat>/<id>/parts.json` | Rencana bagian (hanya chapter besar) | koordinator (`scripts/plan_parts.py`) | tidak |
 | `archive/<kat>/<id>/bible.md` | Cast, kata ganti, glosarium, catatan | `dialog-to-story` | tidak |
 | `en/<kat>/<id>/story.md` | Story final English (Story + Discussion) | `story-summarizer`, dipoles `story-revisitor` | ya |
 | `en/<kat>/<id>/fast-summary.md` | Fast Summary English | `story-summarizer`, dipoles `story-revisitor` | ya |
 | `id/<kat>/<id>/story.md` | Story final Indonesia (Cerita + Pembahasan) | `story-translator` | ya |
 | `id/<kat>/<id>/fast-summary.md` | Fast Summary Indonesia | `story-translator` | ya |
-| `work/<kat>/<id>/...` | Catatan kerja dan progres tiap agent; `density-note.md` bila Story di atas 35% | agent masing-masing | tidak |
+| `work/<kat>/<id>/...` | Catatan kerja dan progres tiap agent; `density-note.md` bila Story di atas batas normal; `part-NN-story.md` dan `part-NN-notes.md` untuk chapter besar | agent masing-masing | tidak |
 
 Aturan:
 - Id unit berasal dari `sources.yaml`. Jangan menciptakan id sendiri.
@@ -104,7 +105,7 @@ Aturan isi:
 
 ## 6. Batas panjang (diukur oleh `scripts/check_output.py`)
 
-- **Bagian 1 (Story/Cerita) di `en`: target 30-35% dari jumlah kata dialog sumber. Normalnya maksimal 35%. Toleransi sampai 45% hanya jika chapter berisi banyak adegan inti, dan hanya dengan `work/<kat>/<id>/density-note.md` (daftar adegan inti dan alasan tidak bisa dipadatkan). Di atas 45% tidak pernah. Minimal 28%.** Di bawah 28% teks menjadi sinopsis dan hampir pasti ada hal penting yang hilang.
+- **Bagian 1 (Story/Cerita) di `en`: anggaran skala bertingkat.** Dasar = 35% untuk 8.000 kata dialog pertama + 15% untuk kata dialog di atas itu. `normal_max` = dasar, dengan batas mutlak 10.000 kata. `tolerance_max` = dasar x 45/35, batas mutlak 12.000 kata, hanya jika chapter berisi banyak adegan inti dan dengan `work/<kat>/<id>/density-note.md` (daftar adegan inti dan alasan tidak bisa dipadatkan). `target` = sekitar 91% dari `normal_max`. `min` = 80% dari `normal_max`. Di bawah `min` teks menjadi sinopsis dan hampir pasti ada hal penting yang hilang. Hitung dengan `python scripts/check_output.py budget <kat>/<id>`. Contoh: 7.600 kata dialog -> normal 2.660; 14.285 -> 3.742; 34.311 -> 6.746; 77.931 -> 10.000 (batas mutlak).
 - Yang dihitung hanya kata ucapan di dialog (tanpa nama pembicara dan header) dan hanya bagian 1 Story final. Pembahasan tidak dihitung.
 - Versi `id` mengikuti `en` (selisih kecil karena bahasa wajar). Jangan ditambah atau dikurangi isinya.
 - Cerita mentah (`story-raw.md`) tidak dibatasi panjangnya, tetapi harus parafrase, bukan salinan dialog (kira-kira tidak melebihi 100% dari kata dialog).

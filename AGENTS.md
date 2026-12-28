@@ -18,7 +18,7 @@ Database ringkasan cerita Arknights (bukan dialog per stage): setiap chapter men
 
 Alur satu chapter: `fetch` (koordinator) -> `dialog-to-story` -> cek -> `story-summarizer` -> cek -> `story-revisitor` -> **review koordinator** -> `story-translator` -> cek.
 
-Aturan panjang bagian Story `en`: **normalnya maksimal 35% dari kata dialog; toleransi sampai 45% hanya jika chapter berisi banyak adegan inti, dengan `work/<kat>/<id>/density-note.md`**. Minimal 28%. Kata kerja pelaporan di bawah 15 per 1.000 kata. Past tense.
+Aturan panjang bagian Story `en`: **skala bertingkat** (35% untuk 8.000 kata dialog pertama + 15% untuk sisanya; maksimal normal 10.000 kata). Toleransi sampai +29% (maks 12.000 kata) hanya jika chapter berisi banyak adegan inti, dengan `work/<kat>/<id>/density-note.md`. Hitung dengan `python scripts/check_output.py budget <kat>/<id>`. Kata kerja pelaporan di bawah 15 per 1.000 kata. Past tense. **Chapter di atas 20.000 kata dialog dipecah menjadi bagian** (lihat `docs/workflow.md` bagian 9).
 
 Model kerja:
 - Tiap agent punya **antrian sendiri** dan mengerjakan **satu chapter pada satu waktu**. Satu agent tidak pernah memegang dua tugas.
@@ -34,7 +34,7 @@ docs/      data-source.md  workflow.md  tasks.md
 archive/   dialog + story-raw.md + bible.md   (lokal, di-ignore git)
 work/      catatan kerja dan progres agent     (lokal, di-ignore git)
 en/ id/    hasil akhir yang di-commit: <kategori>/<id>/story.md dan fast-summary.md
-scripts/   fetch_dialog.py  validate_dialog.py  check_output.py
+scripts/   fetch_dialog.py  validate_dialog.py  check_output.py  plan_parts.py
 .kiro/     agents/ dan skills/ (arknights-story-shared, dialog-to-story, story-summarizer, story-revisitor, story-translator)
 ```
 
